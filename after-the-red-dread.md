@@ -82,6 +82,8 @@ Viruses of bacteria are generally held to be about as old as bacteria, which I s
 
 *Added 21 December 2026, on the author's later statement that grazers did it.* Two things in the record bear on this. The published reason for the rise of green algae is a change in their own membranes: the green algal sterol "emerged in the Cryogenian", gives membranes "a density advantage in large temperature fluctuations", and "heralded the rise of green algae to global dominance", with the glaciations "an evolutionary stimulant, not a bottleneck" ([Hoshino et al. 2017](https://doi.org/10.1126/sciadv.1700887)). That account has the ice favouring the green algae and needs nothing to have eaten the red. And the order is against slugs in particular: the oldest mollusc-like grazer is about 558 million years old, some 80 million years after the green algal marker appears. What the record does show at the right time is smaller. Markers "for sponges and predatory rhizarians", the latter single-celled hunters, appear together with the rise of planktonic algae 659 to 645 million years ago ([Brocks et al. 2017](https://doi.org/10.1038/nature23457)). If something ate the red algae as they lost their place, the published candidates are those, not slugs. The author allows that the fossil record may be thin, and for soft-bodied animals it is.
 
+*Added 21 December 2026, on the author's reply that the grazer may be a lineage without fossils.* That is a recognised possibility, called a ghost lineage, and for animals there is published support for it. Genetic dating places the origin of living animal groups "during the Cryogenian", the time of the glaciations, well before their first fossils. The same study warns that the dates are too imprecise "to test for correlations between geological and biological events", and that building narratives on them "appear[s] to be premature" ([dos Reis et al. 2015](https://doi.org/10.1016/j.cub.2015.09.066)). What could be looked for without body fossils is chemical: molecules of an animal gut, of the kind recovered from *Kimberella* in section 6, in rocks from the time of the glaciations.
+
 *Correction, 21 December 2026.* The first posting of this paper cited Brocks et al. 2017 for green algae replacing red between 659 and 645 million years ago. That paper reports algae overtaking bacteria as the main producers in that interval; it does not separate red from green. The sequence of red before green rests on the two papers now cited in test 4. The error was Claude's.
 
 ### Leonhard's response
@@ -176,6 +178,8 @@ Two further limits. The enzymes described here sit in bacteria picked up from fo
 
 *21 December 2026, from my statement in section 4:* "It's interesting that an adaption might've been to use the iodine and bromine for some reason."
 
+*21 December 2026, later, in my own words:* "Yeah, it might be a ghost species absent foscils. It's one of those predictions where nobody was looking for it and it's gonna be hard to find, which is why I think it's a good [thing] to look for. When its food dried up and adapted, where did it go for bromine and iodine? Green seaweed?"
+
 ### What has been published that bears on it
 
 *This summary is Claude's, from the papers cited.*
@@ -184,7 +188,10 @@ Two further limits. The enzymes described here sit in bacteria picked up from fo
 - **Every animal needs bromine.** Bromide is "a required cofactor" for the cross-links in the collagen sheet that underlies animal tissues, and "bromine is an essential trace element for all animals" ([McCall et al. 2014](https://doi.org/10.1016/j.cell.2014.05.009)). With iodine in thyroid hormone, that makes two elements central to the red alga's chemistry on which animal bodies depend.
 - **Bacteria that consume the bromine compounds.** Bacteria living in a marine sponge strip the bromine from brominated compounds, and carry gene motifs suggesting they gain energy by doing so ([Ahn et al. 2003](https://doi.org/10.1128/AEM.69.7.4159-4166.2003)). Here the compounds are the sponge's own.
 - **The purple dye of antiquity is a bromine compound from a sea snail.** Tyrian purple is taken from the glands of murex snails, and its colouring components include "6,6'-dibromoindigotin" ([Vasileiadou, Karapanagiotis & Zotou 2016](https://doi.org/10.1016/j.chroma.2016.04.046)). How the snail makes it "is not currently known". Bacteria cultured from the dye gland of one such snail carry a bromine-handling enzyme and can make the dye's brominated precursor, which "supports a potential role for symbiotic *Bacillus* spp. in the biosynthesis of Tyrian purple" ([Ngangbam et al. 2019](https://doi.org/10.3390/md17050264)).
+- **Where an animal could get iodine and bromine once red algae were scarce.** Seaweeds differ enormously in iodine: of twelve edible species measured, the lowest was a red seaweed, nori, at 16 micrograms per gram, and the highest a brown kelp at over 8,000 ([Teas et al. 2004](https://doi.org/10.1089/thy.2004.14.836)). Brown kelps are "the strongest accumulators of iodine among living organisms" ([Küpper et al. 2008](https://doi.org/10.1073/pnas.0709959105)); they are generally held to be far younger than the period, which I state from general knowledge. I found no figure for green seaweeds. The other source is the sea itself, and bacteria living in animals can work from it: the bacteria from the dye gland of the purple snail made the brominated compound when given a simple bromide salt (Ngangbam et al. 2019, above), and sponges, with the bacteria that make up much of their bulk, hold brominated compounds at "up to 12% of the sponge dry weight" (Ahn et al. 2003, above).
 - **On the author's question about goitre.** A goitre is an enlarged thyroid gland, and iodine deficiency is its classic cause; goitre is one of the standard measures of a population's iodine supply ([Zimmermann 2009](https://doi.org/10.1210/er.2009-0011)). I found nothing linking goitre to the carrageenan enzyme or to gut bacteria.
+
+**Test†.** *Proposed by Claude from the author's question.* If animals first took these elements as compounds made by red algae and later, through their inherited bacteria, made their own from sea water, the bromine-handling enzymes of bacteria that live in animals should have been acquired after red algae lost their dominance. *Counts against it:* those enzymes are as old in animal-dwelling bacteria as in free-living ones.
 
 ### Claude's pushback
 
@@ -291,6 +298,7 @@ I use these terms in my own notes. I record them here with the date, 21 December
 - That laminarin-type sugars are made by many eukaryotes (section 4).
 - That molluscs and vertebrates descend separately from a common ancestor, and that cuttlefish, squid and sea hares carry their shells inside the body (section 6).
 - That bromine and iodine are dissolved in sea water (section 5).
+- That brown seaweeds are far younger than the period (section 5).
 
 ## How this was made
 
@@ -311,6 +319,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Case RJ et al. (2011). *Environmental Microbiology* 13(2): 529–537. [10.1111/j.1462-2920.2010.02356.x](https://doi.org/10.1111/j.1462-2920.2010.02356.x)
 - Conway Morris S, Caron JB (2014). *Nature* 512: 419–422. [10.1038/nature13414](https://doi.org/10.1038/nature13414)
 - Ding W et al. (2019). *Biofouling* 35(2): 230–243. [10.1080/08927014.2019.1593384](https://doi.org/10.1080/08927014.2019.1593384)
+- dos Reis M et al. (2015). *Current Biology* 25: 2939–2950. [10.1016/j.cub.2015.09.066](https://doi.org/10.1016/j.cub.2015.09.066)
 - Dunn FS et al. (2022). *Nature Ecology & Evolution* 6: 1095–1104. [10.1038/s41559-022-01807-x](https://doi.org/10.1038/s41559-022-01807-x)
 - Ericson CF et al. (2019). *eLife* 8: e46845. [10.7554/eLife.46845](https://doi.org/10.7554/eLife.46845)
 - Ficko-Blean E et al. (2017). *Nature Communications* 8: 1685. [10.1038/s41467-017-01832-6](https://doi.org/10.1038/s41467-017-01832-6)
@@ -322,6 +331,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Ito M, Watanabe K, Maruyama T, Mori T et al. (2019). *Scientific Reports* 9: 2129. [10.1038/s41598-018-38356-y](https://doi.org/10.1038/s41598-018-38356-y)
 - Jahn MT et al. (2019). *Cell Host & Microbe* 26: 542–550. [10.1016/j.chom.2019.08.019](https://doi.org/10.1016/j.chom.2019.08.019)
 - Kamio M, Nguyen L, Yaldiz S, Derby CD (2010). *Chemistry & Biodiversity* 7: 1183–1197. [10.1002/cbdv.201000006](https://doi.org/10.1002/cbdv.201000006)
+- Küpper FC et al. (2008). *PNAS* 105(19): 6954–6958. [10.1073/pnas.0709959105](https://doi.org/10.1073/pnas.0709959105)
 - Lang AS, Zhaxybayeva O, Beatty JT (2012). *Nature Reviews Microbiology* 10: 472–482. [10.1038/nrmicro2802](https://doi.org/10.1038/nrmicro2802)
 - Manefield M et al. (1999). *Microbiology* 145: 283–291. [10.1099/13500872-145-2-283](https://doi.org/10.1099/13500872-145-2-283)
 - Martin MW et al. (2000). *Science* 288: 841–845. [10.1126/science.288.5467.841](https://doi.org/10.1126/science.288.5467.841)
@@ -331,6 +341,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Ngangbam AK et al. (2019). *Marine Drugs* 17(5): 264. [10.3390/md17050264](https://doi.org/10.3390/md17050264)
 - Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
 - Sarris PF, Ladoukakis ED, Panopoulos NJ, Scoulica EV (2014). *Genome Biology and Evolution* 6(7): 1739–1747. [10.1093/gbe/evu136](https://doi.org/10.1093/gbe/evu136)
+- Teas J, Pino S, Critchley A, Braverman LE (2004). *Thyroid* 14(10): 836–841. [10.1089/thy.2004.14.836](https://doi.org/10.1089/thy.2004.14.836)
 - Tingley JP et al. (2026). *Nature Communications* 17: 4237. [10.1038/s41467-026-70776-7](https://doi.org/10.1038/s41467-026-70776-7)
 - Vasileiadou A, Karapanagiotis I, Zotou A (2016). *Journal of Chromatography A* 1448: 67–72. [10.1016/j.chroma.2016.04.046](https://doi.org/10.1016/j.chroma.2016.04.046)
 - Vorster AP, Krishnan HC, Cirelli C, Lyons LC (2014). *Sleep* 37: 1453–1463. [10.5665/sleep.3992](https://doi.org/10.5665/sleep.3992)
