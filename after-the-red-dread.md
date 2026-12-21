@@ -287,7 +287,83 @@ On the prediction that the fish "will appear designed to protect" the crew: it c
 
 ---
 
-## 7. What would count against the whole
+## 7. The ancestor of animals, and where its descendants went
+
+### Leonhard's view
+
+*For this section I assume that the lineage without fossils of section 6 existed.*
+
+*21 December 2026, later, in my own words:* "Let's operate under the assumption that there was a ghost species that is the predecessor of all animals. We need to find the closest candidate. It was almost like a leech, or like an eel. In its simplest form, it was able to attached itself to the red alga, so maybe we find some primitive hook. The mechanics are what's important because it developed a system that could process whatever the alga [threw] down its mouth. It would waste downward whatever it didn't want, which could include a lot of dangerous things, both from the alga and from waste biproduct. Eventually, not letting anything go to waste, the bottom began to hold the waste and blow it in predators / competitor's faces. The alga would adapt by simply letting that area that the predator occupied die, then the parasite would move to another spot. This marks the rise of the animal and the decline of the Dread. We need to know what branched off from this ghost. If we can't find its hook, why would that be? Was it something else that let it attach itself? Was it a bacterium? Is there a hook-like candidate? It would be found on fossils of Red Algae during that time. Likely, it would be all that's left of that ghost candidate."
+
+### What has been published that bears on it
+
+*This summary is Claude's, looked up at the author's request on 21 December 2026. I read abstracts, not full papers. None of these authors was writing about this conjecture.*
+
+**The hook on fossil red algae: not found.** I found no report of hooks, attachment scars or feeding damage on fossil red algae of any age. The red algae of about 600 million years ago are "preserved in anatomical detail" (Xiao et al. 2004, section 6), so they are the place to look, and the full descriptions should be checked for damage.
+
+**The oldest damage of this kind is a hole, and it is in the right rocks.** Fossil cells from the Chuar Group of the Grand Canyon, "780-740 million-year-old", carry circular holes "similar to those formed today by predatory protists that perforate the walls of their prey to consume the contents inside", which is "the oldest direct evidence for predation on eukaryotes" ([Porter 2016](https://doi.org/10.1098/rspb.2016.0221)). The Chuar Group is one of the two rock units in which the rise of red algal markers, and of "consumers", was reported (Zumberge, Rocher & Love 2020, section 2). Similar holes are reported from rocks 1,150 to 900 million years old, read as "selective protist predation" that requires "sensing and selection of prey followed by controlled lysis of the prey wall" ([Loron et al. 2018](https://doi.org/10.1042/ETLS20170153)). Two limits: the holes are thousandths of a millimetre across, so the attacker was a single cell and not an animal, and the prey are not identified as red algae.
+
+**The oldest hook-like hard parts.** The grasping spines of arrow worms are the oldest I found. They appear "close to, or prior to, the Ediacaran-Cambrian boundary", and their record suggests such animals "had evolved by the latest Ediacaran (approximately 555-545 Ma)" ([Slater 2025](https://doi.org/10.1098/rspb.2024.2386)). In the Cambrian, worms of another group left "pharyngeal teeth, coniform sclerites and hook-like sclerites" ([Mussini & Butterfield 2025](https://doi.org/10.1098/rspb.2024.2806)). Both are preserved as tiny films of carbon recovered by dissolving mudrock, a source Slater calls "overlooked" and "abundant in normal marine" deposits. So a hook of tough organic material can survive, and there is a method for finding one.
+
+**Why a hook might not be found.** Three reasons, the first two from the sources: it was soft; it has not been looked for in rocks of the right age by the method above, and I do not know how thoroughly such rocks have been searched; or the animal did not attach with a hook.
+
+**Attachment by a bacterium: published, in five animal groups.** This is the strongest result of the search. The young of many sea animals drift, then attach to a surface and transform, and the surface is often a red alga of the coralline kind: "Planktonic larvae typically are induced to settle and metamorphose by external cues such as coralline algae" ([Williams et al. 2008](https://doi.org/10.2307/25470687)).
+
+- *Corals.* The signal for one coral was traced to a bromine compound, tetrabromopyrrole, made by "four bacterial *Pseudoalteromonas* strains" living on coralline algae ([Tebben et al. 2011](https://doi.org/10.1371/journal.pone.0019082)). In Caribbean corals a *Pseudoalteromonas* from "the surface biofilm of a crustose coralline alga" induced "complete settlement (attachment and metamorphosis)" by the same compound, and the response to natural films "was eliminated" by antibiotics ([Sneed et al. 2014](https://doi.org/10.1098/rspb.2013.3086)).
+- *Sea urchins.* Of about 250 bacteria isolated from coralline algae, "the genus *Pseudoalteromonas* dominated" those that made larvae settle, and treating the algae with antibiotics reduced settlement ([Huggett et al. 2006](https://doi.org/10.1007/s00442-006-0470-8)).
+- *Sponges.* Larvae of two sponges settled about twice as often on live coralline algae or their extract, which the authors say "raises the possibility that larvae from distinct phyla may share signal transduction pathways involved in metamorphosis" ([Whalan, Webster & Negri 2012](https://doi.org/10.1371/journal.pone.0030386)).
+- *Molluscs.* Abalone larvae settle on coralline algae, up to "100% metamorphosis" on the best species (Williams et al. 2008).
+- *Segmented worms.* A tubeworm larva transforms when *Pseudoalteromonas* fires its virus-tail injector into it (Ericson et al. 2019, section 3).
+
+*Pseudoalteromonas* is the first suspect of section 3, and the coral signal is a bromine compound, the subject of section 5. Three limits. Red algae with mineral skeletons are younger than the period (section 6). Urchin larvae also "settled on many surfaces including various algal species, rocks, sand and shells" (Huggett et al. 2006). And these larvae attach in order to live there; that they feed on the alga is not shown.
+
+**The body the author describes.** A worm with a mouth at one end and waste leaving at the other.
+
+- The ancestor of two-sided animals is reconstructed as simpler than that: "a benthic, ciliated acoelomate worm with a single opening into an epithelial gut", from the position of a group of living marine worms that lack "an anus" ([Cannon et al. 2016](https://doi.org/10.1038/nature16520)).
+- A gut with a separate exit may be older than the two-sided animals. Comb jellies have "a unidirectional, functionally tripartite through-gut", which means "either (1) the through-gut has its origins very early in the metazoan stem lineage or (2)" comb jellies arrived at it separately ([Presnell et al. 2016](https://doi.org/10.1016/j.cub.2016.08.019)).
+- The nearest fossil to the description is *Ikaria*, from South Australia: "a small, simple organism with anterior/posterior differentiation", a burrower, "one of the oldest total group bilaterians", "with little deviation from the characters predicted for their last common ancestor" ([Evans et al. 2020](https://doi.org/10.1073/pnas.2001045117)). The nearest for the gut is *Kimberella* (section 6).
+- For waste turned on an attacker, the published case is the sea hare, whose ink deterrent is made from a pigment of the red algae it eats (Kamio et al. 2010, section 4).
+
+**The alga letting the occupied patch die.** Not found in PubMed. Coralline algae are known to shed their surface layer, which removes what has settled on it; I state that from general knowledge.
+
+### Who went where
+
+*This table is Claude's. The order of branching is from the sources named; entries marked ‡ are from general knowledge.*
+
+| Branch, in the order they split off | Gut | Oldest trace | Attaches to red algae today |
+|---|---|---|---|
+| Comb jellies, first ([Schultz et al. 2023](https://doi.org/10.1038/s41586-023-05936-6)) | Mouth, gut and exit pores (Presnell et al. 2016) | Not looked up | Not found |
+| Sponges | None ‡ | Sterols older than 635 million years, disputed (Love et al. 2009) | Yes (Whalan et al. 2012) |
+| Jellyfish and corals | One opening ‡ | 557 to 562 million years (Dunn et al. 2022) | Yes, on a bacterium's signal (Tebben et al. 2011; Sneed et al. 2014) |
+| Simple marine worms without an anus (Cannon et al. 2016) | One opening | None ‡ | Not looked up |
+| Molluscs, segmented worms, arrow worms and their relatives ‡ | Mouth to anus ‡ | *Kimberella*, 558 million years; grasping spines, 555 to 545 | Yes (Williams et al. 2008; Ericson et al. 2019) |
+| Sea urchins and vertebrates ‡ | Mouth to anus ‡ | Fish, early Cambrian (Conway Morris & Caron 2014) | Urchins yes, on bacteria (Huggett et al. 2006) |
+
+Genetic dating puts the first split "during the Cryogenian" and most of the last two rows' branching "during the Ediacaran" (dos Reis et al. 2015, section 2), with the limits on precision noted there.
+
+### The tests†
+
+*Proposed by Claude from the author's statement.*
+
+1. *Look for the hook.* Dissolve mudrocks from the time of the glaciations and from the 100 million years before, and search the residue for hooks and teeth preserved as carbon films. *Counts against it:* such rocks, well searched, yield none older than about 555 million years.
+2. *Look at the algae.* Examine fossil red algae from 600 million years ago and earlier for scars, holes and dead patches with regrowth around them. *Counts against it:* none in a large sample of well-preserved specimens.
+3. *One signal or many.* If the ancestor attached to red algae on a bacterium's signal, sponges, corals, molluscs and urchins should detect that signal through machinery inherited from a common source. *Counts against it:* each group evolved its response separately.
+
+### Claude's pushback
+
+The body the author describes sits at a particular place on the published tree. A worm with a mouth and a separate exit belongs with the two-sided animals, and comb jellies, sponges and jellyfish had branched off before them. So on the published tree this animal would be the predecessor of the two-sided animals and not of all animals. It could be the predecessor of all only if the gut with an exit is as old as animals themselves, which is the first of the two options Presnell and colleagues set out, and then sponges and jellyfish would have lost it.
+
+The attachment evidence is from living animals attaching to a kind of red alga that arose after the period, and attaching is not feeding. It shows that animals in five groups respond to red algae and their bacteria. It does not date that response.
+
+The holes of 780 to 740 million years ago are in the right rocks at the right time, but a single cell made them.
+
+### Leonhard's response
+
+*[Not yet written.]*
+
+---
+
+## 8. What would count against the whole
 
 *[Not yet written. Candidates drawn from the sections above, for the author's decision: an inherited bacterium found in living red algae, if the extermination was total; red algae that make their defence compounds without any bacteria; no bacterial interval in the rocks where green algae replace red; the virus-derived injectors that act on animals shown to be far older than animals; The Red Dread failing its own tests; the Ghostwriter conjecture failing one of its stated tests.]*
 
@@ -320,6 +396,7 @@ I use these terms in my own notes. I record them here with the date, 21 December
 - That bromine and iodine are dissolved in sea water (section 5).
 - That brown seaweeds are far younger than the period (section 5).
 - That the sponge origin of the sterols reported by Love et al. 2009 has been disputed, and that the earliest-branching animals feed on bacteria and dissolved matter (section 6).
+- That coralline algae shed their surface layer; that arrow worms use their spines to seize prey; that sponges have no gut and jellyfish a gut with one opening; that the rocks holding *Ikaria* are about 555 million years old; and the grouping of the last two rows of the table in section 7 (section 7).
 
 ## How this was made
 
@@ -338,37 +415,50 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Breeling JL, Onderdonk AB, Cisneros RL, Kasper DL (1988). *Infection and Immunity* 56(7): 1754–1759. [10.1128/iai.56.7.1754-1759.1988](https://doi.org/10.1128/iai.56.7.1754-1759.1988)
 - Brocks JJ et al. (2017). *Nature* 548: 578–581. [10.1038/nature23457](https://doi.org/10.1038/nature23457)
 - Brown SP, Le Chat L, De Paepe M, Taddei F (2006). *Current Biology* 16(20): 2048–2052. [10.1016/j.cub.2006.08.089](https://doi.org/10.1016/j.cub.2006.08.089)
+- Cannon JT et al. (2016). *Nature* 530(7588): 89–93. [10.1038/nature16520](https://doi.org/10.1038/nature16520)
 - Case RJ et al. (2011). *Environmental Microbiology* 13(2): 529–537. [10.1111/j.1462-2920.2010.02356.x](https://doi.org/10.1111/j.1462-2920.2010.02356.x)
 - Conway Morris S, Caron JB (2014). *Nature* 512: 419–422. [10.1038/nature13414](https://doi.org/10.1038/nature13414)
 - Ding W et al. (2019). *Biofouling* 35(2): 230–243. [10.1080/08927014.2019.1593384](https://doi.org/10.1080/08927014.2019.1593384)
 - dos Reis M et al. (2015). *Current Biology* 25: 2939–2950. [10.1016/j.cub.2015.09.066](https://doi.org/10.1016/j.cub.2015.09.066)
 - Dunn FS et al. (2022). *Nature Ecology & Evolution* 6: 1095–1104. [10.1038/s41559-022-01807-x](https://doi.org/10.1038/s41559-022-01807-x)
 - Ericson CF et al. (2019). *eLife* 8: e46845. [10.7554/eLife.46845](https://doi.org/10.7554/eLife.46845)
+- Evans SD, Hughes IV, Gehling JG, Droser ML (2020). *PNAS* 117(14): 7845–7850. [10.1073/pnas.2001045117](https://doi.org/10.1073/pnas.2001045117)
 - Ficko-Blean E et al. (2017). *Nature Communications* 8: 1685. [10.1038/s41467-017-01832-6](https://doi.org/10.1038/s41467-017-01832-6)
 - Guibet M, Colin S, Barbeyron T, Genicot S, Kloareg B (2007). *Biochemical Journal* 404: 105–114. [10.1042/BJ20061359](https://doi.org/10.1042/BJ20061359)
 - Hehemann JH et al. (2010). *Nature* 464: 908–912. [10.1038/nature08937](https://doi.org/10.1038/nature08937)
 - Heiman CM et al. (2023). *Frontiers in Microbiology* 14: 1264877. [10.3389/fmicb.2023.1264877](https://doi.org/10.3389/fmicb.2023.1264877)
 - Heyland A, Moroz LL (2005). *Journal of Experimental Biology* 208: 4355–4361. [10.1242/jeb.01877](https://doi.org/10.1242/jeb.01877)
 - Hoshino Y et al. (2017). *Science Advances* 3(9): e1700887. [10.1126/sciadv.1700887](https://doi.org/10.1126/sciadv.1700887)
+- Huggett MJ et al. (2006). *Oecologia* 149(4): 604–619. [10.1007/s00442-006-0470-8](https://doi.org/10.1007/s00442-006-0470-8)
 - Ito M, Watanabe K, Maruyama T, Mori T et al. (2019). *Scientific Reports* 9: 2129. [10.1038/s41598-018-38356-y](https://doi.org/10.1038/s41598-018-38356-y)
 - Jahn MT et al. (2019). *Cell Host & Microbe* 26: 542–550. [10.1016/j.chom.2019.08.019](https://doi.org/10.1016/j.chom.2019.08.019)
 - Kamio M, Nguyen L, Yaldiz S, Derby CD (2010). *Chemistry & Biodiversity* 7: 1183–1197. [10.1002/cbdv.201000006](https://doi.org/10.1002/cbdv.201000006)
 - Küpper FC et al. (2008). *PNAS* 105(19): 6954–6958. [10.1073/pnas.0709959105](https://doi.org/10.1073/pnas.0709959105)
 - Lang AS, Zhaxybayeva O, Beatty JT (2012). *Nature Reviews Microbiology* 10: 472–482. [10.1038/nrmicro2802](https://doi.org/10.1038/nrmicro2802)
+- Loron CC et al. (2018). *Emerging Topics in Life Sciences* 2(2): 247–255. [10.1042/ETLS20170153](https://doi.org/10.1042/ETLS20170153)
 - Love GD et al. (2009). *Nature* 457(7230): 718–721. [10.1038/nature07673](https://doi.org/10.1038/nature07673)
 - Manefield M et al. (1999). *Microbiology* 145: 283–291. [10.1099/13500872-145-2-283](https://doi.org/10.1099/13500872-145-2-283)
 - Martin MW et al. (2000). *Science* 288: 841–845. [10.1126/science.288.5467.841](https://doi.org/10.1126/science.288.5467.841)
 - McCall AS et al. (2014). *Cell* 157: 1380–1392. [10.1016/j.cell.2014.05.009](https://doi.org/10.1016/j.cell.2014.05.009)
 - Medina M et al. (2011). *Marine Genomics* 4: 51–59. [10.1016/j.margen.2010.12.006](https://doi.org/10.1016/j.margen.2010.12.006)
+- Mussini G, Butterfield NJ (2025). *Proceedings of the Royal Society B* 292(2040): 20242806. [10.1098/rspb.2024.2806](https://doi.org/10.1098/rspb.2024.2806)
 - Nagasaka M et al. (2023). *Chemistry & Biodiversity* 20: e202300791. [10.1002/cbdv.202300791](https://doi.org/10.1002/cbdv.202300791)
 - Ngangbam AK et al. (2019). *Marine Drugs* 17(5): 264. [10.3390/md17050264](https://doi.org/10.3390/md17050264)
+- Porter SM (2016). *Proceedings of the Royal Society B* 283(1831): 20160221. [10.1098/rspb.2016.0221](https://doi.org/10.1098/rspb.2016.0221)
+- Presnell JS et al. (2016). *Current Biology* 26(20): 2814–2820. [10.1016/j.cub.2016.08.019](https://doi.org/10.1016/j.cub.2016.08.019)
 - Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
 - Sarris PF, Ladoukakis ED, Panopoulos NJ, Scoulica EV (2014). *Genome Biology and Evolution* 6(7): 1739–1747. [10.1093/gbe/evu136](https://doi.org/10.1093/gbe/evu136)
+- Schultz DT et al. (2023). *Nature* 618(7963): 110–117. [10.1038/s41586-023-05936-6](https://doi.org/10.1038/s41586-023-05936-6)
+- Slater BJ (2025). *Proceedings of the Royal Society B* 292(2041): 20242386. [10.1098/rspb.2024.2386](https://doi.org/10.1098/rspb.2024.2386)
+- Sneed JM, Sharp KH, Ritchie KB, Paul VJ (2014). *Proceedings of the Royal Society B* 281(1786): 20133086. [10.1098/rspb.2013.3086](https://doi.org/10.1098/rspb.2013.3086)
 - Teas J, Pino S, Critchley A, Braverman LE (2004). *Thyroid* 14(10): 836–841. [10.1089/thy.2004.14.836](https://doi.org/10.1089/thy.2004.14.836)
+- Tebben J et al. (2011). *PLoS ONE* 6(4): e19082. [10.1371/journal.pone.0019082](https://doi.org/10.1371/journal.pone.0019082)
 - Tingley JP et al. (2026). *Nature Communications* 17: 4237. [10.1038/s41467-026-70776-7](https://doi.org/10.1038/s41467-026-70776-7)
 - Vasileiadou A, Karapanagiotis I, Zotou A (2016). *Journal of Chromatography A* 1448: 67–72. [10.1016/j.chroma.2016.04.046](https://doi.org/10.1016/j.chroma.2016.04.046)
 - Vorster AP, Krishnan HC, Cirelli C, Lyons LC (2014). *Sleep* 37: 1453–1463. [10.5665/sleep.3992](https://doi.org/10.5665/sleep.3992)
 - Weinberger F et al. (2007). *Journal of Experimental Botany* 58(15–16): 4365–4372. [10.1093/jxb/erm303](https://doi.org/10.1093/jxb/erm303)
+- Whalan S, Webster NS, Negri AP (2012). *PLoS ONE* 7(1): e30386. [10.1371/journal.pone.0030386](https://doi.org/10.1371/journal.pone.0030386)
+- Williams EA, Craigie A, Yeates A, Degnan SM (2008). *Biological Bulletin* 215(1): 98–107. [10.2307/25470687](https://doi.org/10.2307/25470687)
 - Xiao S, Knoll AH, Yuan X, Pueschel CM (2004). *American Journal of Botany* 91(2): 214–227. [10.3732/ajb.91.2.214](https://doi.org/10.3732/ajb.91.2.214)
 - Yang EC, Boo SM, Bhattacharya D, Saunders GW et al. (2016). *Scientific Reports* 6: 21361. [10.1038/srep21361](https://doi.org/10.1038/srep21361)
 - Zan J et al. (2019). *Science* 364(6445): eaaw6732. [10.1126/science.aaw6732](https://doi.org/10.1126/science.aaw6732)

@@ -58,6 +58,8 @@ Claude's reading. It is not a finding.
 | A virus killed the inherited bacteria | In a wasp, heat wakes a virus that cuts its inherited bacteria by up to 74% | **Agrees that it can happen.** No virus need be new or aimed |
 | The undefended alga was eaten by other microbes | A living red alga is invaded and bleached by a bacterium when its chemical defence drops | **Agrees**, for one living species |
 | Bacteria wield tamed viruses on animals | A marine bacterium fires virus-tail injectors that make worm larvae transform | **Agrees.** The tool is far older than the period |
+| The ancestor of animals attached to red algae | Larvae of sponges, corals, molluscs, urchins and a tubeworm attach on coralline red algae, in several cases on a signal from a bacterium living on the alga | **Agrees for living animals.** Those algae arose after the period, and attaching is not feeding |
+| It left a hook on fossil red algae | No such mark has been reported. The oldest holes in prey, 780 to 740 million years old, were made by single cells | **Not found.** A place and a method to look are in the paper |
 | A grazer with a gut appears afterwards | A mollusc-like animal with a gut, older than 555 million years, eating green algae and bacteria | **Agrees on timing** |
 | The fish brought a shell inward | The first fish had no mineral skeleton; molluscs and vertebrates are separate lines | **Leans against** |
 | Animals took up the algae's iodine and bromine | Thyroid hormone is an iodine compound; all animals need bromine | **Agrees**, with an ordinary explanation on offer: both are in sea water |
