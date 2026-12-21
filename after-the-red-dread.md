@@ -295,6 +295,10 @@ On the prediction that the fish "will appear designed to protect" the crew: it c
 
 *21 December 2026, later, in my own words:* "Let's operate under the assumption that there was a ghost species that is the predecessor of all animals. We need to find the closest candidate. It was almost like a leech, or like an eel. In its simplest form, it was able to attached itself to the red alga, so maybe we find some primitive hook. The mechanics are what's important because it developed a system that could process whatever the alga [threw] down its mouth. It would waste downward whatever it didn't want, which could include a lot of dangerous things, both from the alga and from waste biproduct. Eventually, not letting anything go to waste, the bottom began to hold the waste and blow it in predators / competitor's faces. The alga would adapt by simply letting that area that the predator occupied die, then the parasite would move to another spot. This marks the rise of the animal and the decline of the Dread. We need to know what branched off from this ghost. If we can't find its hook, why would that be? Was it something else that let it attach itself? Was it a bacterium? Is there a hook-like candidate? It would be found on fossils of Red Algae during that time. Likely, it would be all that's left of that ghost candidate."
 
+*21 December 2026, later still, in my own words (the closing sentence of the statement is omitted):* "Okay, with this new theory I'm going to keep running into issues with old definition smashing into my new perspective. Under the current definition of the word, the great tumor would be considered an "animal", right? Like a multi-celled organism that doesn't get its energy directly through the sun in a process of photosynthesis and is distinct from the fungi, or some other such classification? And so something like a sponge would be similar to the Great Tumor in that it's an evolutionary deadend, a mistake that cannot evolve past a mesh and would die without its Pros. So what I'm envisioning, is the mechanics that made the thyroid. It's the lineage that created this that would've done so by attaching itself to the Red Alga. Let's call this ghost species the Alchemist, if that name isn't already taken or the species hasn't already been otherwise defined. I mentioned the hook because that would hopefully show up in the fossil record. Other innovations might be to use a bacterium that punctures then spreads and hardens like a nail in reverse. I'd imagine this hull developed out of severe evolutionary pressure in the tropics during the second freeze. After the second freeze, there wasn't [a] third because as the Dread tried to spread again, it could no longer dominate due to these parasites. But they would've spread everywhere the Red [Alga] went, and, as the alga was drained of its resources, would've broken off in these places. It's even possible the Red Alga adapted to more extreme climates in order to avoid these parasites. For example, the parasites that couldn't adapt to the cold would fall off, many would die, while some would adapt. We'd see innovations in areas around areas that the Red Alga drifted, where it was too cold. So after the freeze, we'd see the Red drifting towards the cold where the parasites have to drop off and adapt. Now from my view, I need a word for the [descendants] of this ghost species. The reason is that I can't say "animal" if it includes something that already split off. Is there another classification in use? If not, I'd we'll need to come up with one. Maybe the "crucians", because it sounds like "Crew" and "cruise ship", which is the biome I'm interested in, and a reference to the Alchemist Rosicrusians. So we do have some perhaps overlooked predictions here that could prove our conjecture. This ghost species in the fossil record and possibly unique adaptions in areas where the Dread drifted towards the receding ice. The Dread never got its level of power back, reducing it to an emulsifier in processed foods."
+
+**The predictions in that statement, restated in standard terms:** (1) the lineage that first handled iodine as vertebrates do in the thyroid arose attached to red algae; (2) it arose in open-water refuges during the second glaciation; (3) no third global glaciation followed because grazing kept red algae from dominating again; (4) red algae shifted toward cold water, where the grazers were fewer, and new adaptations in the grazers' descendants should cluster near the retreating ice.
+
 ### What has been published that bears on it
 
 *This summary is Claude's, looked up at the author's request on 21 December 2026. I read abstracts, not full papers. None of these authors was writing about this conjecture.*
@@ -326,6 +330,30 @@ On the prediction that the fish "will appear designed to protect" the crew: it c
 
 **The alga letting the occupied patch die.** Not found in PubMed. Coralline algae are known to shed their surface layer, which removes what has settled on it; I state that from general knowledge.
 
+### On the author's later statement: the words, the thyroid, the cold
+
+*This summary is Claude's, looked up on 21 December 2026.*
+
+**What "animal" means now.** The word is defined by ancestry, not by way of life: an animal is any descendant of the last common ancestor of sponges, comb jellies, jellyfish and the two-sided animals. A many-celled organism that does not photosynthesise and is not a fungus is not thereby an animal; slime moulds are an example. On that usage the first multicellular eukaryote of [The Great Tumor](https://github.com/rdleonhard/great-tumor) would be called a multicellular eukaryote and not an animal. I state this from general knowledge.
+
+**Names already in use for parts of the animal tree.** By the published tree, the group with a mouth-to-anus gut is Nephrozoa (Cannon et al. 2016); with the simple worms added it is Bilateria; with jellyfish and corals added it is usually called Planulozoa or Eumetazoa; the group with the thyroid or its forerunner is Chordata. All of these are defined by descent of the host. None is defined by descent of the inherited bacteria, which is the author's rule, so none can be assumed to match his group.
+
+**The proposed names.** A public database of species names (GBIF, searched 21 December 2026) lists no genus called Alchemist. "Crucian" is in use: it is the common English name of a group of carp, the genus *Carassius*, and the database also lists a moth genus *Crucia* and a plant genus *Cruciana*.
+
+**The forerunner of the thyroid.** Lancelets, sea squirts and the young of the most primitive fish have a throat organ, the endostyle, which "has iodine-concentrating and iodine-metabolism activities" and "is considered to be homologous to the follicle of the thyroid gland"; the genes that run the thyroid are switched on there ([Ogasawara 2000](https://doi.org/10.1007/s004270050309)). So the organ belongs to one branch, the chordates.
+
+**The use of iodine is wider than the organ.** A jellyfish polyp can be made to transform with "iodine or thyroxine", and "iodine is used by jellyfish to synthesize jellyfish-thyroxine" ([Spangenberg et al. 1994](https://doi.org/10.1016/0273-1177(94)90408-1)). See also Heyland & Moroz 2005 in section 5.
+
+**Seaweeds lived through the second glaciation.** During the Marinoan, "ca. 654-635 Ma", "oceanic refugia must have existed", "as evidenced by benthic phototrophic macroalgae" preserved between glacial deposits in South China, and habitable open water extended "into mid-latitude coastal oceans" ([Song et al. 2023](https://doi.org/10.1038/s41467-023-37172-x)). The abstract does not say whether those seaweeds were red. They are fossils of the right age to examine under test 2.
+
+**A third glaciation.** There was one, the Gaskiers, before a carbon event dated "between 574.0 ± 4.7 and 567.3 ± 3.0 Ma" ([Rooney et al. 2020](https://doi.org/10.1073/pnas.2002918117)). It is generally held to have been short and not global, which I state from general knowledge.
+
+**Red seaweeds are less defended in cold water today.** Fifty seaweeds from Antarctica, California and Fiji were offered to two grazers. "Red seaweeds (Rhodophyta) of polar and temperate origin were more readily consumed by urchins than were tropical reds", and the authors conclude that "evolutionary pressure from tropical herbivores favored red seaweeds with lower palatability" ([Demko et al. 2017](https://doi.org/10.1002/ecy.1918)). Brown seaweeds showed no such pattern, and one of the two grazers showed none for reds.
+
+**Sponges pass bacteria to their young.** In one sponge, bacteria "from six phyla" were "shown to be vertically transmitted", and "a large fraction of the symbiotic microbial consortium was present in the sexual reproductive stages" ([Gloeckner et al. 2013](https://doi.org/10.1007/s00248-012-0142-7)).
+
+**A bacterium that punctures, spreads and hardens.** Not found. The nearest published tool is the injector of section 3, which punctures.
+
 ### Who went where
 
 *This table is Claude's. The order of branching is from the sources named; entries marked ‡ are from general knowledge.*
@@ -349,6 +377,9 @@ Genetic dating puts the first split "during the Cryogenian" and most of the last
 2. *Look at the algae.* Examine fossil red algae from 600 million years ago and earlier for scars, holes and dead patches with regrowth around them. *Counts against it:* none in a large sample of well-preserved specimens.
 3. *One signal or many.* If the ancestor attached to red algae on a bacterium's signal, sponges, corals, molluscs and urchins should detect that signal through machinery inherited from a common source. *Counts against it:* each group evolved its response separately.
 
+4. *Damage on the seaweeds of the second glaciation.* The seaweed fossils preserved between glacial deposits (Song et al. 2023) should show attachment scars or feeding damage. *Counts against it:* a large sample shows none.
+5. *Cold as a refuge.* Along a line from warm to cold water, red seaweeds should carry fewer attached and grazing animals as the water cools, and the animal groups that feed on red seaweeds in cold water should be recent arrivals descended from warm-water grazers. *Counts against it:* cold-water grazers of red seaweeds are as old as warm-water ones.
+
 ### Claude's pushback
 
 The body the author describes sits at a particular place on the published tree. A worm with a mouth and a separate exit belongs with the two-sided animals, and comb jellies, sponges and jellyfish had branched off before them. So on the published tree this animal would be the predecessor of the two-sided animals and not of all animals. It could be the predecessor of all only if the gut with an exit is as old as animals themselves, which is the first of the two options Presnell and colleagues set out, and then sponges and jellyfish would have lost it.
@@ -356,6 +387,16 @@ The body the author describes sits at a particular place on the published tree. 
 The attachment evidence is from living animals attaching to a kind of red alga that arose after the period, and attaching is not feeding. It shows that animals in five groups respond to red algae and their bacteria. It does not date that response.
 
 The holes of 780 to 740 million years ago are in the right rocks at the right time, but a single cell made them.
+
+*Added 21 December 2026, on the later statement.* Four points.
+
+On sponges: they pass a large bacterial community to their young, so on the author's own premise a sponge has inherited bacteria as other animals do. If the sponge is a dead end, the account needs to say what its inherited bacteria lack that the Alchemist's had.
+
+On the iodine: the organ is found only in chordates, but a jellyfish makes and uses an iodine hormone, and jellyfish branched off before the body the author describes. Either the handling of iodine is older than the Alchemist, or jellyfish are among its descendants. Which of the two the author holds decides what the new word covers.
+
+On the third glaciation: one is recorded. The claim needs to be that no third global one followed.
+
+On the cold: the living pattern runs the way the author says, with red seaweeds in cold water less defended. The authors read it as tropical grazers having shaped tropical seaweeds, which is a different cause from seaweeds retreating to the cold. The two would be told apart by test 5.
 
 ### Leonhard's response
 
@@ -383,6 +424,8 @@ I use these terms in my own notes. I record them here with the date, 21 December
 | Editor | The inherited prokaryote that supplies a host's heritable novelty |
 | OG (original goo), Great Tumor | The first multicellular eukaryote |
 | Pros | Prokaryotes |
+| The Alchemist | The lineage without fossils that I predict fed on red algae and gave rise to later animals (section 7). Named 21 December 2026 |
+| Crucians (proposed, not settled) | The descendants of the Alchemist. Proposed 21 December 2026. "Crucian" is already the common name of a group of carp |
 
 ## Stated from general knowledge, not yet sourced
 
@@ -397,6 +440,7 @@ I use these terms in my own notes. I record them here with the date, 21 December
 - That brown seaweeds are far younger than the period (section 5).
 - That the sponge origin of the sterols reported by Love et al. 2009 has been disputed, and that the earliest-branching animals feed on bacteria and dissolved matter (section 6).
 - That coralline algae shed their surface layer; that arrow worms use their spines to seize prey; that sponges have no gut and jellyfish a gut with one opening; that the rocks holding *Ikaria* are about 555 million years old; and the grouping of the last two rows of the table in section 7 (section 7).
+- The present definition of "animal", the names Planulozoa, Eumetazoa and Chordata as used here, and that the Gaskiers glaciation was short and not global (section 7).
 
 ## How this was made
 
@@ -418,12 +462,14 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Cannon JT et al. (2016). *Nature* 530(7588): 89–93. [10.1038/nature16520](https://doi.org/10.1038/nature16520)
 - Case RJ et al. (2011). *Environmental Microbiology* 13(2): 529–537. [10.1111/j.1462-2920.2010.02356.x](https://doi.org/10.1111/j.1462-2920.2010.02356.x)
 - Conway Morris S, Caron JB (2014). *Nature* 512: 419–422. [10.1038/nature13414](https://doi.org/10.1038/nature13414)
+- Demko AM et al. (2017). *Ecology* 98(9): 2312–2321. [10.1002/ecy.1918](https://doi.org/10.1002/ecy.1918)
 - Ding W et al. (2019). *Biofouling* 35(2): 230–243. [10.1080/08927014.2019.1593384](https://doi.org/10.1080/08927014.2019.1593384)
 - dos Reis M et al. (2015). *Current Biology* 25: 2939–2950. [10.1016/j.cub.2015.09.066](https://doi.org/10.1016/j.cub.2015.09.066)
 - Dunn FS et al. (2022). *Nature Ecology & Evolution* 6: 1095–1104. [10.1038/s41559-022-01807-x](https://doi.org/10.1038/s41559-022-01807-x)
 - Ericson CF et al. (2019). *eLife* 8: e46845. [10.7554/eLife.46845](https://doi.org/10.7554/eLife.46845)
 - Evans SD, Hughes IV, Gehling JG, Droser ML (2020). *PNAS* 117(14): 7845–7850. [10.1073/pnas.2001045117](https://doi.org/10.1073/pnas.2001045117)
 - Ficko-Blean E et al. (2017). *Nature Communications* 8: 1685. [10.1038/s41467-017-01832-6](https://doi.org/10.1038/s41467-017-01832-6)
+- Gloeckner V, Lindquist N, Schmitt S, Hentschel U (2013). *Microbial Ecology* 65(2): 462–474. [10.1007/s00248-012-0142-7](https://doi.org/10.1007/s00248-012-0142-7)
 - Guibet M, Colin S, Barbeyron T, Genicot S, Kloareg B (2007). *Biochemical Journal* 404: 105–114. [10.1042/BJ20061359](https://doi.org/10.1042/BJ20061359)
 - Hehemann JH et al. (2010). *Nature* 464: 908–912. [10.1038/nature08937](https://doi.org/10.1038/nature08937)
 - Heiman CM et al. (2023). *Frontiers in Microbiology* 14: 1264877. [10.3389/fmicb.2023.1264877](https://doi.org/10.3389/fmicb.2023.1264877)
@@ -444,13 +490,17 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Mussini G, Butterfield NJ (2025). *Proceedings of the Royal Society B* 292(2040): 20242806. [10.1098/rspb.2024.2806](https://doi.org/10.1098/rspb.2024.2806)
 - Nagasaka M et al. (2023). *Chemistry & Biodiversity* 20: e202300791. [10.1002/cbdv.202300791](https://doi.org/10.1002/cbdv.202300791)
 - Ngangbam AK et al. (2019). *Marine Drugs* 17(5): 264. [10.3390/md17050264](https://doi.org/10.3390/md17050264)
+- Ogasawara M (2000). *Development Genes and Evolution* 210(5): 231–242. [10.1007/s004270050309](https://doi.org/10.1007/s004270050309)
 - Porter SM (2016). *Proceedings of the Royal Society B* 283(1831): 20160221. [10.1098/rspb.2016.0221](https://doi.org/10.1098/rspb.2016.0221)
 - Presnell JS et al. (2016). *Current Biology* 26(20): 2814–2820. [10.1016/j.cub.2016.08.019](https://doi.org/10.1016/j.cub.2016.08.019)
 - Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
+- Rooney AD et al. (2020). *PNAS* 117(29): 16824–16830. [10.1073/pnas.2002918117](https://doi.org/10.1073/pnas.2002918117)
 - Sarris PF, Ladoukakis ED, Panopoulos NJ, Scoulica EV (2014). *Genome Biology and Evolution* 6(7): 1739–1747. [10.1093/gbe/evu136](https://doi.org/10.1093/gbe/evu136)
 - Schultz DT et al. (2023). *Nature* 618(7963): 110–117. [10.1038/s41586-023-05936-6](https://doi.org/10.1038/s41586-023-05936-6)
 - Slater BJ (2025). *Proceedings of the Royal Society B* 292(2041): 20242386. [10.1098/rspb.2024.2386](https://doi.org/10.1098/rspb.2024.2386)
 - Sneed JM, Sharp KH, Ritchie KB, Paul VJ (2014). *Proceedings of the Royal Society B* 281(1786): 20133086. [10.1098/rspb.2013.3086](https://doi.org/10.1098/rspb.2013.3086)
+- Song H et al. (2023). *Nature Communications* 14: 1564. [10.1038/s41467-023-37172-x](https://doi.org/10.1038/s41467-023-37172-x)
+- Spangenberg DB et al. (1994). *Advances in Space Research* 14(8): 239–247. [10.1016/0273-1177(94)90408-1](https://doi.org/10.1016/0273-1177(94)90408-1)
 - Teas J, Pino S, Critchley A, Braverman LE (2004). *Thyroid* 14(10): 836–841. [10.1089/thy.2004.14.836](https://doi.org/10.1089/thy.2004.14.836)
 - Tebben J et al. (2011). *PLoS ONE* 6(4): e19082. [10.1371/journal.pone.0019082](https://doi.org/10.1371/journal.pone.0019082)
 - Tingley JP et al. (2026). *Nature Communications* 17: 4237. [10.1038/s41467-026-70776-7](https://doi.org/10.1038/s41467-026-70776-7)
