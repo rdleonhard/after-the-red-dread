@@ -462,6 +462,7 @@ I use these terms in my own notes. I record them here with the date, 21 December
 | Rosicruzoa, the Ros | The descendants of the Alchemist. Adopted 21 December 2026. Earlier the same day I called them "Crucians" and then "Rosicrewship"; the name was suggested by Claude at my request |
 | Rosa Crew | The inherited bacteria of the Ros |
 | Phobozoa, the Pho | Every lineage of complex life that came through the Red Dread, whether by facing it or avoiding it. Adopted 21 December 2026; the name was suggested by Claude at my request |
+| Survival of the Defenseless | Persistence of an organism because other organisms feed on it and so keep it: the cultivated side of what is called a cultivation mutualism. Added 21 December 2026; set out in section 1 of the parent paper |
 
 ## Stated from general knowledge, not yet sourced
 
