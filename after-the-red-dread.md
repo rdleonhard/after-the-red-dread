@@ -340,7 +340,7 @@ On the prediction that the fish "will appear designed to protect" the crew: it c
 
 **Names already in use for parts of the animal tree.** By the published tree, the group with a mouth-to-anus gut is Nephrozoa (Cannon et al. 2016); with the simple worms added it is Bilateria; with jellyfish and corals added it is usually called Planulozoa or Eumetazoa; the group with the thyroid or its forerunner is Chordata. All of these are defined by descent of the host. None is defined by descent of the inherited bacteria, which is the author's rule, so none can be assumed to match his group.
 
-**The proposed names.** A public database of species names (GBIF, searched 21 December 2026) lists no genus called Alchemist and nothing under Rosicrewship. "Crucian" is in use: it is the common English name of a group of carp, the genus *Carassius*, and the database also lists a moth genus *Crucia* and a plant genus *Cruciana*.
+**The proposed names.** A public database of species names (GBIF, searched 21 December 2026) lists no genus called Alchemist and nothing under Rosicruzoa or Phobozoa. "Crucian" is in use: it is the common English name of a group of carp, the genus *Carassius*, and the database also lists a moth genus *Crucia* and a plant genus *Cruciana*.
 
 **The forerunner of the thyroid.** Lancelets, sea squirts and the young of the most primitive fish have a throat organ, the endostyle, which "has iodine-concentrating and iodine-metabolism activities" and "is considered to be homologous to the follicle of the thyroid gland"; the genes that run the thyroid are switched on there ([Ogasawara 2000](https://doi.org/10.1007/s004270050309)). So the organ belongs to one branch, the chordates.
 
@@ -406,6 +406,8 @@ On the cold: the living pattern runs the way the author says, with red seaweeds 
 
 "On the pushback: There are two distinctions in my picture: the first is that all complex life faced the Dread. Whatever came out of that is the first distinct group. If we need a name for that group, so be it. The second is the group that attached itself to the Dread like a barnacle. This would be a separate lineage. It's not that sponges are an evolutionary dead end, it's that they are without their bacteria (to the extent not already programmed into their genes, which I assume is not a lot since they'd lack editors, I assume). What does it lack [that] the Alchemist had? It is the quality of the crew. We'd predict more diverse specialists, likely stealing from the crew of the Red Alga. The sponge avoided the Dread, while the Alchemist faced it head on. It's the same with the jelly, which had to adapt in another way, probably avoidance and long periods of inactivity to avoid starvation due to dread. On this note, it's like their eyes can see the deepest penetrating spectrum of light and can lay dormant for long periods deep in the ocean waiting for it. This would be the "all clear" signal that the alga has passed. It would also explain why blue light is the "wake up" signal. This was the most common adaption that the jellies created to avoid the Dread. Probably a school of them couldn't wait any longer for food and had to give its all. This would become the Alchemist. It's possible the Alchemist's hull was very temporary, only able to withstand the Dread up until a point. Then perhaps the escape hatch, another reason for death, perhaps using the corpse for an anchor or as a shield. The iodine in [the first distinction mentioned above; please suggest a name] had a very important function in that it acted as a chemical signal for the jellies that seaweed was overhead. Likely, due to the necessity to collect it, it was likely processed, probably from a bacterial specialist in the crew. One could imagine a jelly finding a dog-like Pro who got excited whenever it [smelled] potent iodine. But, yes, I assume some of the iodine mechanics, but not all, are older than the Alchemist. I wouldn't think a Rosicrewship would [hop] off the Alga, then revert back to a simple jelly. It would be like if Frank Lloyd Wright found himself living in a shack. The thought would occur to him "why don't I just build something nicer?" This wouldn't be the case if Wright was disabled and had his builders die of a virus or something, same with the crew of the Ros (shorthand for Rosicrewship)."
 
+*21 December 2026, later, in my own words:* "The pushback is fine, except that there's clearly a reason they're avoiding the surface during the dark, as much as they can if the light they're looking for is blue. And they have to expend energy to get all the way up there. And keep in mind, there are other strategies here besides waiting for the blue light. But, anyway, "ordinary one" doesn't actually explain anything because a mesh of cells cannot produce a trillion copies that will evolve something that's good for the colony, especially with zero variance (or very close to) of the mitochondria and the highly limited and conservative variance of the archeon. The best adaption it could hope for is to be free of the mesh and reproduce normally. I mean, i'd think it'd be easy to prove mathematically that a jelly couldn't evolve an eye on its own. You'd run the calculations of, given the variance of the mesh, which I assume is already documented many times over, how many generations of jellies would it take to evolve the genes necessary for its current eye? Then run the numbers and you'd find it will never evolve an eye, unless you go into deep time numbers where entropy resets or something. Imagine being meshed with a major mutation. It's cancer. If anything , you'd need to evolve something to kill it and maintain order, or cut the mesh loose. You'd have to have trillions of those high variance major mutations before something beneficial TO THE INDIVIDUAL CELL, NOT THE COLONY, which blind evolution cannot produce. Anyway, yeah a sponge is a good example of a crew that didn't face the Dread. Like a floating ant farm. They made it work and are here today. But the one that came to dominate the food chain, the Rosa Crew (refers specifically to the inherited crew of the Ros) did by mastering alchemy. What was the next major alchemical change? This must've been the liver."
+
 ### What bears on the response
 
 *This summary is Claude's, looked up on 21 December 2026 from the papers cited.*
@@ -419,6 +421,17 @@ On the cold: the living pattern runs the way the author says, with red seaweeds 
 
 6. *The quality of the crew.* The bacteria that two-sided animals pass to their young should include more kinds of specialist than those of sponges and jellyfish, and should carry genes shared with the bacteria of red algae. *Counts against it:* sponges pass on a community as varied, or more so. One sponge passes on bacteria from six phyla (Gloeckner et al. 2013, above), so this test can already be run on published counts.
 7. *The builders died.* The author says a descendant of the Alchemist would not become simple again unless it lost its inherited bacteria. The simplified worms above are the case to check: they should have lost theirs. *Counts against it:* a simplified animal that still carries a full inherited community.
+
+*On the calculation the author proposes. This is Claude's.* A calculation of this kind has been published, and it came out the other way: starting from "a light-sensitive patch" and allowing only "continuous small improvements", "even with a consistently pessimistic approach the time required becomes amazingly short: only a few hundred thousand years" ([Nilsson & Pelger 1994](https://doi.org/10.1098/rspb.1994.0048)). It does not settle the author's point, because it assumes that heritable variation in the eye is available each generation, and that supply is what he denies. Three things bear on the supply. First, the standard account does not have a mutant cell competing inside the body: each animal starts as one cell, a mutation in that cell is in every cell of the animal, and selection acts between animals. Second, in a coral even mutations that arise in the body reach the young: offspring "harbored 50% of the 268 somatic mutations present in their parent" and "grew into healthy juvenile corals" ([Vasquez Kuntz et al. 2022](https://doi.org/10.1126/sciadv.abn0707)). Third, eyes arose "at least eight times" in jellyfish and their relatives, each time "from ancestral photoreceptor cells" already present ([Picciani et al. 2018](https://doi.org/10.1016/j.cub.2018.05.055)). The calculation the author asks for would need the mutation rate per generation, the number of animals alive, and the number of separate changes an eye requires. The first two are measurable. The third is the open quantity, and I do not know of an agreed figure for it. So the calculation can be set up, but I cannot say it would come out as the author expects, and the one published attempt did not.
+
+*On the liver. This summary is Claude's, from the papers cited.*
+
+- **The organ belongs to vertebrates, and its forerunner sits beside the forerunner of the thyroid.** In the lancelet, "the Hatschek's pit, endostyle and hepatic caecum" are "homologous to the precursors of pituitary, thyroid and liver in vertebrates, respectively" ([Li & Zhang 2010](https://doi.org/10.3724/sp.j.1005.2010.00437); the paper is in Chinese and I read only its English abstract). That the liver is where much thyroid hormone is converted to its active form I state from general knowledge.
+- **The chemistry is older than the organ.** A sea anemone has the full set of gene families "that defend against chemical stressors", among them "the cytochromes P450 and other oxidases", making up "about 1% (266/27,200)" of its genes, "similar to the proportion observed in tunicates and humans" ([Goldstone 2008](https://doi.org/10.1007/s10565-008-9107-5)). On the author's terms a sea anemone is a Pho and not a Ros, so this equipment is not special to the Ros.
+- **A published account of why these enzymes are so varied is a chemical war with plants.** Their diversity is put down to "coevolution of plants producing phytoalexins and animals responding with new enzymes to detoxify these chemicals" ([Gonzalez & Nebert 1990](https://doi.org/10.1016/0168-9525(90)90174-5)). This is the published idea nearest to the author's.
+- **Bacteria do this work for an animal, shown by experiment.** Woodrats that eat a highly toxic bush "were unable to consume" its toxins "after the microbiota was disrupted with antibiotics", and animals that had never eaten it ate more after "microbial transplants from experienced donors" ([Kohl et al. 2014](https://doi.org/10.1111/ele.12329)). These are gut bacteria that can be transplanted; the study does not show they are passed from mother to young.
+
+8. *The date of the alchemy.†* If the Rosa Crew won by handling the chemistry of red algae, the detoxifying gene families of the Ros should show a burst of new members dated to the time of the glaciations and after, and some should have come from bacteria. *Counts against it:* the bursts date to the spread of land plants, which is when the published account places them.
 
 *Claude's note on the response.* The author now holds that part of the handling of iodine is older than the Alchemist, which answers the second point of the pushback. On sponges, the answer is a difference of degree in the inherited bacteria, and test 6 is how it would be measured.
 
@@ -444,8 +457,10 @@ I use these terms in my own notes. I record them here with the date, 21 December
 | Editor | The inherited prokaryote that supplies a host's heritable novelty |
 | OG (original goo), Great Tumor | The first multicellular eukaryote |
 | Pros | Prokaryotes |
-| The Alchemist | The lineage without fossils that I predict fed on red algae and gave rise to later animals (section 7). Named 21 December 2026 |
-| Rosicrewship, Ros (proposed, not settled) | A descendant of the Alchemist; the group of all of them. Proposed 21 December 2026, in place of "Crucians", which I proposed earlier the same day and which is the common name of a group of carp |
+| The Alchemist | The lineage without fossils that I predict attached to and fed on red algae; the first of the Ros (section 7). Named 21 December 2026 |
+| Rosicruzoa, the Ros | The descendants of the Alchemist. Adopted 21 December 2026. Earlier the same day I called them "Crucians" and then "Rosicrewship"; the name was suggested by Claude at my request |
+| Rosa Crew | The inherited bacteria of the Ros |
+| Phobozoa, the Pho | Every lineage of complex life that came through the Red Dread, whether by facing it or avoiding it. Adopted 21 December 2026; the name was suggested by Claude at my request |
 
 ## Stated from general knowledge, not yet sourced
 
@@ -462,6 +477,7 @@ I use these terms in my own notes. I record them here with the date, 21 December
 - That coralline algae shed their surface layer; that arrow worms use their spines to seize prey; that sponges have no gut and jellyfish a gut with one opening; that the rocks holding *Ikaria* are about 555 million years old; and the grouping of the last two rows of the table in section 7 (section 7).
 - The present definition of "animal", the names Planulozoa, Eumetazoa and Chordata as used here, and that the Gaskiers glaciation was short and not global (section 7).
 - That blue light reaches deepest in clear sea water, that the receptor setting the daily clock in mammals responds best to blue, and that jellyfish polyps can lie dormant as cysts (section 7).
+- That the liver converts much thyroid hormone to its active form (section 7).
 
 ## How this was made
 
@@ -492,6 +508,8 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Evans SD, Hughes IV, Gehling JG, Droser ML (2020). *PNAS* 117(14): 7845–7850. [10.1073/pnas.2001045117](https://doi.org/10.1073/pnas.2001045117)
 - Ficko-Blean E et al. (2017). *Nature Communications* 8: 1685. [10.1038/s41467-017-01832-6](https://doi.org/10.1038/s41467-017-01832-6)
 - Gloeckner V, Lindquist N, Schmitt S, Hentschel U (2013). *Microbial Ecology* 65(2): 462–474. [10.1007/s00248-012-0142-7](https://doi.org/10.1007/s00248-012-0142-7)
+- Goldstone JV (2008). *Cell Biology and Toxicology* 24(6): 483–502. [10.1007/s10565-008-9107-5](https://doi.org/10.1007/s10565-008-9107-5)
+- Gonzalez FJ, Nebert DW (1990). *Trends in Genetics* 6(6): 182–186. [10.1016/0168-9525(90)90174-5](https://doi.org/10.1016/0168-9525(90)90174-5)
 - Guibet M, Colin S, Barbeyron T, Genicot S, Kloareg B (2007). *Biochemical Journal* 404: 105–114. [10.1042/BJ20061359](https://doi.org/10.1042/BJ20061359)
 - Hehemann JH et al. (2010). *Nature* 464: 908–912. [10.1038/nature08937](https://doi.org/10.1038/nature08937)
 - Heiman CM et al. (2023). *Frontiers in Microbiology* 14: 1264877. [10.3389/fmicb.2023.1264877](https://doi.org/10.3389/fmicb.2023.1264877)
@@ -502,9 +520,11 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Ito M, Watanabe K, Maruyama T, Mori T et al. (2019). *Scientific Reports* 9: 2129. [10.1038/s41598-018-38356-y](https://doi.org/10.1038/s41598-018-38356-y)
 - Jahn MT et al. (2019). *Cell Host & Microbe* 26: 542–550. [10.1016/j.chom.2019.08.019](https://doi.org/10.1016/j.chom.2019.08.019)
 - Kamio M, Nguyen L, Yaldiz S, Derby CD (2010). *Chemistry & Biodiversity* 7: 1183–1197. [10.1002/cbdv.201000006](https://doi.org/10.1002/cbdv.201000006)
+- Kohl KD et al. (2014). *Ecology Letters* 17(10): 1238–1246. [10.1111/ele.12329](https://doi.org/10.1111/ele.12329)
 - Küpper FC et al. (2008). *PNAS* 105(19): 6954–6958. [10.1073/pnas.0709959105](https://doi.org/10.1073/pnas.0709959105)
 - Lang AS, Zhaxybayeva O, Beatty JT (2012). *Nature Reviews Microbiology* 10: 472–482. [10.1038/nrmicro2802](https://doi.org/10.1038/nrmicro2802)
 - Levy O et al. (2007). *Science* 318(5849): 467–470. [10.1126/science.1145432](https://doi.org/10.1126/science.1145432)
+- Li HY, Zhang SC (2010). *Yi Chuan* 32(5): 437–442 (in Chinese). [10.3724/sp.j.1005.2010.00437](https://doi.org/10.3724/sp.j.1005.2010.00437)
 - Loron CC et al. (2018). *Emerging Topics in Life Sciences* 2(2): 247–255. [10.1042/ETLS20170153](https://doi.org/10.1042/ETLS20170153)
 - Love GD et al. (2009). *Nature* 457(7230): 718–721. [10.1038/nature07673](https://doi.org/10.1038/nature07673)
 - Manefield M et al. (1999). *Microbiology* 145: 283–291. [10.1099/13500872-145-2-283](https://doi.org/10.1099/13500872-145-2-283)
@@ -515,7 +535,9 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Mussini G, Butterfield NJ (2025). *Proceedings of the Royal Society B* 292(2040): 20242806. [10.1098/rspb.2024.2806](https://doi.org/10.1098/rspb.2024.2806)
 - Nagasaka M et al. (2023). *Chemistry & Biodiversity* 20: e202300791. [10.1002/cbdv.202300791](https://doi.org/10.1002/cbdv.202300791)
 - Ngangbam AK et al. (2019). *Marine Drugs* 17(5): 264. [10.3390/md17050264](https://doi.org/10.3390/md17050264)
+- Nilsson DE, Pelger S (1994). *Proceedings of the Royal Society B* 256(1345): 53–58. [10.1098/rspb.1994.0048](https://doi.org/10.1098/rspb.1994.0048)
 - Ogasawara M (2000). *Development Genes and Evolution* 210(5): 231–242. [10.1007/s004270050309](https://doi.org/10.1007/s004270050309)
+- Picciani N et al. (2018). *Current Biology* 28(15): 2413–2419. [10.1016/j.cub.2018.05.055](https://doi.org/10.1016/j.cub.2018.05.055)
 - Porter SM (2016). *Proceedings of the Royal Society B* 283(1831): 20160221. [10.1098/rspb.2016.0221](https://doi.org/10.1098/rspb.2016.0221)
 - Presnell JS et al. (2016). *Current Biology* 26(20): 2814–2820. [10.1016/j.cub.2016.08.019](https://doi.org/10.1016/j.cub.2016.08.019)
 - Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
@@ -531,6 +553,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Tebben J et al. (2011). *PLoS ONE* 6(4): e19082. [10.1371/journal.pone.0019082](https://doi.org/10.1371/journal.pone.0019082)
 - Tingley JP et al. (2026). *Nature Communications* 17: 4237. [10.1038/s41467-026-70776-7](https://doi.org/10.1038/s41467-026-70776-7)
 - Vasileiadou A, Karapanagiotis I, Zotou A (2016). *Journal of Chromatography A* 1448: 67–72. [10.1016/j.chroma.2016.04.046](https://doi.org/10.1016/j.chroma.2016.04.046)
+- Vasquez Kuntz KL et al. (2022). *Science Advances* 8(35): eabn0707. [10.1126/sciadv.abn0707](https://doi.org/10.1126/sciadv.abn0707)
 - Vorster AP, Krishnan HC, Cirelli C, Lyons LC (2014). *Sleep* 37: 1453–1463. [10.5665/sleep.3992](https://doi.org/10.5665/sleep.3992)
 - Weinberger F et al. (2007). *Journal of Experimental Botany* 58(15–16): 4365–4372. [10.1093/jxb/erm303](https://doi.org/10.1093/jxb/erm303)
 - Whalan S, Webster NS, Negri AP (2012). *PLoS ONE* 7(1): e30386. [10.1371/journal.pone.0030386](https://doi.org/10.1371/journal.pone.0030386)
