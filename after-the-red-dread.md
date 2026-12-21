@@ -1,0 +1,312 @@
+# After the Red Dread
+
+## A conjecture that the period of red algal dominance ended when a virus destroyed the algae's inherited bacteria, and that the gut, the immune response and the first grazing and swimming animals arose in the hundred million years that followed
+
+21 December 2026 · Robert Donald Leonhard, J.D., LL.M.
+
+> **Working draft, first posted 21 December 2026.** My responses to the pushback are mostly not yet written. Each will be added under its section with its date. An objection I have not yet answered is not one I have conceded.
+
+> **Read this first.** This paper is a conjecture. It has not been tested, and I cannot test it. It is neither proven nor disproven. It depends on the [Ghostwriter conjecture](https://github.com/rdleonhard/ghostwriter-conjecture) and on [The Red Dread](https://github.com/rdleonhard/red-dread): if there was no such period, there is nothing here to end.
+
+> **About the pushback.** I ask Claude, Anthropic's AI model, to give rigorous pushback so that I have to defend my conjectures scientifically. The pushback is Claude's. It is not my view, and printing it does not mean I accept it or the standard explanations it relies on.
+
+> **How each section is laid out.** My view comes first. Then Claude's pushback, written by Claude and signed as such. Then my response. Tests marked † were worked out in discussion with Claude. The claims are mine. Linked papers show only what those papers show.
+
+> **Where this came from.** I made these statements on 20 and 21 December 2026. They were first posted, with their dates, in section 6 of [The Red Dread](https://github.com/rdleonhard/red-dread), where they remain in that repository's history. On 21 December I moved them here to stand as a paper of their own. My statements are quoted as I made them. "After the Red Dread" is a working title.
+
+---
+
+## Where this sits
+
+I set out the history of complex life as a sequence of seven stages. This paper is stage 7.
+
+| Stage | What happens | Where it is argued |
+|---|---|---|
+| 1 | Prokaryotes | Background to all of these papers |
+| 2 | Eukaryotes: single cells that can evolve on their own | [The Ghostwriter conjecture](https://github.com/rdleonhard/ghostwriter-conjecture) |
+| 3 | The first multicellular eukaryote | [The Great Tumor](https://github.com/rdleonhard/great-tumor) |
+| 4 | Prokaryotes expand and adapt on the new food source | [The Great Flourishing](https://github.com/rdleonhard/great-flourishing) |
+| 5 | Two lineages break off the first one | [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees) |
+| 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes (the Cryogenian glaciations), and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
+| **7** | **A virus destroys the red algae's inherited bacteria; the gut, the immune response and the first grazing and swimming animals follow** | **This paper** |
+
+---
+
+## 1. The premise this rests on
+
+A multicellular eukaryote cannot originate a major adaptation on its own. Heritable novelty in multicellular eukaryotes is supplied by prokaryotes that are transmitted vertically with the host germline. That is the Ghostwriter conjecture, argued in [its own paper](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/evolutionary_mechanism.md).
+
+The Red Dread adds a period in which red algae, with their own inherited bacteria, were a pressure on every animal lineage. Neither is re-argued here. This paper asks how that period ended and what came out of it.
+
+---
+
+## 2. How the period ended
+
+### Leonhard's view
+
+*20 December 2026, in my own words:* "Regardless, the Red Dread ended somehow due to an innovation. Probably a fish's skeletal structure? Are the guts protecting the crew from the Dread? Are the fish able to just avoid it all together? Can it charge upward through the Algae easily now?" These are open questions. I have not settled on one.
+
+*20 December 2026, from a longer statement that is printed in full in The Red Dread, section 6:* "Something causes the Red supply to shrink or not grow as fast as its native microbes, who make the desperate decision to betray it and eat it. Red Team wouldn't eat its own colony unless things were already desperate. What made it desperate?"
+
+*20 December 2026, in my own words:* "With our view, the substrate holds its bacteria in check because the crew, the inherited one, designed it that way. What we actually might've seen is the first designed virus that killed the crew. This might've been the innovation that finally ended the Red Dread: the Red Crew getting decimated, leading to the algae being crew-less, then devoured by the non-inherited microbiome. ... If a bacteria learned how to edit a phage at this point, we'd have our contender for the next era."
+
+*21 December 2026, in my own words:* "Yeah, I mean the Red Crew could be the first casualty from the editor. This is what I'm talking about in terms of seriousness of the Red Dread. It was really bad. It may have led to the extermination of the Red Crew, total. That may have been when ended it's terror and reduced it to an additive in the food. It would also explain the reaction some people have to carrageenan. Like microbes that straight up freak out and go to war in the presence of red algae. True that viruses need not be new or designed, but if an arrow is fired and it so happens to hit the king, we could probably conclude that the king was the target. If the virus seemed to target the king, then I think we can conclude that it was the target. Not the other bacteria or anything, but the crew of the most horrifying ship to have ever lived. The GWC needs a powerful reason for a Pro to develop such an odd specialty. Killing the Red Dread seems to fit that role. 96 [million] years before the Cambrian, so it's going to give us some time here. I assume an explosion in phages, leading to lineages dying, hulls becoming husks, and the advent of the immune response. While this is happening, the editor's own colony is doing well, cleaning up the competition. What's the editor's colony during this period? Who are the suspects?"
+
+### What has been published that bears on it
+
+*This summary is Claude's, from the papers cited. Each sentence reports what its source says. None of these authors was writing about this conjecture.*
+
+- **A living red alga is eaten by its own bacteria when its chemistry fails.** The red seaweed *Delisea pulchra* "utilizes a chemical defence - furanones - to inhibit colonization and infection" by a bacterium that otherwise "formed biofilms, invaded and bleached" it. The disease appears in summer, "when ocean temperatures are at their peak and the chemical defences of the alga are reduced" ([Case et al. 2011](https://doi.org/10.1111/j.1462-2920.2010.02356.x)). The furanones work by jamming the signals bacteria use to coordinate ([Manefield et al. 1999](https://doi.org/10.1099/13500872-145-2-283)).
+- **An alga's chemical defence can be made by a bacterium living inside it.** In the green alga *Bryopsis*, "an intracellular bacterial symbiont" makes "a library of complex molecules (the kahalalides) for chemical defense of the host". The bacterium "has lost many essential traits for free living and acts as a factory" ([Zan et al. 2019](https://doi.org/10.1126/science.aaw6732)). This is a green alga. It is not shown for red algae.
+- **Heat wakes a virus that kills an inherited bacterium.** In a wasp, heat raised the density of the virus carried by its inherited bacterium, *Wolbachia*, to "552% higher than the room temperature control", and "in all cases where Wolbachia densities decline due to temperature changes, phage WO densities increase". The authors note that "temperature shock enhances bacteriophage inducibility and the ensuing bacterial mortality" in many bacteria ([Bordenstein & Bordenstein 2011](https://doi.org/10.1371/journal.pone.0029106)).
+- **Bacteria use viruses as weapons against other bacteria.** Bacteria that carry a virus they are immune to can release it on competitors, which "become factories producing more phage". The authors conclude that "the release of temperate phage is superior as a strategy of invasion" ([Brown et al. 2006](https://doi.org/10.1016/j.cub.2006.08.089)).
+
+### The tests†
+
+*Proposed by Claude from the author's statements above.*
+
+1. *The crew makes the defence.* Grow a chemically defended red alga without its inherited bacteria. *Prediction:* it stops making its defence compounds. *Counts against it:* it makes them as before.
+2. *Heat, then virus, then collapse.* In a living red alga that bleaches in warm water, viruses of its resident bacteria should rise, and those bacteria fall, before the invading bacterium takes hold. *Counts against it:* the resident bacteria are unchanged until after the invasion.
+3. *The scar.* The inherited bacteria of living red algae should show a past collapse in numbers near the end of the glaciations, and carry more defences against viruses than their free-living relatives. *Counts against it:* neither.
+4. *The rocks.* Where green algae replace red in the record, 659 to 645 million years ago ([Brocks et al. 2017](https://doi.org/10.1038/nature23457)), bacterial markers should rise against red algal markers before the green algal markers rise. *Counts against it:* a direct replacement with no bacterial interval.
+5. *The next era.* The virus-derived injection systems that bacteria aim at animal cells should date to after the glaciations and before the Cambrian, about 635 to 539 million years ago. *Counts against it:* they are far older than animals.
+6. *No crew left.* Added 21 December 2026, from the author's statement that the Red Crew was exterminated. Living red algae should have no bacteria passed from parent to offspring, only bacteria picked up from the water. *Counts against it:* an inherited bacterium found in red algae. If this holds, tests 1 and 3 cannot be run as written, since they assume such a crew survives.
+
+### Claude's pushback
+
+On the author's question, what made the algae's own bacteria turn on it: the one living case I can cite says the alga's chemical defence dropped first, and that heat was what dropped it. On the author's timeline the nearest equivalent is the warming at the end of each glaciation, which I offer as a suggestion and have not sourced. The living case is one species on one coast, and its trigger is warmth, not ice.
+
+Viruses of bacteria are generally held to be about as old as bacteria, which I state from general knowledge, so the virus in this account is not the first of its kind. Two published routes are open to the author and they differ. In one, a rival bacterium releases a virus as a weapon. In the other, nobody designs anything: heat wakes a dormant virus the crew already carries. The second fits the warming at the end of a glaciation and needs no new invention. From the end of the second glaciation to the start of the Cambrian is about 96 million years on the usual dates, which I also state from general knowledge.
+
+### Leonhard's response
+
+*[The author's reply on whether the virus was aimed at the crew is in his statement of 21 December 2026 above, beginning "True that viruses need not be new or designed". The rest is not yet written.]*
+
+---
+
+## 3. The suspects
+
+### Leonhard's view
+
+*21 December 2026, from my statement in section 2:* "I assume an explosion in phages, leading to lineages dying, hulls becoming husks, and the advent of the immune response. While this is happening, the editor's own colony is doing well, cleaning up the competition. What's the editor's colony during this period? Who are the suspects?"
+
+*And from my statement of 20 December in section 2:* "If a bacteria learned how to edit a phage at this point, we'd have our contender for the next era."
+
+### Candidates
+
+*Candidates, 21 December 2026. Listed by Claude at the author's request, from what living bacteria are published to do. None is shown to have done anything 600 million years ago, and every group named is older than the period.*
+
+- **Bacteria have turned virus parts into tools that act on animals.** The larva of a marine tubeworm transforms into its adult form when a bacterium releases "phage tail-like contractile injection systems" that deliver a protein into it ([Ericson et al. 2019](https://doi.org/10.7554/eLife.46845)).
+- ***Pseudoalteromonas*.** One species is the source of an enzyme that breaks down carrageenan, a sugar "found in the cell walls of red seaweeds" ([Guibet et al. 2007](https://doi.org/10.1042/BJ20061359)). Another fires the virus-tail injectors that make tubeworm larvae transform (Ericson et al. 2019, above). The same genus eats red algae and uses a tamed virus on animals.
+- **The marine relatives of gut *Bacteroides*.** A marine member of this group digests the wall sugars of red algae, and its genes for doing so have passed to *Bacteroides* in the human gut ([Hehemann et al. 2010](https://doi.org/10.1038/nature08937)). In guinea pigs the gut inflammation that carrageenan causes is made worse by *Bacteroides vulgatus*, through proteins on the bacterium's surface ([Breeling et al. 1988](https://doi.org/10.1128/iai.56.7.1754-1759.1988)). This is the published result nearest to the author's remark about carrageenan.
+- **The group that includes *Ruegeria*.** A *Ruegeria* is the bacterium that invades and bleaches the red alga in section 2 (Case et al. 2011, above). Virus-like particles that bacteria make from tamed viruses, and use to pass their own genes around, are known "in a wide range of prokaryotes" ([Lang, Zhaxybayeva & Beatty 2012](https://doi.org/10.1038/nrmicro2802)); that *Ruegeria*'s relatives are among the best-known makers of them I state from general knowledge.
+- **The bacteria living in sponges, with their viruses.** Viruses of sponge bacteria carry a protein that "modulates the eukaryotic host immune response against bacteria", and the authors predict that it serves "to facilitate coexistence in the tripartite interplay between phages, symbionts, and sponges" ([Jahn et al. 2019](https://doi.org/10.1016/j.chom.2019.08.019)). This is a crew whose virus works for it, in one of the oldest animal groups.
+
+*When* Pseudoalteromonas *got its injector. Looked up by Claude at the author's request, 21 December 2026.* No published date was found. What the literature does say:
+
+- The family of injectors is old. One study concludes that the change from virus tail to injector "occurred in bacteria early in evolution and only once", and that the gene clusters "have been horizontally transferred to some of the bacterial lineages and to the Archaea" ([Sarris et al. 2014](https://doi.org/10.1093/gbe/evu136)). No figure in years is given.
+- In *Pseudoalteromonas* it is not a fixed inheritance. Only "9 of 19 sequenced *P. luteoviolacea* genomes" carry the genes ([Alker et al. 2020](https://doi.org/10.1111/1462-2920.15211)), and a survey of marine biofilms found "mac genes transfers among different microbial taxa", including between *Pseudoalteromonas* and the unrelated *Streptomyces* ([Ding et al. 2019](https://doi.org/10.1080/08927014.2019.1593384)).
+- The same injectors are "lethal to larvae of the cnidarian *Hydractinia*" (Alker et al. 2020).
+- A 2023 review states that how such injectors arise "remains unclear" ([Heiman et al. 2023](https://doi.org/10.3389/fmicb.2023.1264877)).
+
+So the tool is far older than the period, and *Pseudoalteromonas* holds its copy by transfer, patchily, at a date nobody has measured. Comparing the family tree of the injector genes with the family tree of the bacteria that carry them could put bounds on that date. That is test 5 of section 2 applied to this suspect.
+
+### Claude's pushback
+
+Every group named is older than the event, so being found near the scene today does not place any of them there then. The tool is older too: the injector family arose early in the history of bacteria. And within the lead suspect the injector is present in about half the sequenced strains of one species, which means it is being gained and lost on short timescales. That makes it hard to tie its presence in any living bacterium to something that happened 600 million years ago.
+
+### Leonhard's response
+
+*[Not yet written.]*
+
+---
+
+## 4. Eating the red algae
+
+### Leonhard's view
+
+*21 December 2026, in my own words:* "Yeah, so maybe the enzyme is similar to sleep in its bottle neck adaptions to the red dread. Seems like an odd thing to [have] for non-seaweed eating animals. ... Anyway, I'd like to know where the enzyme came from. Was it feeding on something else, then [hopped] to red algae?"
+
+*21 December 2026, in my own words:* "Yeah, it could be fundamental, one of the crew that used to feed on the OG, later adapted to sting the Red? Does any animal sting the red? Does it have the enzyme? It's interesting that an adaption might've been to use the iodine and bromine for some reason. We might have a bit of a predator here, something that stalks and devours the toxins. What would that even be?"
+
+### What has been published that bears on it
+
+*This summary is Claude's, from the papers cited.*
+
+- **On living reefs, what stops the harm is being eaten.** In the study of seaweeds that kill coral tissue on contact, the seaweeds "were rapidly consumed when placed on a Pacific reef protected from fishing", and the authors conclude that "herbivory will suppress seaweeds and lower frequency of allelopathic damage to corals" ([Rasher & Hay 2010](https://doi.org/10.1073/pnas.0912095107)).
+- **Gut bacteria have acquired the genes to digest red algae.** Enzymes that break down porphyran, a sugar "from marine red algae of the genus *Porphyra*", were "transferred to the gut bacterium *Bacteroides plebeius*" from marine bacteria, and are frequent in people who eat seaweed ([Hehemann et al. 2010](https://doi.org/10.1038/nature08937)).
+- **Carrageenan and a gut bacterium.** In guinea pigs the gut inflammation that carrageenan causes is made worse by *Bacteroides vulgatus*, through proteins on the bacterium's surface ([Breeling et al. 1988](https://doi.org/10.1128/iai.56.7.1754-1759.1988)). This is the published result nearest to the author's remark about carrageenan in section 2.
+- **An animal that eats red algae and keeps their chemistry: the sea hare.** Sea hares "are thought to produce" the deterrent in their purple ink "from phycoerythrin, a photosynthetic pigment in their red-algal diet" ([Kamio et al. 2010](https://doi.org/10.1002/cbdv.201000006)). Bromine- and chlorine-bearing compounds are recovered from the digestive organ of a sea hare, in a study that also traces "the types of red algae" it feeds on ([Nagasaka et al. 2023](https://doi.org/10.1002/cbdv.202300791)). The sea hare also sleeps: its rest "fulfills all invertebrate characteristics of sleep" ([Vorster et al. 2014](https://doi.org/10.5665/sleep.3992)).
+- **Whether the sea hare's gut bacteria carry the red-algal enzymes: not found.** The nearest study shows that the gut bacteria of a sea hare carry genes for digesting a sugar of brown seaweeds, and that the set of genes shifts with what the animal is fed ([Ito et al. 2019](https://doi.org/10.1038/s41598-018-38356-y)). I found no report on enzymes for agar or carrageenan in sea hare gut bacteria.
+- **Not found.** I know of no animal that stings red algae, and of no animal that makes a carrageenan enzyme itself. In the cases above the digesting is done by bacteria in the gut.
+
+*When the carrageenan enzymes arose. Looked up by Claude at the author's request, 21 December 2026.* No published date was found. What the literature does say:
+
+- **They were adapted from an older enzyme.** The family that holds one kind of carrageenan enzyme also holds enzymes for other sugars, and their likeness "has arisen through gene duplication, likely from an ancestral protein with laminarinase activity" ([Barbeyron et al. 1998](https://doi.org/10.1093/oxfordjournals.molbev.a025952)).
+- **The ability arose more than once.** The enzyme for the most heavily sulfated carrageenan belongs to "a new family" that is "unrelated to" the families holding the other two kinds (Guibet et al. 2007, above).
+- **The full pathway was assembled in steps.** It is "well conserved in marine Bacteroidetes but modified in other phyla", and "may be the result of multiple evolutionary events including gene duplications and horizontal gene transfers" ([Ficko-Blean et al. 2017](https://doi.org/10.1038/s41467-017-01832-6)).
+- **Gut bacteria of land animals carry it.** Carrageenan digestion "is widespread among geographically and taxonomically distinct ruminants", "a latent trait" carried by their gut bacteria, in pathways "structurally distinct from those found in marine bacteria, highlighting a complex and ancient evolutionary history" ([Tingley et al. 2026](https://doi.org/10.1038/s41467-026-70776-7)). The abstract gives no date.
+- **A limit from the algae themselves.** An enzyme for carrageenan cannot be older than algae that make carrageenan. One dated family tree puts the origin of the main class of red seaweeds at "approximately 943 (817-1,049) million years ago", and the split that produced the subclass containing the carrageenan-making seaweeds at about "508 (442-580)" million years ago ([Yang et al. 2016](https://doi.org/10.1038/srep21361)). That carrageenan is confined to that subclass I state from general knowledge.
+
+So the enzymes have no measured date, and on these figures carrageenan itself may be younger than the period: its makers appear after the glaciations and about the start of the Cambrian. Enzymes for the older wall sugars of red algae, such as porphyran, are the ones whose date would bear on the period.
+
+*Where the enzyme came from.* On the published account, yes. One kind of carrageenan enzyme arose by duplication from an enzyme for laminarin-type sugars (Barbeyron et al. 1998), so a copy of an older feeding enzyme was turned to the wall sugars of red algae. Sugars of that older type are made by many eukaryotes, which I state from general knowledge; if so, the ancestor was already feeding on eukaryotes, and this enzyme family is a candidate for test 2 of [The Great Flourishing](https://github.com/rdleonhard/great-flourishing). The origin of the unrelated family is not known to me.
+
+### Claude's pushback
+
+Of the four candidates the author names in section 2, the gut is the one with published support. Where seaweeds harm animals today, grazing is what holds them back, and the genes for digesting red algae sit in gut bacteria and came from bacteria outside. That is a case of resident bacteria turning the hazard into food, which is the kind of innovation the author's premise calls for. It is a recent case in humans and says nothing about when such a thing first happened. The skeleton is the weakest of the four: the harm described in The Red Dread, section 3, is done by compounds on contact with soft tissue, which bone does not cover, and the first fish, about 520 million years ago on the usual dating, come more than 100 million years after the glaciations that The Red Dread, section 6, says ended red algal dominance. I state the date of the first fish from general knowledge. If fish ended the period, it lasted well past the ice, and there are then two endings that need to be told apart: the end of the algae's dominance, and the end of the animals' exposure.
+
+Two further limits. The enzymes described here sit in bacteria picked up from food and the surroundings, and on the author's own rule only bacteria passed down with the germline count as the editor. And the sea hare and the other grazers are late arrivals that show the pattern today. They show that an animal and its bacteria can take up the chemistry of red algae. They do not show that this happened when the period ended.
+
+### Leonhard's response
+
+*[The author's reply on whether the enzyme belongs to the inherited bacteria is in his statement of 21 December 2026 above, beginning "Yeah, it could be fundamental". The rest is not yet written.]*
+
+---
+
+## 5. Iodine and bromine
+
+### Leonhard's view
+
+*21 December 2026, from my statement in section 4:* "It's interesting that an adaption might've been to use the iodine and bromine for some reason."
+
+### What has been published that bears on it
+
+*This summary is Claude's, from the papers cited.*
+
+- **Thyroid hormone is an iodine compound, and may first have come from food.** Thyroid hormones are "built from tyrosine and iodine", and one proposal holds that "exogenous sources of TH (from food) may have been ancestral", with animals later evolving to make their own ([Heyland & Moroz 2005](https://doi.org/10.1242/jeb.01877)). A red alga defends itself with iodine and bromine chemistry ([Weinberger et al. 2007](https://doi.org/10.1093/jxb/erm303); see [The Red Dread](https://github.com/rdleonhard/red-dread/blob/main/the-red-dread.md), section 3).
+- **Every animal needs bromine.** Bromide is "a required cofactor" for the cross-links in the collagen sheet that underlies animal tissues, and "bromine is an essential trace element for all animals" ([McCall et al. 2014](https://doi.org/10.1016/j.cell.2014.05.009)). With iodine in thyroid hormone, that makes two elements central to the red alga's chemistry on which animal bodies depend.
+- **Bacteria that consume the bromine compounds.** Bacteria living in a marine sponge strip the bromine from brominated compounds, and carry gene motifs suggesting they gain energy by doing so ([Ahn et al. 2003](https://doi.org/10.1128/AEM.69.7.4159-4166.2003)). Here the compounds are the sponge's own.
+- **The purple dye of antiquity is a bromine compound from a sea snail.** Tyrian purple is taken from the glands of murex snails, and its colouring components include "6,6'-dibromoindigotin" ([Vasileiadou, Karapanagiotis & Zotou 2016](https://doi.org/10.1016/j.chroma.2016.04.046)). How the snail makes it "is not currently known". Bacteria cultured from the dye gland of one such snail carry a bromine-handling enzyme and can make the dye's brominated precursor, which "supports a potential role for symbiotic *Bacillus* spp. in the biosynthesis of Tyrian purple" ([Ngangbam et al. 2019](https://doi.org/10.3390/md17050264)).
+- **On the author's question about goitre.** A goitre is an enlarged thyroid gland, and iodine deficiency is its classic cause; goitre is one of the standard measures of a population's iodine supply ([Zimmermann 2009](https://doi.org/10.1210/er.2009-0011)). I found nothing linking goitre to the carrageenan enzyme or to gut bacteria.
+
+### Claude's pushback
+
+Needing bromine and iodine has an ordinary explanation. Both are dissolved in sea water, so any animal that arose in the sea had them to hand whether or not red algae were present. The dependence alone does not point at red algae. What would is a sign that animals first took these elements in the organic forms that algae make, and the food-first proposal for thyroid hormone is the nearest published idea to that.
+
+### Leonhard's response
+
+*[Not yet written.]*
+
+---
+
+## 6. The animals that came out of it
+
+### Leonhard's view
+
+*20 December 2026, from a longer statement that is printed in full in The Red Dread, section 6:* "The fish comes out as built to survive the dread. Prediction: its prime mission is protecting the crew, so that it will appear designed to protect it."
+
+*21 December 2026, in my own words:* "Yeah, I mean it'd be interesting if The Red Dread, and this was kind of my question, led to the rise of mollusc. I'd imagine a jelly just getting really good at withstanding the dread, processing whatever comes out of it, using it, feeding on it, living on it. Becoming a target itself by predators, shelling up, eventually bringing the shell inwards to become vertebras? Is that how it happened? As always, the goal of complex life evolution is the selfish crew."
+
+### What has been published that bears on it
+
+*This summary is Claude's, from the papers cited.*
+
+- **A mollusc-like grazer with a gut does appear in the window.** The mollusc-like *Kimberella* is older than "555.3 +/- 0.3 million years" ([Martin et al. 2000](https://doi.org/10.1126/science.288.5467.841)), which is between the end of the glaciations and the Cambrian. Molecules preserved in its gut show that it "possessed a gut and shared a diet of green algae and bacteria", with gut chemistry "already comparable to extant invertebrates" ([Bobrovskiy et al. 2022](https://doi.org/10.1016/j.cub.2022.10.051)). The diet found is green algae, not red.
+- **The first fish had no shell to bring inward.** The earliest fish are described as "un-skeletonized jawless vertebrates", with "a notochord" and "a pair of prominent camera-type eyes" ([Conway Morris & Caron 2014](https://doi.org/10.1038/nature13414)). The backbone forms around that notochord.
+- **Molluscs and vertebrates are separate lines.** On the standard family tree the two descend from a common worm-like ancestor and neither descends from the other, which I state from general knowledge. Shells have been brought inside the body within the molluscs, in cuttlefish, squid and sea hares, and that line leads to squid, not to fish.
+- **The first fossils of sea hares: no date found.** Sea slugs as a group have "a poor fossil record" because their shells are reduced or lost, and a molecular clock places the change from snails to slugs in the Paleozoic ([Medina et al. 2011](https://doi.org/10.1016/j.margen.2010.12.006)).
+
+### The order of events
+
+*This table is Claude's. Dates marked ‡ are from general knowledge and are not sourced here.*
+
+| Event | Date, million years ago | Source |
+|---|---|---|
+| Red algae proliferate | by about 800 | Brocks et al. 2023, cited in The Red Dread |
+| Green algae replace red in the record | 659 to 645 | [Brocks et al. 2017](https://doi.org/10.1038/nature23457) |
+| Second glaciation ends | about 635 ‡ | |
+| Red seaweeds with mineral skeletons arise | about 579 (543 to 617) | [Yang et al. 2016](https://doi.org/10.1038/srep21361) |
+| A mollusc-like grazer with a gut | before 555 | Martin et al. 2000; Bobrovskiy et al. 2022 |
+| Cambrian begins | about 539 ‡ | |
+| First fish, without mineral skeletons | early Cambrian | Conway Morris & Caron 2014 |
+| Subclass with the carrageenan-making seaweeds splits off | about 508 (442 to 580) | Yang et al. 2016 |
+
+### Claude's pushback
+
+The first half of the author's picture has support: a mollusc-like grazer with a gut appears in the window he names. The second half does not. Vertebrates did not come from molluscs, and the first fish were soft-bodied, so whatever protected the inherited bacteria in the earliest fish was not a skeleton. The first fish also come about 100 million years after the glaciations.
+
+On the prediction that the fish "will appear designed to protect" the crew: it cannot fail as worded, since any feature of a fish can be read that way afterwards. It becomes a test if it names a feature in advance that protects the inherited bacteria at a cost to the fish itself.
+
+### Leonhard's response
+
+*On the pushback about the fish, 20 December 2026, in my own words:* "Your pushback is a heuristic that I don't feel the need to otherwise address, not that I don't appreciate it."
+
+*[The rest is not yet written.]*
+
+---
+
+## 7. What would count against the whole
+
+*[Not yet written. Candidates drawn from the sections above, for the author's decision: an inherited bacterium found in living red algae, if the extermination was total; red algae that make their defence compounds without any bacteria; no bacterial interval in the rocks where green algae replace red; the virus-derived injectors that act on animals shown to be far older than animals; The Red Dread failing its own tests; the Ghostwriter conjecture failing one of its stated tests.]*
+
+---
+
+## My shorthand
+
+I use these terms in my own notes. I record them here with the date, 21 December 2026.
+
+| My term | Standard description |
+|---|---|
+| The Red | Red algae together with their associated prokaryotes |
+| Red Dread | The period of universal exposure to red algae, set out in the paper of that name |
+| Red Crew, Red Team | The inherited bacteria of red algae |
+| Crew | The vertically transmitted prokaryotic consortium of a host |
+| Hull | The body of a multicellular host |
+| Editor | The inherited prokaryote that supplies a host's heritable novelty |
+| OG (original goo), Great Tumor | The first multicellular eukaryote |
+| Pros | Prokaryotes |
+
+## Stated from general knowledge, not yet sourced
+
+- That the first fish date to about 520 million years ago (section 4).
+- That the end of each Cryogenian glaciation was a time of rapid warming (section 2).
+- That viruses of bacteria are about as old as bacteria, and that the second Cryogenian glaciation ended about 635 million years ago and the Cambrian began about 539 million years ago (sections 2 and 6).
+- That the relatives of *Ruegeria* are well-known makers of virus-like gene transfer particles, and that sponges are among the oldest animal groups (section 3).
+- That carrageenan is made only by seaweeds of one subclass of red algae (section 4).
+- That laminarin-type sugars are made by many eukaryotes (section 4).
+- That molluscs and vertebrates descend separately from a common ancestor, and that cuttlefish, squid and sea hares carry their shells inside the body (section 6).
+- That bromine and iodine are dissolved in sea water (section 5).
+
+## How this was made
+
+The claims are the author's, quoted as he made them on 20 and 21 December 2026. Claude, Anthropic's AI model, wrote the sections headed "Claude's pushback", the summaries of published work, the candidate list and the table, proposed the tests marked †, and assembled this paper from section 6 of The Red Dread at the author's direction. Every source linked here was checked in PubMed on 20 or 21 December 2026; quotations are from the abstracts.
+
+## References
+
+- Ahn YB, Rhee SK, Fennell DE, Kerkhof LJ, Hentschel U et al. (2003). *Applied and Environmental Microbiology* 69(7): 4159–4166. [10.1128/AEM.69.7.4159-4166.2003](https://doi.org/10.1128/AEM.69.7.4159-4166.2003)
+- Alker AT et al. (2020). *Environmental Microbiology* 22(11): 4689–4701. [10.1111/1462-2920.15211](https://doi.org/10.1111/1462-2920.15211)
+- Barbeyron T, Gerard A, Potin P, Henrissat B, Kloareg B (1998). *Molecular Biology and Evolution* 15(5): 528–537. [10.1093/oxfordjournals.molbev.a025952](https://doi.org/10.1093/oxfordjournals.molbev.a025952)
+- Bobrovskiy I, Nagovitsyn A, Hope JM, Luzhnaya E, Brocks JJ (2022). *Current Biology* 32: 5382–5389. [10.1016/j.cub.2022.10.051](https://doi.org/10.1016/j.cub.2022.10.051)
+- Bordenstein SR, Bordenstein SR (2011). *PLoS ONE* 6(12): e29106. [10.1371/journal.pone.0029106](https://doi.org/10.1371/journal.pone.0029106)
+- Breeling JL, Onderdonk AB, Cisneros RL, Kasper DL (1988). *Infection and Immunity* 56(7): 1754–1759. [10.1128/iai.56.7.1754-1759.1988](https://doi.org/10.1128/iai.56.7.1754-1759.1988)
+- Brocks JJ et al. (2017). *Nature* 548: 578–581. [10.1038/nature23457](https://doi.org/10.1038/nature23457)
+- Brown SP, Le Chat L, De Paepe M, Taddei F (2006). *Current Biology* 16(20): 2048–2052. [10.1016/j.cub.2006.08.089](https://doi.org/10.1016/j.cub.2006.08.089)
+- Case RJ et al. (2011). *Environmental Microbiology* 13(2): 529–537. [10.1111/j.1462-2920.2010.02356.x](https://doi.org/10.1111/j.1462-2920.2010.02356.x)
+- Conway Morris S, Caron JB (2014). *Nature* 512: 419–422. [10.1038/nature13414](https://doi.org/10.1038/nature13414)
+- Ding W et al. (2019). *Biofouling* 35(2): 230–243. [10.1080/08927014.2019.1593384](https://doi.org/10.1080/08927014.2019.1593384)
+- Ericson CF et al. (2019). *eLife* 8: e46845. [10.7554/eLife.46845](https://doi.org/10.7554/eLife.46845)
+- Ficko-Blean E et al. (2017). *Nature Communications* 8: 1685. [10.1038/s41467-017-01832-6](https://doi.org/10.1038/s41467-017-01832-6)
+- Guibet M, Colin S, Barbeyron T, Genicot S, Kloareg B (2007). *Biochemical Journal* 404: 105–114. [10.1042/BJ20061359](https://doi.org/10.1042/BJ20061359)
+- Hehemann JH et al. (2010). *Nature* 464: 908–912. [10.1038/nature08937](https://doi.org/10.1038/nature08937)
+- Heiman CM et al. (2023). *Frontiers in Microbiology* 14: 1264877. [10.3389/fmicb.2023.1264877](https://doi.org/10.3389/fmicb.2023.1264877)
+- Heyland A, Moroz LL (2005). *Journal of Experimental Biology* 208: 4355–4361. [10.1242/jeb.01877](https://doi.org/10.1242/jeb.01877)
+- Ito M, Watanabe K, Maruyama T, Mori T et al. (2019). *Scientific Reports* 9: 2129. [10.1038/s41598-018-38356-y](https://doi.org/10.1038/s41598-018-38356-y)
+- Jahn MT et al. (2019). *Cell Host & Microbe* 26: 542–550. [10.1016/j.chom.2019.08.019](https://doi.org/10.1016/j.chom.2019.08.019)
+- Kamio M, Nguyen L, Yaldiz S, Derby CD (2010). *Chemistry & Biodiversity* 7: 1183–1197. [10.1002/cbdv.201000006](https://doi.org/10.1002/cbdv.201000006)
+- Lang AS, Zhaxybayeva O, Beatty JT (2012). *Nature Reviews Microbiology* 10: 472–482. [10.1038/nrmicro2802](https://doi.org/10.1038/nrmicro2802)
+- Manefield M et al. (1999). *Microbiology* 145: 283–291. [10.1099/13500872-145-2-283](https://doi.org/10.1099/13500872-145-2-283)
+- Martin MW et al. (2000). *Science* 288: 841–845. [10.1126/science.288.5467.841](https://doi.org/10.1126/science.288.5467.841)
+- McCall AS et al. (2014). *Cell* 157: 1380–1392. [10.1016/j.cell.2014.05.009](https://doi.org/10.1016/j.cell.2014.05.009)
+- Medina M et al. (2011). *Marine Genomics* 4: 51–59. [10.1016/j.margen.2010.12.006](https://doi.org/10.1016/j.margen.2010.12.006)
+- Nagasaka M et al. (2023). *Chemistry & Biodiversity* 20: e202300791. [10.1002/cbdv.202300791](https://doi.org/10.1002/cbdv.202300791)
+- Ngangbam AK et al. (2019). *Marine Drugs* 17(5): 264. [10.3390/md17050264](https://doi.org/10.3390/md17050264)
+- Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
+- Sarris PF, Ladoukakis ED, Panopoulos NJ, Scoulica EV (2014). *Genome Biology and Evolution* 6(7): 1739–1747. [10.1093/gbe/evu136](https://doi.org/10.1093/gbe/evu136)
+- Tingley JP et al. (2026). *Nature Communications* 17: 4237. [10.1038/s41467-026-70776-7](https://doi.org/10.1038/s41467-026-70776-7)
+- Vasileiadou A, Karapanagiotis I, Zotou A (2016). *Journal of Chromatography A* 1448: 67–72. [10.1016/j.chroma.2016.04.046](https://doi.org/10.1016/j.chroma.2016.04.046)
+- Vorster AP, Krishnan HC, Cirelli C, Lyons LC (2014). *Sleep* 37: 1453–1463. [10.5665/sleep.3992](https://doi.org/10.5665/sleep.3992)
+- Weinberger F et al. (2007). *Journal of Experimental Botany* 58(15–16): 4365–4372. [10.1093/jxb/erm303](https://doi.org/10.1093/jxb/erm303)
+- Yang EC, Boo SM, Bhattacharya D, Saunders GW et al. (2016). *Scientific Reports* 6: 21361. [10.1038/srep21361](https://doi.org/10.1038/srep21361)
+- Zan J et al. (2019). *Science* 364(6445): eaaw6732. [10.1126/science.aaw6732](https://doi.org/10.1126/science.aaw6732)
+- Zimmermann MB (2009). *Endocrine Reviews* 30: 376–408. [10.1210/er.2009-0011](https://doi.org/10.1210/er.2009-0011)
