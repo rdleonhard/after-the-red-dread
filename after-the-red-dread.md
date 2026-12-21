@@ -52,6 +52,8 @@ The Red Dread adds a period in which red algae, with their own inherited bacteri
 
 *21 December 2026, in my own words:* "Yeah, I mean the Red Crew could be the first casualty from the editor. This is what I'm talking about in terms of seriousness of the Red Dread. It was really bad. It may have led to the extermination of the Red Crew, total. That may have been when ended it's terror and reduced it to an additive in the food. It would also explain the reaction some people have to carrageenan. Like microbes that straight up freak out and go to war in the presence of red algae. True that viruses need not be new or designed, but if an arrow is fired and it so happens to hit the king, we could probably conclude that the king was the target. If the virus seemed to target the king, then I think we can conclude that it was the target. Not the other bacteria or anything, but the crew of the most horrifying ship to have ever lived. The GWC needs a powerful reason for a Pro to develop such an odd specialty. Killing the Red Dread seems to fit that role. 96 [million] years before the Cambrian, so it's going to give us some time here. I assume an explosion in phages, leading to lineages dying, hulls becoming husks, and the advent of the immune response. While this is happening, the editor's own colony is doing well, cleaning up the competition. What's the editor's colony during this period? Who are the suspects?"
 
+*21 December 2026, later, in my own words:* "Yeah, Claude, we have adaptions, I assume slugs is what did the Dread in. The jellies became predators. Maybe scant fossil record, but I imagine something devoured the Red, causing its decline and the green takeover. It's toxins became a tasty snack."
+
 ### What has been published that bears on it
 
 *This summary is Claude's, from the papers cited. Each sentence reports what its source says. None of these authors was writing about this conjecture.*
@@ -68,7 +70,7 @@ The Red Dread adds a period in which red algae, with their own inherited bacteri
 1. *The crew makes the defence.* Grow a chemically defended red alga without its inherited bacteria. *Prediction:* it stops making its defence compounds. *Counts against it:* it makes them as before.
 2. *Heat, then virus, then collapse.* In a living red alga that bleaches in warm water, viruses of its resident bacteria should rise, and those bacteria fall, before the invading bacterium takes hold. *Counts against it:* the resident bacteria are unchanged until after the invasion.
 3. *The scar.* The inherited bacteria of living red algae should show a past collapse in numbers near the end of the glaciations, and carry more defences against viruses than their free-living relatives. *Counts against it:* neither.
-4. *The rocks.* Where green algae replace red in the record, 659 to 645 million years ago ([Brocks et al. 2017](https://doi.org/10.1038/nature23457)), bacterial markers should rise against red algal markers before the green algal markers rise. *Counts against it:* a direct replacement with no bacterial interval.
+4. *The rocks.* Markers of red algae rise before the first glaciation ([Zumberge, Rocher & Love 2020](https://doi.org/10.1111/gbi.12378)), and the marker of green algae emerges during the glaciations, 720 to 635 million years ago ([Hoshino et al. 2017](https://doi.org/10.1126/sciadv.1700887)). Between the two, bacterial markers should rise against red algal markers before the green algal markers rise. *Counts against it:* a direct replacement with no bacterial interval.
 5. *The next era.* The virus-derived injection systems that bacteria aim at animal cells should date to after the glaciations and before the Cambrian, about 635 to 539 million years ago. *Counts against it:* they are far older than animals.
 6. *No crew left.* Added 21 December 2026, from the author's statement that the Red Crew was exterminated. Living red algae should have no bacteria passed from parent to offspring, only bacteria picked up from the water. *Counts against it:* an inherited bacterium found in red algae. If this holds, tests 1 and 3 cannot be run as written, since they assume such a crew survives.
 
@@ -77,6 +79,10 @@ The Red Dread adds a period in which red algae, with their own inherited bacteri
 On the author's question, what made the algae's own bacteria turn on it: the one living case I can cite says the alga's chemical defence dropped first, and that heat was what dropped it. On the author's timeline the nearest equivalent is the warming at the end of each glaciation, which I offer as a suggestion and have not sourced. The living case is one species on one coast, and its trigger is warmth, not ice.
 
 Viruses of bacteria are generally held to be about as old as bacteria, which I state from general knowledge, so the virus in this account is not the first of its kind. Two published routes are open to the author and they differ. In one, a rival bacterium releases a virus as a weapon. In the other, nobody designs anything: heat wakes a dormant virus the crew already carries. The second fits the warming at the end of a glaciation and needs no new invention. From the end of the second glaciation to the start of the Cambrian is about 96 million years on the usual dates, which I also state from general knowledge.
+
+*Added 21 December 2026, on the author's later statement that grazers did it.* Two things in the record bear on this. The published reason for the rise of green algae is a change in their own membranes: the green algal sterol "emerged in the Cryogenian", gives membranes "a density advantage in large temperature fluctuations", and "heralded the rise of green algae to global dominance", with the glaciations "an evolutionary stimulant, not a bottleneck" ([Hoshino et al. 2017](https://doi.org/10.1126/sciadv.1700887)). That account has the ice favouring the green algae and needs nothing to have eaten the red. And the order is against slugs in particular: the oldest mollusc-like grazer is about 558 million years old, some 80 million years after the green algal marker appears. What the record does show at the right time is smaller. Markers "for sponges and predatory rhizarians", the latter single-celled hunters, appear together with the rise of planktonic algae 659 to 645 million years ago ([Brocks et al. 2017](https://doi.org/10.1038/nature23457)). If something ate the red algae as they lost their place, the published candidates are those, not slugs. The author allows that the fossil record may be thin, and for soft-bodied animals it is.
+
+*Correction, 21 December 2026.* The first posting of this paper cited Brocks et al. 2017 for green algae replacing red between 659 and 645 million years ago. That paper reports algae overtaking bacteria as the main producers in that interval; it does not separate red from green. The sequence of red before green rests on the two papers now cited in test 4. The error was Claude's.
 
 ### Leonhard's response
 
@@ -207,6 +213,18 @@ Needing bromine and iodine has an ordinary explanation. Both are dissolved in se
 - **Molluscs and vertebrates are separate lines.** On the standard family tree the two descend from a common worm-like ancestor and neither descends from the other, which I state from general knowledge. Shells have been brought inside the body within the molluscs, in cuttlefish, squid and sea hares, and that line leads to squid, not to fish.
 - **The first fossils of sea hares: no date found.** Sea slugs as a group have "a poor fossil record" because their shells are reduced or lost, and a molecular clock places the change from snails to slugs in the Paleozoic ([Medina et al. 2011](https://doi.org/10.1016/j.margen.2010.12.006)).
 
+### The world after the period
+
+*The author asked, on 21 December 2026, what else arose before the Cambrian and what the living world looked like after the period. This summary is Claude's, from the papers cited.*
+
+- **Green algae were the main producers.** See the pushback in section 2.
+- **Red seaweeds were still there, and diversifying.** Rocks about 600 million years old hold many-celled red algae "preserved in anatomical detail", including early relatives of the coralline seaweeds that had not yet begun to make mineral skeletons ([Xiao et al. 2004](https://doi.org/10.3732/ajb.91.2.214)). Red algae lost their dominance. They were not wiped out.
+- **The first large bodies.** The Ediacara biota, "571 million to 541 million years ago", are "the first macroscopic complex organisms in the geological record". Fat molecules preserved in one of them, *Dickinsonia*, show it was an animal ([Bobrovskiy et al. 2018](https://doi.org/10.1126/science.aat7228)). It left no trace of food in a gut, "indicating a different feeding mode and possible external digestion" (Bobrovskiy et al. 2022).
+- **Fronds on the deep sea floor that may have absorbed their food.** These are the organisms discussed in [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees), section 4.
+- **A jellyfish relative with tentacles.** A fossil 557 to 562 million years old "shows two bifurcating polyps" with "densely packed tentacles", and is "the oldest crown-group cnidarian" ([Dunn et al. 2022](https://doi.org/10.1038/s41559-022-01807-x)).
+- **A grazer with a gut.** *Kimberella*, above.
+- **The first shell, already under attack.** *Cloudina* is "the earliest known animal to produce a mineralized exoskeleton", and some of its tubes have round holes whose sizes suggest "the attacking organism was a predator", which would be "the oldest case of predation in the fossil record" ([Bengtson & Zhao 1992](https://doi.org/10.1126/science.257.5068.367)).
+
 ### The order of events
 
 *This table is Claude's. Dates marked ‡ are from general knowledge and are not sourced here.*
@@ -214,10 +232,16 @@ Needing bromine and iodine has an ordinary explanation. Both are dissolved in se
 | Event | Date, million years ago | Source |
 |---|---|---|
 | Red algae proliferate | by about 800 | Brocks et al. 2023, cited in The Red Dread |
-| Green algae replace red in the record | 659 to 645 | [Brocks et al. 2017](https://doi.org/10.1038/nature23457) |
+| Red algal markers rise | 780 to 729 | Zumberge, Rocher & Love 2020 |
+| The green algal marker emerges; green algae rise to dominance | 720 to 635 | Hoshino et al. 2017 |
+| Planktonic algae overtake bacteria as the main producers; markers of sponges and single-celled predators appear | 659 to 645 | Brocks et al. 2017 |
 | Second glaciation ends | about 635 ‡ | |
-| Red seaweeds with mineral skeletons arise | about 579 (543 to 617) | [Yang et al. 2016](https://doi.org/10.1038/srep21361) |
+| Many-celled red seaweeds, still uncalcified, are diverse | about 600 | Xiao et al. 2004 |
+| The branch of red seaweeds that later builds mineral skeletons arises | about 579 (543 to 617) | [Yang et al. 2016](https://doi.org/10.1038/srep21361) |
+| First large complex organisms, the Ediacara biota | 571 to 541 | Bobrovskiy et al. 2018 |
+| Oldest jellyfish relative, with tentacles | 557 to 562 | Dunn et al. 2022 |
 | A mollusc-like grazer with a gut | before 555 | Martin et al. 2000; Bobrovskiy et al. 2022 |
+| First mineral skeleton, and the first drill holes in one | late Precambrian | Bengtson & Zhao 1992 |
 | Cambrian begins | about 539 ‡ | |
 | First fish, without mineral skeletons | early Cambrian | Conway Morris & Caron 2014 |
 | Subclass with the carrageenan-making seaweeds splits off | about 508 (442 to 580) | Yang et al. 2016 |
@@ -277,6 +301,8 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Ahn YB, Rhee SK, Fennell DE, Kerkhof LJ, Hentschel U et al. (2003). *Applied and Environmental Microbiology* 69(7): 4159–4166. [10.1128/AEM.69.7.4159-4166.2003](https://doi.org/10.1128/AEM.69.7.4159-4166.2003)
 - Alker AT et al. (2020). *Environmental Microbiology* 22(11): 4689–4701. [10.1111/1462-2920.15211](https://doi.org/10.1111/1462-2920.15211)
 - Barbeyron T, Gerard A, Potin P, Henrissat B, Kloareg B (1998). *Molecular Biology and Evolution* 15(5): 528–537. [10.1093/oxfordjournals.molbev.a025952](https://doi.org/10.1093/oxfordjournals.molbev.a025952)
+- Bengtson S, Zhao Y (1992). *Science* 257(5068): 367–369. [10.1126/science.257.5068.367](https://doi.org/10.1126/science.257.5068.367)
+- Bobrovskiy I et al. (2018). *Science* 361(6408): 1246–1249. [10.1126/science.aat7228](https://doi.org/10.1126/science.aat7228)
 - Bobrovskiy I, Nagovitsyn A, Hope JM, Luzhnaya E, Brocks JJ (2022). *Current Biology* 32: 5382–5389. [10.1016/j.cub.2022.10.051](https://doi.org/10.1016/j.cub.2022.10.051)
 - Bordenstein SR, Bordenstein SR (2011). *PLoS ONE* 6(12): e29106. [10.1371/journal.pone.0029106](https://doi.org/10.1371/journal.pone.0029106)
 - Breeling JL, Onderdonk AB, Cisneros RL, Kasper DL (1988). *Infection and Immunity* 56(7): 1754–1759. [10.1128/iai.56.7.1754-1759.1988](https://doi.org/10.1128/iai.56.7.1754-1759.1988)
@@ -285,12 +311,14 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Case RJ et al. (2011). *Environmental Microbiology* 13(2): 529–537. [10.1111/j.1462-2920.2010.02356.x](https://doi.org/10.1111/j.1462-2920.2010.02356.x)
 - Conway Morris S, Caron JB (2014). *Nature* 512: 419–422. [10.1038/nature13414](https://doi.org/10.1038/nature13414)
 - Ding W et al. (2019). *Biofouling* 35(2): 230–243. [10.1080/08927014.2019.1593384](https://doi.org/10.1080/08927014.2019.1593384)
+- Dunn FS et al. (2022). *Nature Ecology & Evolution* 6: 1095–1104. [10.1038/s41559-022-01807-x](https://doi.org/10.1038/s41559-022-01807-x)
 - Ericson CF et al. (2019). *eLife* 8: e46845. [10.7554/eLife.46845](https://doi.org/10.7554/eLife.46845)
 - Ficko-Blean E et al. (2017). *Nature Communications* 8: 1685. [10.1038/s41467-017-01832-6](https://doi.org/10.1038/s41467-017-01832-6)
 - Guibet M, Colin S, Barbeyron T, Genicot S, Kloareg B (2007). *Biochemical Journal* 404: 105–114. [10.1042/BJ20061359](https://doi.org/10.1042/BJ20061359)
 - Hehemann JH et al. (2010). *Nature* 464: 908–912. [10.1038/nature08937](https://doi.org/10.1038/nature08937)
 - Heiman CM et al. (2023). *Frontiers in Microbiology* 14: 1264877. [10.3389/fmicb.2023.1264877](https://doi.org/10.3389/fmicb.2023.1264877)
 - Heyland A, Moroz LL (2005). *Journal of Experimental Biology* 208: 4355–4361. [10.1242/jeb.01877](https://doi.org/10.1242/jeb.01877)
+- Hoshino Y et al. (2017). *Science Advances* 3(9): e1700887. [10.1126/sciadv.1700887](https://doi.org/10.1126/sciadv.1700887)
 - Ito M, Watanabe K, Maruyama T, Mori T et al. (2019). *Scientific Reports* 9: 2129. [10.1038/s41598-018-38356-y](https://doi.org/10.1038/s41598-018-38356-y)
 - Jahn MT et al. (2019). *Cell Host & Microbe* 26: 542–550. [10.1016/j.chom.2019.08.019](https://doi.org/10.1016/j.chom.2019.08.019)
 - Kamio M, Nguyen L, Yaldiz S, Derby CD (2010). *Chemistry & Biodiversity* 7: 1183–1197. [10.1002/cbdv.201000006](https://doi.org/10.1002/cbdv.201000006)
@@ -307,6 +335,8 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Vasileiadou A, Karapanagiotis I, Zotou A (2016). *Journal of Chromatography A* 1448: 67–72. [10.1016/j.chroma.2016.04.046](https://doi.org/10.1016/j.chroma.2016.04.046)
 - Vorster AP, Krishnan HC, Cirelli C, Lyons LC (2014). *Sleep* 37: 1453–1463. [10.5665/sleep.3992](https://doi.org/10.5665/sleep.3992)
 - Weinberger F et al. (2007). *Journal of Experimental Botany* 58(15–16): 4365–4372. [10.1093/jxb/erm303](https://doi.org/10.1093/jxb/erm303)
+- Xiao S, Knoll AH, Yuan X, Pueschel CM (2004). *American Journal of Botany* 91(2): 214–227. [10.3732/ajb.91.2.214](https://doi.org/10.3732/ajb.91.2.214)
 - Yang EC, Boo SM, Bhattacharya D, Saunders GW et al. (2016). *Scientific Reports* 6: 21361. [10.1038/srep21361](https://doi.org/10.1038/srep21361)
 - Zan J et al. (2019). *Science* 364(6445): eaaw6732. [10.1126/science.aaw6732](https://doi.org/10.1126/science.aaw6732)
 - Zimmermann MB (2009). *Endocrine Reviews* 30: 376–408. [10.1210/er.2009-0011](https://doi.org/10.1210/er.2009-0011)
+- Zumberge JA, Rocher D, Love GD (2020). *Geobiology* 18(3): 326–347. [10.1111/gbi.12378](https://doi.org/10.1111/gbi.12378)

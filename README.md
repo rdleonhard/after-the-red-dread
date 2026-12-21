@@ -64,7 +64,7 @@ Claude's reading. It is not a finding.
 
 1. **The crew makes the defence.** A red alga grown without its inherited bacteria should stop making its defence compounds.
 2. **Heat, then virus, then collapse.** In a red alga that bleaches in warm water, viruses of its resident bacteria should rise before the invader takes hold.
-3. **The rocks.** Where green algae replace red, 659 to 645 million years ago, bacterial markers should rise first.
+3. **The rocks.** Between the rise of red algal markers and the rise of green ones, bacterial markers should rise first.
 4. **The next era.** The virus-derived injectors that bacteria aim at animals should date to between the glaciations and the Cambrian.
 5. **No crew left.** If the extermination was total, living red algae should have no bacteria passed from parent to offspring.
 
