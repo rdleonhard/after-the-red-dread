@@ -38,6 +38,8 @@ Leonhard's [Red Dread](https://github.com/rdleonhard/red-dread) conjecture says 
 
 **The hundred million years that followed were an age of viruses.** Lineages died, and the first immune responses appeared.
 
+**The ancestor of animals fed on red algae.** It has left no fossils of its own, and the main animal lineages split from it after the red algae lost their dominance. *(Prediction added 21 December 2026.)*
+
 **Animals came out of it built around their own inherited bacteria:** with a gut to hold them, feeding on the algae that once threatened them, and using the algae's iodine and bromine.
 
 ## What the conjecture does not say
@@ -66,7 +68,8 @@ Claude's reading. It is not a finding.
 2. **Heat, then virus, then collapse.** In a red alga that bleaches in warm water, viruses of its resident bacteria should rise before the invader takes hold.
 3. **The rocks.** Between the rise of red algal markers and the rise of green ones, bacterial markers should rise first.
 4. **The next era.** The virus-derived injectors that bacteria aim at animals should date to between the glaciations and the Cambrian.
-5. **No crew left.** If the extermination was total, living red algae should have no bacteria passed from parent to offspring.
+5. **The ancestor's meal.** The oldest chemical traces of animals, from the time of the glaciations, should sit with molecules of red algae.
+6. **No crew left.** If the extermination was total, living red algae should have no bacteria passed from parent to offspring.
 
 Sources, and what would count against each test, are in [the paper](after-the-red-dread.md).
 

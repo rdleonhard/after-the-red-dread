@@ -211,6 +211,10 @@ Needing bromine and iodine has an ordinary explanation. Both are dissolved in se
 
 *21 December 2026, in my own words:* "Yeah, I mean it'd be interesting if The Red Dread, and this was kind of my question, led to the rise of mollusc. I'd imagine a jelly just getting really good at withstanding the dread, processing whatever comes out of it, using it, feeding on it, living on it. Becoming a target itself by predators, shelling up, eventually bringing the shell inwards to become vertebras? Is that how it happened? As always, the goal of complex life evolution is the selfish crew."
 
+*21 December 2026, later, in my own words:* "Wow, yeah so that this is looking more like the ghost lineage is the anima[l] predecessor. I know you don't want to jump to conclusions, but I was about to make that bold prediction, before I lost the thought. The prediction is that the animal predecessor feasted on red algae. I assume it split several ways after having its day absolutely wrecking the Dread. Pushback is noted. I obviously didn't build a narrative on the finding. I'm using a different theory of evolution (really the same with a modified perspective) to make predictions."
+
+**The prediction, restated in standard terms:** the last common ancestor of animals fed on red algae, and the main animal lineages diverged after red algae lost their dominance.
+
 ### What has been published that bears on it
 
 *This summary is Claude's, from the papers cited.*
@@ -219,6 +223,20 @@ Needing bromine and iodine has an ordinary explanation. Both are dissolved in se
 - **The first fish had no shell to bring inward.** The earliest fish are described as "un-skeletonized jawless vertebrates", with "a notochord" and "a pair of prominent camera-type eyes" ([Conway Morris & Caron 2014](https://doi.org/10.1038/nature13414)). The backbone forms around that notochord.
 - **Molluscs and vertebrates are separate lines.** On the standard family tree the two descend from a common worm-like ancestor and neither descends from the other, which I state from general knowledge. Shells have been brought inside the body within the molluscs, in cuttlefish, squid and sea hares, and that line leads to squid, not to fish.
 - **The first fossils of sea hares: no date found.** Sea slugs as a group have "a poor fossil record" because their shells are reduced or lost, and a molecular clock places the change from snails to slugs in the Paleozoic ([Medina et al. 2011](https://doi.org/10.1016/j.margen.2010.12.006)).
+
+### What bears on the prediction that the ancestor of animals fed on red algae
+
+*This summary is Claude's, from the papers cited. None of these authors proposed the prediction.*
+
+- **The dates allow it.** Red algal markers rise 780 to 729 million years ago, and the authors of that study read the same rocks as recording "consumers in a revamped trophic structure predating the Sturtian glaciation", the first of the two (Zumberge, Rocher & Love 2020). Genetic dating places the last common ancestor of living animals "during the Cryogenian", with most of the two-sided animal groups "diversifying during the Ediacaran" (dos Reis et al. 2015). So the ancestor falls after red algae rose, and the branching falls during and after the glaciations.
+- **The oldest chemical trace of an animal falls in the same window.** Sterols of a kind made by sponges are found in rocks laid down before the end of the second glaciation, "the oldest evidence for animals in the fossil record", and none had been found from before the first glaciation ([Love et al. 2009](https://doi.org/10.1038/nature07673)). Whether these molecules came from sponges has since been disputed, which I state from general knowledge.
+- **Published work already ties the rise of animals to the rise of algae as food.** The rise of algae "created food webs with more efficient nutrient and energy transfers, driving ecosystems towards larger and increasingly complex organisms" (Brocks et al. 2017). That paper does not say animals ate red algae in particular.
+- **The closest living relatives of animals eat bacteria, and a bacterium they eat makes them form colonies.** In a choanoflagellate, "one of the closest living relatives of animals", colony formation "is induced by the prey bacterium" and its relatives in the Bacteroidetes, through a fat molecule active at vanishingly small amounts; the authors say this suggests "mechanisms through which bacteria may have contributed to the evolution of animals" ([Alegado et al. 2012](https://doi.org/10.7554/eLife.00013)). The Bacteroidetes are the group whose marine members digest the wall sugars of red algae (section 4).
+
+**Tests†.** *Proposed by Claude from the author's prediction.*
+
+1. *Molecules of red algae in the oldest animal remains.* Where fat molecules of an animal are recovered from rocks of the time of the glaciations, molecules of red algae should be found with them, as the molecules of green algae were found in the gut of *Kimberella*. *Counts against it:* the oldest animal traces sit with bacterial molecules only.
+2. *Shared equipment across the earliest branches.* If the ancestor fed on red algae before the lineages split, sponges, comb jellies, jellyfish and two-sided animals should all carry, in their inherited bacteria, enzymes for red algal wall sugars that descend from a common source. *Counts against it:* each group acquired them separately and recently, or the earliest branches lack them.
 
 ### The world after the period
 
@@ -258,6 +276,8 @@ Needing bromine and iodine has an ordinary explanation. Both are dissolved in se
 The first half of the author's picture has support: a mollusc-like grazer with a gut appears in the window he names. The second half does not. Vertebrates did not come from molluscs, and the first fish were soft-bodied, so whatever protected the inherited bacteria in the earliest fish was not a skeleton. The first fish also come about 100 million years after the glaciations.
 
 On the prediction that the fish "will appear designed to protect" the crew: it cannot fail as worded, since any feature of a fish can be read that way afterwards. It becomes a test if it names a feature in advance that protects the inherited bacteria at a cost to the fish itself.
+
+*Added 21 December 2026, on the prediction that the ancestor of animals fed on red algae.* The dates do not exclude it. The living evidence leans the other way: the closest relatives of animals and the earliest-branching animals feed on bacteria and dissolved matter, and no animal is known to digest red algal wall sugars with enzymes of its own. On the author's account the digesting would be done by the inherited bacteria, so the second point is what he would expect, and test 2 is where the two readings part.
 
 ### Leonhard's response
 
@@ -299,6 +319,7 @@ I use these terms in my own notes. I record them here with the date, 21 December
 - That molluscs and vertebrates descend separately from a common ancestor, and that cuttlefish, squid and sea hares carry their shells inside the body (section 6).
 - That bromine and iodine are dissolved in sea water (section 5).
 - That brown seaweeds are far younger than the period (section 5).
+- That the sponge origin of the sterols reported by Love et al. 2009 has been disputed, and that the earliest-branching animals feed on bacteria and dissolved matter (section 6).
 
 ## How this was made
 
@@ -307,6 +328,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 ## References
 
 - Ahn YB, Rhee SK, Fennell DE, Kerkhof LJ, Hentschel U et al. (2003). *Applied and Environmental Microbiology* 69(7): 4159–4166. [10.1128/AEM.69.7.4159-4166.2003](https://doi.org/10.1128/AEM.69.7.4159-4166.2003)
+- Alegado RA et al. (2012). *eLife* 1: e00013. [10.7554/eLife.00013](https://doi.org/10.7554/eLife.00013)
 - Alker AT et al. (2020). *Environmental Microbiology* 22(11): 4689–4701. [10.1111/1462-2920.15211](https://doi.org/10.1111/1462-2920.15211)
 - Barbeyron T, Gerard A, Potin P, Henrissat B, Kloareg B (1998). *Molecular Biology and Evolution* 15(5): 528–537. [10.1093/oxfordjournals.molbev.a025952](https://doi.org/10.1093/oxfordjournals.molbev.a025952)
 - Bengtson S, Zhao Y (1992). *Science* 257(5068): 367–369. [10.1126/science.257.5068.367](https://doi.org/10.1126/science.257.5068.367)
@@ -333,6 +355,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Kamio M, Nguyen L, Yaldiz S, Derby CD (2010). *Chemistry & Biodiversity* 7: 1183–1197. [10.1002/cbdv.201000006](https://doi.org/10.1002/cbdv.201000006)
 - Küpper FC et al. (2008). *PNAS* 105(19): 6954–6958. [10.1073/pnas.0709959105](https://doi.org/10.1073/pnas.0709959105)
 - Lang AS, Zhaxybayeva O, Beatty JT (2012). *Nature Reviews Microbiology* 10: 472–482. [10.1038/nrmicro2802](https://doi.org/10.1038/nrmicro2802)
+- Love GD et al. (2009). *Nature* 457(7230): 718–721. [10.1038/nature07673](https://doi.org/10.1038/nature07673)
 - Manefield M et al. (1999). *Microbiology* 145: 283–291. [10.1099/13500872-145-2-283](https://doi.org/10.1099/13500872-145-2-283)
 - Martin MW et al. (2000). *Science* 288: 841–845. [10.1126/science.288.5467.841](https://doi.org/10.1126/science.288.5467.841)
 - McCall AS et al. (2014). *Cell* 157: 1380–1392. [10.1016/j.cell.2014.05.009](https://doi.org/10.1016/j.cell.2014.05.009)
