@@ -24,6 +24,23 @@ Height and surface area each predict survival strongly (Fisher exact P = 0.0001 
 
 The one mobile genus that survived is *Kimberella*.
 
+## A second count: water depth
+
+Run the same day, after the author asked whether anything was lost that falling oxygen should not have touched.
+
+| White Sea genera | Survived |
+| --- | --- |
+| Reaching the shoreline zone | 7 of 33 |
+| Not reaching it | 7 of 37 |
+| Known only from the shoreline zone | 2 of 19 |
+| Known only from the slope and deep basin | 0 of 3 |
+
+Depth made no difference (Fisher exact P = 1.0). Thirteen of the 20 mobile genera reached the shoreline zone. If oxygen failed from deep water upward, the shoreline should have been a refuge, and it was not. If oxygen fell in the air, no depth was safe, so this count does not exclude low oxygen.
+
+```
+python3 -I depth_test.py pnas.2207475119.sd01.xlsx > results_depth.txt
+```
+
 ## Limits
 
 - The counts are small and the scoring of each genus is the original authors' judgement. Twenty genera were not scored for surface area.

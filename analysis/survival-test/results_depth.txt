@@ -1,0 +1,30 @@
+time bins in raw data: Counter({None: 482, 'WS': 165, 'A': 66, 'N': 63, 'N?': 6, 'WS?': 4, 'A?': 1, 'uncertain': 1})
+environments in raw data: Counter({'': 482, 'inner shelf': 105, 'slope and deep basin': 85, 'nearshore': 67, 'middle shelf': 48, 'Inner shelf': 1})
+White Sea genera with a recorded environment: 70 of 70
+unmatched: []
+environment names used: ['inner shelf', 'middle shelf', 'nearshore', 'slope and deep basin']
+
+By each environment a genus is recorded in (a genus can count in several)
+  inner shelf                            10 of 41 survived (24%)
+  middle shelf                            7 of 29 survived (24%)
+  nearshore                               7 of 33 survived (21%)
+  slope and deep basin                    1 of  7 survived (14%)
+
+By shallowest environment recorded
+  reaches the nearshore                   7 of 33 survived (21%)
+  inner shelf at shallowest               6 of 28 survived (21%)
+  middle shelf or deeper only             1 of  9 survived (11%)
+
+Genera recorded in one environment only
+  inner shelf only                        3 of 14 survived (21%)
+  middle shelf only                       1 of  4 survived (25%)
+  nearshore only                          2 of 19 survived (11%)
+  slope and deep basin only               0 of  3 survived (0%)
+
+Comparisons
+  reaches the nearshore 7/33 vs does not 7/37: Fisher exact P = 1.0000
+  nearshore only 2/19 vs all others 12/51: Fisher exact P = 0.3219
+  nearshore-only survivors: ['Ausia', 'Swarpuntia']
+  mobile genera by shallowest environment: Counter({'nearshore': 13, 'inner shelf': 6, 'deeper': 1})
+  genera scored as living in open water: [('Attenborites', 'WS'), ('Eoandromeda', 'WS')]
+  Kimberella records: [('persii', 'Central Iran', 'N', 'slope and deep basin'), ('quadrata', 'Ukraine', 'WS', 'middle shelf'), ('quadrata', 'South Australia', 'WS', 'inner shelf'), ('quadrata', 'South Australia', 'WS', 'inner shelf'), ('quadrata', 'South Australia', 'WS', 'middle shelf'), ('quadrata', 'Russia', 'WS', 'inner shelf'), ('quadrata', 'Russia', 'WS', 'nearshore'), ('quadrata', 'Russia', 'WS', 'nearshore')]
