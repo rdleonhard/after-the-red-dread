@@ -395,6 +395,8 @@ On the prediction that the fish "will appear designed to protect" the crew: it c
 
 **The predictions in that statement, restated in standard terms:** (1) the lineage that first handled iodine as vertebrates do in the thyroid arose attached to red algae; (2) it arose in open-water refuges during the second glaciation; (3) no third global glaciation followed because grazing kept red algae from dominating again; (4) red algae shifted toward cold water, where the grazers were fewer, and new adaptations in the grazers' descendants should cluster near the retreating ice.
 
+*21 December 2026, a question put that night, in my own words:* "Wait, could Ros be hydra?"
+
 ### What has been published that bears on it
 
 *This summary is Claude's, looked up at the author's request on 21 December 2026. I read abstracts, not full papers. None of these authors was writing about this conjecture.*
@@ -476,6 +478,13 @@ Genetic dating puts the first split "during the Cryogenian" and most of the last
 4. *Damage on the seaweeds of the second glaciation.* The seaweed fossils preserved between glacial deposits (Song et al. 2023) should show attachment scars or feeding damage. *Counts against it:* a large sample shows none.
 5. *Cold as a refuge.* Along a line from warm to cold water, red seaweeds should carry fewer attached and grazing animals as the water cools, and the animal groups that feed on red seaweeds in cold water should be recent arrivals descended from warm-water grazers. *Counts against it:* cold-water grazers of red seaweeds are as old as warm-water ones.
 
+*Added 21 December 2026, on the author's question whether the Ros could be* Hydra. *This is Claude's.*
+
+- **The living animal, no.** The genus is young and lives in fresh water: "crown group Hydra originated ∼200mya" ([Schwentner & Bosch 2015](https://doi.org/10.1016/j.ympev.2015.05.013)).
+- **By the author's own definition, it is a descendant.** The Ros are the descendants of the Alchemist, and the Alchemist is predicted to be the ancestor of animals. *Hydra* is an animal, so on that prediction it is one of the Ros already. The sharper form of the question is whether the Alchemist had the body of a polyp.
+- **What fits a polyp.** It keeps its own bacteria: laboratory animals held "for >30 years" carried the same kinds as wild ones, and the animal "actively selects and shapes its microbial community" ([Fraune & Bosch 2007](https://doi.org/10.1073/pnas.0703375104)). It shows no ageing (section 6). Its relatives the corals attach to red algae today, on a bacterium's signal (table above). A true member of its group lived among the fronds 557 to 562 million years ago (Dunn et al. 2022).
+- **What does not fit.** The author's eater is a slug that grazes, with a shell and a through gut. A polyp sits still, has a gut with one opening, and catches small animals with stinging cells. The author has also cast the stinger as the weapon used against the Ros.
+
 ### Claude's pushback
 
 The body the author describes sits at a particular place on the published tree. A worm with a mouth and a separate exit belongs with the two-sided animals, and comb jellies, sponges and jellyfish had branched off before them. So on the published tree this animal would be the predecessor of the two-sided animals and not of all animals. It could be the predecessor of all only if the gut with an exit is as old as animals themselves, which is the first of the two options Presnell and colleagues set out, and then sponges and jellyfish would have lost it.
@@ -493,6 +502,8 @@ On the iodine: the organ is found only in chordates, but a jellyfish makes and u
 On the third glaciation: one is recorded. The claim needs to be that no third global one followed.
 
 On the cold: the living pattern runs the way the author says, with red seaweeds in cold water less defended. The authors read it as tropical grazers having shaped tropical seaweeds, which is a different cause from seaweeds retreating to the cold. The two would be told apart by test 5.
+
+*Added 21 December 2026, on the same question.* The question exposes a choice the author has not yet made. In the order of branching in the table above, the animals with a front, a back and a through gut are the last branch, and the stinging animals split off before them. A slug-shaped Alchemist can be the ancestor of the last branch only. If the Alchemist is the ancestor of all animals, it was simpler than a slug, and closer to a polyp or to something simpler still. Either the Ros are all animals and the first of them was not a slug, or the eater was a slug and the Ros are one branch of animals.
 
 ### Leonhard's response
 
@@ -625,6 +636,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Evans SD, Hughes IV, Gehling JG, Droser ML (2020). *PNAS* 117(14): 7845–7850. [10.1073/pnas.2001045117](https://doi.org/10.1073/pnas.2001045117)
 - Ficko-Blean E et al. (2017). *Nature Communications* 8: 1685. [10.1038/s41467-017-01832-6](https://doi.org/10.1038/s41467-017-01832-6)
 - Franzenburg S et al. (2013). *PNAS*. [10.1073/pnas.1304960110](https://doi.org/10.1073/pnas.1304960110)
+- Fraune S, Bosch TCG (2007). *PNAS*. [10.1073/pnas.0703375104](https://doi.org/10.1073/pnas.0703375104)
 - Gloeckner V, Lindquist N, Schmitt S, Hentschel U (2013). *Microbial Ecology* 65(2): 462–474. [10.1007/s00248-012-0142-7](https://doi.org/10.1007/s00248-012-0142-7)
 - Goldstone JV (2008). *Cell Biology and Toxicology* 24(6): 483–502. [10.1007/s10565-008-9107-5](https://doi.org/10.1007/s10565-008-9107-5)
 - Gonzalez FJ, Nebert DW (1990). *Trends in Genetics* 6(6): 182–186. [10.1016/0168-9525(90)90174-5](https://doi.org/10.1016/0168-9525(90)90174-5)
@@ -678,6 +690,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Rooney AD et al. (2020). *PNAS* 117(29): 16824–16830. [10.1073/pnas.2002918117](https://doi.org/10.1073/pnas.2002918117)
 - Sarris PF, Ladoukakis ED, Panopoulos NJ, Scoulica EV (2014). *Genome Biology and Evolution* 6(7): 1739–1747. [10.1093/gbe/evu136](https://doi.org/10.1093/gbe/evu136)
 - Schultz DT et al. (2023). *Nature* 618(7963): 110–117. [10.1038/s41586-023-05936-6](https://doi.org/10.1038/s41586-023-05936-6)
+- Schwentner M, Bosch TCG (2015). *Molecular Phylogenetics and Evolution*. [10.1016/j.ympev.2015.05.013](https://doi.org/10.1016/j.ympev.2015.05.013)
 - Slater BJ (2025). *Proceedings of the Royal Society B* 292(2041): 20242386. [10.1098/rspb.2024.2386](https://doi.org/10.1098/rspb.2024.2386)
 - Sneed JM, Sharp KH, Ritchie KB, Paul VJ (2014). *Proceedings of the Royal Society B* 281(1786): 20133086. [10.1098/rspb.2013.3086](https://doi.org/10.1098/rspb.2013.3086)
 - Song H et al. (2023). *Nature Communications* 14: 1564. [10.1038/s41467-023-37172-x](https://doi.org/10.1038/s41467-023-37172-x)
