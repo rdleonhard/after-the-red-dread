@@ -54,6 +54,10 @@ The Red Dread adds a period in which red algae, with their own inherited bacteri
 
 *21 December 2026, later, in my own words:* "Yeah, Claude, we have adaptions, I assume slugs is what did the Dread in. The jellies became predators. Maybe scant fossil record, but I imagine something devoured the Red, causing its decline and the green takeover. It's toxins became a tasty snack."
 
+*21 December 2026, late, in my own words. A passage on another subject is omitted where marked:* "Non-Ros jellies are Pho. Did the Dread crew die of a virus? I think we speculated that if it did, it was targeted, but I'm not entirely sure it did. I was positing reasons the Dread ended, but the one I like the most is that the Ros parasitized it, no longer allowing it to dominate, and needing to go on the defensive, retreating to cold areas, where we'd find (1) its remaining parasites adapted to the cold; and (2) non-adaptive Ros parasites jumping ship and finding other places to feed for its high-chemical diet. … I'm not entirely sure the crew is replaced, but I'd imagine replacement would be a high priority to where you might want to see a dead one cloned, maybe via the lymphatic system or something. This might be an innovation we'd see during a time of antibiotics, phages, penicillin and the like. Some sort of mushroom-induced bacterial death would be ideal going into the Cambrian because it would require such an adaption, that could then be scaled upward to design the hull."
+
+*Note by Claude:* with this statement the author's preferred account of how the period ended is parasitism by the Ros, and the virus is one possibility he is no longer sure of. The title of this paper and the table of stages still name the virus; they have not been changed, pending his decision.
+
 ### What has been published that bears on it
 
 *This summary is Claude's, from the papers cited. Each sentence reports what its source says. None of these authors was writing about this conjecture.*
@@ -62,6 +66,11 @@ The Red Dread adds a period in which red algae, with their own inherited bacteri
 - **An alga's chemical defence can be made by a bacterium living inside it.** In the green alga *Bryopsis*, "an intracellular bacterial symbiont" makes "a library of complex molecules (the kahalalides) for chemical defense of the host". The bacterium "has lost many essential traits for free living and acts as a factory" ([Zan et al. 2019](https://doi.org/10.1126/science.aaw6732)). This is a green alga. It is not shown for red algae.
 - **Heat wakes a virus that kills an inherited bacterium.** In a wasp, heat raised the density of the virus carried by its inherited bacterium, *Wolbachia*, to "552% higher than the room temperature control", and "in all cases where Wolbachia densities decline due to temperature changes, phage WO densities increase". The authors note that "temperature shock enhances bacteriophage inducibility and the ensuing bacterial mortality" in many bacteria ([Bordenstein & Bordenstein 2011](https://doi.org/10.1371/journal.pone.0029106)).
 - **Bacteria use viruses as weapons against other bacteria.** Bacteria that carry a virus they are immune to can release it on competitors, which "become factories producing more phage". The authors conclude that "the release of temperate phage is superior as a strategy of invasion" ([Brown et al. 2006](https://doi.org/10.1016/j.cub.2006.08.089)).
+
+- **Added 21 December 2026: fungi are older than the period, and moulds far younger.** Fossils with "a fungal affinity" are reported from rocks "approximately 1,010-890 million years ago" ([Loron et al. 2019](https://doi.org/10.1038/s41586-019-1217-0)), which is about as old as the oldest red algal fossils. Fungi therefore lived through the period and did not arise after it. The moulds that make penicillin are recent: the family containing *Aspergillus* and *Penicillium* "likely originated in the lower Cretaceous" ([Steenwyk et al. 2019](https://doi.org/10.1128/mBio.00925-19)).
+- **The antibiotic is older than the mould, and came from bacteria.** A key gene of penicillin synthesis is so alike in fungi and bacteria that the "most plausible scenario" is a transfer "from the prokaryotes to the eukaryotes" ([Landan et al. 1990](https://doi.org/10.1093/oxfordjournals.molbev.a040615)). The bacterial enzymes that destroy such antibiotics are "ancient enzymes, originating over two billion years ago" ([Hall & Barlow 2004](https://doi.org/10.1016/j.drup.2004.02.003)), so the antibiotics they answer are presumably as old. An animal has done the same thing: a springtail carries a working copy of that penicillin gene in its own genome, "an ancient gene transfer" by the authors' reading ([Roelofs et al. 2013](https://doi.org/10.1093/molbev/mss269)).
+- **A dead crew member has been replaced, by a tamed parasite.** In cicadas an inherited bacterium with a decayed genome "has experienced recurrent extinction and replacement", and in 15 of 24 species its place is taken by a fungus descended from fungi that parasitise cicadas ([Matsuura et al. 2018](https://doi.org/10.1073/pnas.1803245115)). That is replacement by recruitment of something new. Nothing published shows a host copying a lost bacterium, and I found nothing connecting the lymphatic system to inherited bacteria.
+- **Whether red algae carry the genes that bacteria use against their viruses.** Checked on 21 December 2026 in the published sequence lists of a survey of nearly 1,000 eukaryotes ([Culbertson & Levin 2023](https://doi.org/10.1371/journal.pbio.3002436)). Of the three gene families surveyed, red algae appear in two. Viperins: two red algae (*Gracilaria changii*, *Rhodella violacea*). The family that includes cGAS: three red algae (*Hildenbrandia rubra*, *Eucheuma denticulatum*, *Agarophyton chilense*); I did not trace which branch of that family they belong to. STING: no red alga, and no green alga either. The survey's own conclusions are that viperins are "likely inherited since the earliest eukaryotes first arose", that the branch containing cGAS came from bacteria by transfer and "is largely an animal-specific innovation", and that outside animals STING is found in five other groups, among them the choanoflagellates. The check was by species name against the lists, so a red alga under a name I did not search would be missed.
 
 ### The tests†
 
@@ -85,6 +94,8 @@ Viruses of bacteria are generally held to be about as old as bacteria, which I s
 *Added 21 December 2026, on the author's reply that the grazer may be a lineage without fossils.* That is a recognised possibility, called a ghost lineage, and for animals there is published support for it. Genetic dating places the origin of living animal groups "during the Cryogenian", the time of the glaciations, well before their first fossils. The same study warns that the dates are too imprecise "to test for correlations between geological and biological events", and that building narratives on them "appear[s] to be premature" ([dos Reis et al. 2015](https://doi.org/10.1016/j.cub.2015.09.066)). What could be looked for without body fossils is chemical: molecules of an animal gut, of the kind recovered from *Kimberella* in section 6, in rocks from the time of the glaciations.
 
 *Correction, 21 December 2026.* The first posting of this paper cited Brocks et al. 2017 for green algae replacing red between 659 and 645 million years ago. That paper reports algae overtaking bacteria as the main producers in that interval; it does not separate red from green. The sequence of red before green rests on the two papers now cited in test 4. The error was Claude's.
+
+*Added 21 December 2026, on the two accounts and on the virus-defence genes.* The parasite account is easier to test than the virus account, because parasites of red algae still exist and can be dated and placed; section 7 lists what bears on it. It carries one cost the author should know of. The retreat to cold water was earlier explained by the glaciations; if the Ros drove it, the cold-water refuge has two explanations and the tests have to separate them. On the idea, which was Claude's, that the defence against viruses was written into animals after the period: the check above goes against it in the form Claude stated. Red algae do carry viperins, and that family is as old as eukaryotes. The part that survives is narrower. The cGAS branch entered from bacteria and is nearly confined to animals, and STING is absent from red and green algae alike; but both are also found in choanoflagellates and amoebae, so they entered before animals existed and cannot be dated to after the period from this evidence. On moulds and antibiotics, the dates run the other way from the statement: antibiotics and the defences against them are far older than the Cambrian, and the moulds are far younger, so a first encounter with antibiotics going into the Cambrian is not supported.
 
 ### Leonhard's response
 
@@ -461,7 +472,7 @@ I use these terms in my own notes. I record them here with the date, 21 December
 | The Alchemist | The lineage without fossils that I predict attached to and fed on red algae; the first of the Ros (section 7). Named 21 December 2026 |
 | Rosicruzoa, the Ros | The descendants of the Alchemist. Adopted 21 December 2026. Earlier the same day I called them "Crucians" and then "Rosicrewship"; the name was suggested by Claude at my request |
 | Rosa Crew | The inherited bacteria of the Ros |
-| Phobozoa, the Pho | Every lineage of complex life that came through the Red Dread, whether by facing it or avoiding it. Adopted 21 December 2026; the name was suggested by Claude at my request |
+| Phobozoa, the Pho | Every lineage of complex life that came through the Red Dread, whether by facing it or avoiding it. Adopted 21 December 2026; the name was suggested by Claude at my request. Jellies that are not Ros are Pho, as I ruled the same day |
 | Survival of the Defenseless | Persistence of an organism because other organisms feed on it and so keep it: the cultivated side of what is called a cultivation mutualism. Added 21 December 2026; set out in section 1 of the parent paper |
 
 ## Stated from general knowledge, not yet sourced
@@ -502,6 +513,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Case RJ et al. (2011). *Environmental Microbiology* 13(2): 529–537. [10.1111/j.1462-2920.2010.02356.x](https://doi.org/10.1111/j.1462-2920.2010.02356.x)
 - Chang ES et al. (2015). *PNAS* 112(48): 14912–14917. [10.1073/pnas.1511468112](https://doi.org/10.1073/pnas.1511468112)
 - Conway Morris S, Caron JB (2014). *Nature* 512: 419–422. [10.1038/nature13414](https://doi.org/10.1038/nature13414)
+- Culbertson EM, Levin TC (2023). *PLoS Biology*. [10.1371/journal.pbio.3002436](https://doi.org/10.1371/journal.pbio.3002436)
 - Demko AM et al. (2017). *Ecology* 98(9): 2312–2321. [10.1002/ecy.1918](https://doi.org/10.1002/ecy.1918)
 - Ding W et al. (2019). *Biofouling* 35(2): 230–243. [10.1080/08927014.2019.1593384](https://doi.org/10.1080/08927014.2019.1593384)
 - dos Reis M et al. (2015). *Current Biology* 25: 2939–2950. [10.1016/j.cub.2015.09.066](https://doi.org/10.1016/j.cub.2015.09.066)
@@ -513,6 +525,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Goldstone JV (2008). *Cell Biology and Toxicology* 24(6): 483–502. [10.1007/s10565-008-9107-5](https://doi.org/10.1007/s10565-008-9107-5)
 - Gonzalez FJ, Nebert DW (1990). *Trends in Genetics* 6(6): 182–186. [10.1016/0168-9525(90)90174-5](https://doi.org/10.1016/0168-9525(90)90174-5)
 - Guibet M, Colin S, Barbeyron T, Genicot S, Kloareg B (2007). *Biochemical Journal* 404: 105–114. [10.1042/BJ20061359](https://doi.org/10.1042/BJ20061359)
+- Hall BG, Barlow M (2004). *Drug Resistance Updates*. [10.1016/j.drup.2004.02.003](https://doi.org/10.1016/j.drup.2004.02.003)
 - Hehemann JH et al. (2010). *Nature* 464: 908–912. [10.1038/nature08937](https://doi.org/10.1038/nature08937)
 - Heiman CM et al. (2023). *Frontiers in Microbiology* 14: 1264877. [10.3389/fmicb.2023.1264877](https://doi.org/10.3389/fmicb.2023.1264877)
 - Heyland A, Moroz LL (2005). *Journal of Experimental Biology* 208: 4355–4361. [10.1242/jeb.01877](https://doi.org/10.1242/jeb.01877)
@@ -524,13 +537,16 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Kamio M, Nguyen L, Yaldiz S, Derby CD (2010). *Chemistry & Biodiversity* 7: 1183–1197. [10.1002/cbdv.201000006](https://doi.org/10.1002/cbdv.201000006)
 - Kohl KD et al. (2014). *Ecology Letters* 17(10): 1238–1246. [10.1111/ele.12329](https://doi.org/10.1111/ele.12329)
 - Küpper FC et al. (2008). *PNAS* 105(19): 6954–6958. [10.1073/pnas.0709959105](https://doi.org/10.1073/pnas.0709959105)
+- Landan G et al. (1990). *Molecular Biology and Evolution*. [10.1093/oxfordjournals.molbev.a040615](https://doi.org/10.1093/oxfordjournals.molbev.a040615)
 - Lang AS, Zhaxybayeva O, Beatty JT (2012). *Nature Reviews Microbiology* 10: 472–482. [10.1038/nrmicro2802](https://doi.org/10.1038/nrmicro2802)
 - Levy O et al. (2007). *Science* 318(5849): 467–470. [10.1126/science.1145432](https://doi.org/10.1126/science.1145432)
 - Li HY, Zhang SC (2010). *Yi Chuan* 32(5): 437–442 (in Chinese). [10.3724/sp.j.1005.2010.00437](https://doi.org/10.3724/sp.j.1005.2010.00437)
 - Loron CC et al. (2018). *Emerging Topics in Life Sciences* 2(2): 247–255. [10.1042/ETLS20170153](https://doi.org/10.1042/ETLS20170153)
+- Loron CC et al. (2019). *Nature*. [10.1038/s41586-019-1217-0](https://doi.org/10.1038/s41586-019-1217-0)
 - Love GD et al. (2009). *Nature* 457(7230): 718–721. [10.1038/nature07673](https://doi.org/10.1038/nature07673)
 - Manefield M et al. (1999). *Microbiology* 145: 283–291. [10.1099/13500872-145-2-283](https://doi.org/10.1099/13500872-145-2-283)
 - Martin MW et al. (2000). *Science* 288: 841–845. [10.1126/science.288.5467.841](https://doi.org/10.1126/science.288.5467.841)
+- Matsuura Y et al. (2018). *PNAS*. [10.1073/pnas.1803245115](https://doi.org/10.1073/pnas.1803245115)
 - McCall AS et al. (2014). *Cell* 157: 1380–1392. [10.1016/j.cell.2014.05.009](https://doi.org/10.1016/j.cell.2014.05.009)
 - Medina M et al. (2011). *Marine Genomics* 4: 51–59. [10.1016/j.margen.2010.12.006](https://doi.org/10.1016/j.margen.2010.12.006)
 - Mikhailov KV et al. (2016). *Current Biology* 26(13): 1768–1774. [10.1016/j.cub.2016.05.007](https://doi.org/10.1016/j.cub.2016.05.007)
@@ -544,6 +560,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Presnell JS et al. (2016). *Current Biology* 26(20): 2814–2820. [10.1016/j.cub.2016.08.019](https://doi.org/10.1016/j.cub.2016.08.019)
 - Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
 - Rivera AS et al. (2012). *Journal of Experimental Biology* 215(8): 1278–1286. [10.1242/jeb.067140](https://doi.org/10.1242/jeb.067140)
+- Roelofs D et al. (2013). *Molecular Biology and Evolution*. [10.1093/molbev/mss269](https://doi.org/10.1093/molbev/mss269)
 - Rooney AD et al. (2020). *PNAS* 117(29): 16824–16830. [10.1073/pnas.2002918117](https://doi.org/10.1073/pnas.2002918117)
 - Sarris PF, Ladoukakis ED, Panopoulos NJ, Scoulica EV (2014). *Genome Biology and Evolution* 6(7): 1739–1747. [10.1093/gbe/evu136](https://doi.org/10.1093/gbe/evu136)
 - Schultz DT et al. (2023). *Nature* 618(7963): 110–117. [10.1038/s41586-023-05936-6](https://doi.org/10.1038/s41586-023-05936-6)
@@ -551,6 +568,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Sneed JM, Sharp KH, Ritchie KB, Paul VJ (2014). *Proceedings of the Royal Society B* 281(1786): 20133086. [10.1098/rspb.2013.3086](https://doi.org/10.1098/rspb.2013.3086)
 - Song H et al. (2023). *Nature Communications* 14: 1564. [10.1038/s41467-023-37172-x](https://doi.org/10.1038/s41467-023-37172-x)
 - Spangenberg DB et al. (1994). *Advances in Space Research* 14(8): 239–247. [10.1016/0273-1177(94)90408-1](https://doi.org/10.1016/0273-1177(94)90408-1)
+- Steenwyk JL et al. (2019). *mBio*. [10.1128/mBio.00925-19](https://doi.org/10.1128/mBio.00925-19)
 - Teas J, Pino S, Critchley A, Braverman LE (2004). *Thyroid* 14(10): 836–841. [10.1089/thy.2004.14.836](https://doi.org/10.1089/thy.2004.14.836)
 - Tebben J et al. (2011). *PLoS ONE* 6(4): e19082. [10.1371/journal.pone.0019082](https://doi.org/10.1371/journal.pone.0019082)
 - Tingley JP et al. (2026). *Nature Communications* 17: 4237. [10.1038/s41467-026-70776-7](https://doi.org/10.1038/s41467-026-70776-7)
