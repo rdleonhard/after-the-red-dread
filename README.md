@@ -40,7 +40,7 @@ Leonhard's [Red Dread](https://github.com/rdleonhard/red-dread) conjecture says 
 
 **The hundred million years that followed were an age of viruses.** Lineages died, and the first immune responses appeared.
 
-**The ancestor of animals fed on red algae.** It has left no fossils of its own, and the main animal lineages split from it after the red algae lost their dominance. *(Prediction added 21 December 2026.)*
+**One early animal lineage fed on red algae, and many of today's animals descend from it.** Leonhard calls it the Alchemist and its descendants the Ros. It has left no fossils of its own, and its main lineages split after the red algae lost their dominance. Animal groups that do not descend from it he calls the Pho. *(Prediction added 21 December 2026 and restated the same night; it first named the ancestor of all animals.)*
 
 **Animals came out of it built around their own inherited bacteria:** with a gut to hold them, feeding on the algae that once threatened them, and using the algae's iodine and bromine.
 
@@ -60,7 +60,7 @@ Claude's reading. It is not a finding.
 | Earlier account: a virus killed the inherited bacteria | In a wasp, heat wakes a virus that cuts its inherited bacteria by up to 74% | **Agrees that it can happen.** No virus need be new or aimed |
 | The undefended alga was eaten by other microbes | A living red alga is invaded and bleached by a bacterium when its chemical defence drops | **Agrees**, for one living species |
 | Bacteria wield tamed viruses on animals | A marine bacterium fires virus-tail injectors that make worm larvae transform | **Agrees.** The tool is far older than the period |
-| The ancestor of animals attached to red algae | Larvae of sponges, corals, molluscs, urchins and a tubeworm attach on coralline red algae, in several cases on a signal from a bacterium living on the alga | **Agrees for living animals.** Those algae arose after the period, and attaching is not feeding |
+| The Alchemist attached to red algae | Larvae of sponges, corals, molluscs, urchins and a tubeworm attach on coralline red algae, in several cases on a signal from a bacterium living on the alga | **Agrees for living animals.** Those algae arose after the period, and attaching is not feeding |
 | It left a hook on fossil red algae | No such mark has been reported. The oldest holes in prey, 780 to 740 million years old, were made by single cells | **Not found.** A place and a method to look are in the paper |
 | A grazer with a gut appears afterwards | A mollusc-like animal with a gut, older than 555 million years, eating green algae and bacteria | **Agrees on timing** |
 | The fish brought a shell inward | The first fish had no mineral skeleton; molluscs and vertebrates are separate lines | **Leans against** |

@@ -232,7 +232,7 @@ Needing bromine and iodine has an ordinary explanation. Both are dissolved in se
 
 *21 December 2026, later, in my own words:* "Wow, yeah so that this is looking more like the ghost lineage is the animal predecessor. I know you don't want to jump to conclusions, but I was about to make that bold prediction, before I lost the thought. The prediction is that the animal predecessor feasted on red algae. I assume it split several ways after having its day absolutely wrecking the Dread. Pushback is noted. I obviously didn't build a narrative on the finding. I'm using a different theory of evolution (really the same with a modified perspective) to make predictions."
 
-**The prediction, restated in standard terms:** the last common ancestor of animals fed on red algae, and the main animal lineages diverged after red algae lost their dominance.
+**The prediction, restated on 21 December 2026 at my direction:** the Alchemist, the ancestor of the Ros, fed on red algae, and the main lineages of the Ros diverged after red algae lost their dominance. Animal branches that do not descend from the Alchemist are Pho. In standard terms: one early animal lineage fed on red algae and gave rise to several of the main groups of animals alive today, and other animal groups do not descend from it. Which groups fall on each side is taken up in section 7. *As first stated earlier the same day, the prediction named the last common ancestor of all animals; dated text below that uses those words refers to that first form.*
 
 *21 December 2026, late, in my own words:* "I need to discover where the next major innovation happened prior to the Cambrian (I have ~96 million years, right?). What boosted the variations? We think a famine, requiring sudden adaption. Maybe a species lost in the middle of nowhere needed rapid adaptions to find a new source of bromate, maybe they had to create something internally, piece together some Pros they found. Maybe they had to figure out how to hunt, but what? They're such newbs they might've hunted something into extinction so had to adapt to hunt something else into extinction, on and on like when humans entered an area and hunted mega fauna to extinction. But what were they hunting? Other Ros hulls?"
 
@@ -255,7 +255,7 @@ Needing bromine and iodine has an ordinary explanation. Both are dissolved in se
 - **Molluscs and vertebrates are separate lines.** On the standard family tree the two descend from a common worm-like ancestor and neither descends from the other, which I state from general knowledge. Shells have been brought inside the body within the molluscs, in cuttlefish, squid and sea hares, and that line leads to squid, not to fish.
 - **The first fossils of sea hares: no date found.** Sea slugs as a group have "a poor fossil record" because their shells are reduced or lost, and a molecular clock places the change from snails to slugs in the Paleozoic ([Medina et al. 2011](https://doi.org/10.1016/j.margen.2010.12.006)).
 
-### What bears on the prediction that the ancestor of animals fed on red algae
+### What bears on the prediction that the Alchemist fed on red algae
 
 *This summary is Claude's, from the papers cited. None of these authors proposed the prediction.*
 
@@ -399,6 +399,10 @@ On the prediction that the fish "will appear designed to protect" the crew: it c
 
 *21 December 2026, his next message, in my own words:* "Wait, wait wait. Polyp has a stinger? Would it show up in the Dread fossils? I assumed if Ros had a shell, it'd be to protect against stingers because it's a lazy and easy innovation for a crew to build. Remember, the alchemist attaches and eats. The Rosicrewship derive from it. How did we miss this for the candidate of the alchemist?"
 
+*21 December 2026, after the pushback was reworded, in my own words. A closing instruction to Claude is omitted:* "Right, sorry we'll likely need to stick to my terms and split offs. We had this convo, which prompted me to come up with Alchemist, and its lineage as Rosicrewship, and the Pho, who didn't descend from the Alchemist. Hydra could be the Alchemist, and derivatives could be slug-like creatures crawling around the Dread. The crew they put together is unparalleled and dominates to this day (I am descended from the Alchemist, and likely contain descendants of the crew)."
+
+*Note by Claude:* the living genus *Hydra* is about 200 million years old (below), so the candidate is read here as an early polyp of that kind. That reading is Claude's.
+
 ### What has been published that bears on it
 
 *This summary is Claude's, looked up at the author's request on 21 December 2026. I read abstracts, not full papers. None of these authors was writing about this conjecture.*
@@ -519,6 +523,8 @@ On the cold: the living pattern runs the way the author says, with red seaweeds 
 
 *The author's ruling on terms, 21 December 2026:* animal branches that do not descend from the Alchemist are Pho, and the pushback is to say so in those words. *Note by Claude:* with this ruling the Alchemist is not the ancestor of every animal. The prediction of section 6, that the ancestor of animals fed on red algae, now reads as a prediction about the ancestor of the Ros, unless the author says otherwise.
 
+*Added 21 December 2026, on the statement that the author descends from the Alchemist and carries descendants of its crew.* The first half follows from his account in either version, since humans belong to the through-gut animals. The second half is a separate claim and a testable one. Bacteria of the gut have been shown to split in step with their hosts across the great apes and humans; whether any line of human bacteria can be followed back to the first animals has not been shown, and that is the evidence the claim needs. The first point is from [Moeller et al. 2016](https://doi.org/10.1126/science.aaf3951); the second is Claude's assessment.
+
 ### Leonhard's response
 
 *21 December 2026, in my own words. Typing errors are corrected. The bracketed request for a name is my own; that group is not yet named.*
@@ -577,7 +583,7 @@ I use these terms in my own notes. I record them here with the date, 21 December
 | OG (original goo), Great Tumor | The first multicellular eukaryote |
 | Pros | Prokaryotes |
 | Egregore | The colony-level individual that emerges from a body's cells; what the standard account treats as the unit that reproduces. Named 21 December 2026; argued in the parent paper, section 1 |
-| The Alchemist | The lineage without fossils that I predict attached to and fed on red algae; the first of the Ros (section 7). Named 21 December 2026 |
+| The Alchemist | The lineage without fossils that I predict attached to and fed on red algae; the first of the Ros (section 7). Named 21 December 2026. *Hydra*, or a polyp like it, could be the Alchemist, as I said the same night |
 | Rosicruzoa, the Ros | The descendants of the Alchemist. Adopted 21 December 2026. Earlier the same day I called them "Crucians" and then "Rosicrewship"; the name was suggested by Claude at my request |
 | Rosa Crew | The inherited bacteria of the Ros |
 | Phobozoa, the Pho | Every lineage of complex life that came through the Red Dread, whether by facing it or avoiding it. Adopted 21 December 2026; the name was suggested by Claude at my request. Jellies that are not Ros are Pho, and so is every animal branch that does not descend from the Alchemist, as I ruled the same day |
@@ -687,6 +693,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - McCall AS et al. (2014). *Cell* 157: 1380–1392. [10.1016/j.cell.2014.05.009](https://doi.org/10.1016/j.cell.2014.05.009)
 - Medina M et al. (2011). *Marine Genomics* 4: 51–59. [10.1016/j.margen.2010.12.006](https://doi.org/10.1016/j.margen.2010.12.006)
 - Mikhailov KV et al. (2016). *Current Biology* 26(13): 1768–1774. [10.1016/j.cub.2016.05.007](https://doi.org/10.1016/j.cub.2016.05.007)
+- Moeller AH et al. (2016). *Science*. [10.1126/science.aaf3951](https://doi.org/10.1126/science.aaf3951)
 - Motola DL et al. (2006). *Cell*. [10.1016/j.cell.2006.01.037](https://doi.org/10.1016/j.cell.2006.01.037)
 - Muscente AD et al. (2019). *Nature Communications*. [10.1038/s41467-019-08837-3](https://doi.org/10.1038/s41467-019-08837-3)
 - Mussini G, Butterfield NJ (2025). *Proceedings of the Royal Society B* 292(2040): 20242806. [10.1098/rspb.2024.2806](https://doi.org/10.1098/rspb.2024.2806)
