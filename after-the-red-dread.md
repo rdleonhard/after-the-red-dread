@@ -397,6 +397,8 @@ On the prediction that the fish "will appear designed to protect" the crew: it c
 
 *21 December 2026, a question put that night, in my own words:* "Wait, could Ros be hydra?"
 
+*21 December 2026, his next message, in my own words:* "Wait, wait wait. Polyp has a stinger? Would it show up in the Dread fossils? I assumed if Ros had a shell, it'd be to protect against stingers because it's a lazy and easy innovation for a crew to build. Remember, the alchemist attaches and eats. The Rosicrewship derive from it. How did we miss this for the candidate of the alchemist?"
+
 ### What has been published that bears on it
 
 *This summary is Claude's, looked up at the author's request on 21 December 2026. I read abstracts, not full papers. None of these authors was writing about this conjecture.*
@@ -485,6 +487,14 @@ Genetic dating puts the first split "during the Cryogenian" and most of the last
 - **What fits a polyp.** It keeps its own bacteria: laboratory animals held "for >30 years" carried the same kinds as wild ones, and the animal "actively selects and shapes its microbial community" ([Fraune & Bosch 2007](https://doi.org/10.1073/pnas.0703375104)). It shows no ageing (section 6). Its relatives the corals attach to red algae today, on a bacterium's signal (table above). A true member of its group lived among the fronds 557 to 562 million years ago (Dunn et al. 2022).
 - **What does not fit.** The author's eater is a slug that grazes, with a shell and a through gut. A polyp sits still, has a gut with one opening, and catches small animals with stinging cells. The author has also cast the stinger as the weapon used against the Ros.
 
+*Added 21 December 2026, on the author's follow-up about the polyp as a candidate for the Alchemist. This is Claude's.*
+
+- **A polyp has stinging cells.** They are the defining feature of its group, the corals, jellyfish, sea anemones and *Hydra*, which is stated from general knowledge.
+- **It attaches to red algae, and the signal is a bromine compound from a bacterium.** This was already in the list of settlers above: coral larvae attach and change form on tetrabromopyrrole made by *Pseudoalteromonas* living on coralline red algae (Tebben et al. 2011; Sneed et al. 2014). Of the author's two requirements, "attaches and eats", the polyp meets the first.
+- **It is not known to eat the alga.** A polyp catches small animals. I know of no stinging animal that feeds on the red alga it sits on.
+- **Why it was not put forward before.** The pieces were in this paper, in the table and in the list of settlers, and Claude did not join them. The author had described a grazer with a gut and had placed the stinger on the other side, and Claude followed that description.
+- **Whether it would show in rocks of the period.** Not so far. A soft polyp rarely fossilises, and the stinging cells are microscopic. The oldest accepted member of the group is 557 to 562 million years old and is preserved because it had a stiff organic case (Dunn et al. 2022). The best older candidates were tube-shaped fossils about 600 million years old from Weng'an, the same deposit that preserves the red algae of section 4, once "interpreted as soft-bodied eumetazoans comparable to tabulate corals". A later study with X-ray imaging found features "incompatible with a cnidarian interpretation" and concluded that their affinity "may lie within the algae" ([Cunningham et al. 2015](https://doi.org/10.1098/rspb.2015.1169)).
+
 ### Claude's pushback
 
 The body the author describes sits at a particular place on the published tree. A worm with a mouth and a separate exit belongs with the two-sided animals, and comb jellies, sponges and jellyfish had branched off before them. So on the published tree this animal would be the predecessor of the two-sided animals and not of all animals. It could be the predecessor of all only if the gut with an exit is as old as animals themselves, which is the first of the two options Presnell and colleagues set out, and then sponges and jellyfish would have lost it.
@@ -504,6 +514,8 @@ On the third glaciation: one is recorded. The claim needs to be that no third gl
 On the cold: the living pattern runs the way the author says, with red seaweeds in cold water less defended. The authors read it as tropical grazers having shaped tropical seaweeds, which is a different cause from seaweeds retreating to the cold. The two would be told apart by test 5.
 
 *Added 21 December 2026, on the same question.* The question exposes a choice the author has not yet made. In the order of branching in the table above, the animals with a front, a back and a through gut are the last branch, and the stinging animals split off before them. A slug-shaped Alchemist can be the ancestor of the last branch only. If the Alchemist is the ancestor of all animals, it was simpler than a slug, and closer to a polyp or to something simpler still. Either the Ros are all animals and the first of them was not a slug, or the eater was a slug and the Ros are one branch of animals.
+
+*Added 21 December 2026, on the polyp as a candidate.* A polyp-shaped Alchemist is a better fit to the order of branching than a slug, because the stinging animals and the animals with a through gut share an ancestor that neither sponges nor comb jellies share. It would make the Ros those two branches, and not all animals. Two things count against it for now: nothing shows a polyp eating red algae, and attaching to a surface is common among sea larvae of many groups, so attachment to red algae by corals is weak evidence of ancestry. The author's shell against stingers would then be a defence of one branch of the Ros against another.
 
 ### Leonhard's response
 
@@ -623,6 +635,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Conway Morris S, Caron JB (2014). *Nature* 512: 419–422. [10.1038/nature13414](https://doi.org/10.1038/nature13414)
 - Croft MT et al. (2005). *Nature*. [10.1038/nature04056](https://doi.org/10.1038/nature04056)
 - Culbertson EM, Levin TC (2023). *PLoS Biology*. [10.1371/journal.pbio.3002436](https://doi.org/10.1371/journal.pbio.3002436)
+- Cunningham JA et al. (2015). *Proceedings of the Royal Society B*. [10.1098/rspb.2015.1169](https://doi.org/10.1098/rspb.2015.1169)
 - Darroch SAF et al. (2015). *Proceedings of the Royal Society B*. [10.1098/rspb.2015.1003](https://doi.org/10.1098/rspb.2015.1003)
 - Demko AM et al. (2017). *Ecology* 98(9): 2312–2321. [10.1002/ecy.1918](https://doi.org/10.1002/ecy.1918)
 - Ding W et al. (2019). *Biofouling* 35(2): 230–243. [10.1080/08927014.2019.1593384](https://doi.org/10.1080/08927014.2019.1593384)
