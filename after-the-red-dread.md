@@ -1,6 +1,6 @@
 # After the Red Dread
 
-## A conjecture that the period of red algal dominance ended when the ancestor of animals parasitised the red algae, and that the gut, the immune response and the first grazing and swimming animals arose in the hundred million years that followed
+## A conjecture that the period of red algal dominance ended when an early animal lineage parasitised the red algae, and that the gut, the immune response and the first grazing and swimming animals arose in the hundred million years that followed
 
 21 December 2026 · Robert Donald Leonhard, J.D., LL.M.
 
@@ -28,7 +28,7 @@ I set out the history of complex life as a sequence of seven stages. This paper 
 | 4 | Prokaryotes expand and adapt on the new food source | [The Great Flourishing](https://github.com/rdleonhard/great-flourishing) |
 | 5 | Two lineages break off the first one | [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees) |
 | 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes (the Cryogenian glaciations), and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
-| **7** | **The ancestor of animals parasitises the red algae and ends their dominance; the gut, the immune response and the first grazing and swimming animals follow** | **This paper** |
+| **7** | **An early animal lineage parasitises the red algae and ends their dominance; the gut, the immune response and the first grazing and swimming animals follow** | **This paper** |
 
 ---
 
@@ -381,7 +381,7 @@ On the prediction that the fish "will appear designed to protect" the crew: it c
 
 ---
 
-## 7. The ancestor of animals, and where its descendants went
+## 7. The Alchemist, and where its descendants went
 
 ### Leonhard's view
 

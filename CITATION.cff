@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this paper, please cite it as below."
-title: "After the Red Dread: A conjecture that the period of red algal dominance ended when the ancestor of animals parasitised the red algae, and that the gut, the immune response and the first grazing and swimming animals followed"
+title: "After the Red Dread: A conjecture that the period of red algal dominance ended when an early animal lineage parasitised the red algae, and that the gut, the immune response and the first grazing and swimming animals followed"
 type: dataset
 authors:
   - family-names: Leonhard
@@ -8,7 +8,7 @@ authors:
 date-released: 2026-12-21
 url: "https://github.com/rdleonhard/after-the-red-dread"
 repository-code: "https://github.com/rdleonhard/after-the-red-dread"
-abstract: "A working paper stating an untested conjecture, resting on the Ghostwriter conjecture and on The Red Dread: that the period of red algal dominance ended when the ancestor of animals parasitised the red algae, which retreated to cold water (an earlier account, that a virus destroyed the algae's vertically transmitted bacteria, is kept as a possibility); that the roughly hundred million years before the Cambrian saw an expansion of bacteriophages and the first immune responses; and that animals emerged with a gut housing their own inherited bacteria, feeding on red algae and using iodine and bromine. Each claim is printed with an objection beside it."
+abstract: "A working paper stating an untested conjecture, resting on the Ghostwriter conjecture and on The Red Dread: that the period of red algal dominance ended when an early animal lineage parasitised the red algae, which retreated to cold water (an earlier account, that a virus destroyed the algae's vertically transmitted bacteria, is kept as a possibility); that the roughly hundred million years before the Cambrian saw an expansion of bacteriophages and the first immune responses; and that animals emerged with a gut housing their own inherited bacteria, feeding on red algae and using iodine and bromine. Each claim is printed with an objection beside it."
 keywords:
   - evolutionary biology
   - bacteriophage
@@ -20,7 +20,7 @@ keywords:
   - open science
 preferred-citation:
   type: unpublished
-  title: "After the Red Dread: A conjecture that the period of red algal dominance ended when the ancestor of animals parasitised the red algae, and that the gut, the immune response and the first grazing and swimming animals followed"
+  title: "After the Red Dread: A conjecture that the period of red algal dominance ended when an early animal lineage parasitised the red algae, and that the gut, the immune response and the first grazing and swimming animals followed"
   authors:
     - family-names: Leonhard
       given-names: Robert Donald
