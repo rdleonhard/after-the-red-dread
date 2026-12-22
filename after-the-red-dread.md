@@ -228,6 +228,10 @@ Needing bromine and iodine has an ordinary explanation. Both are dissolved in se
 
 *21 December 2026, late, in my own words:* "I need to discover where the next major innovation happened prior to the Cambrian (I have ~96 million years, right?). What boosted the variations? We think a famine, requiring sudden adaption. Maybe a species lost in the middle of nowhere needed rapid adaptions to find a new source of bromate, maybe they had to create something internally, piece together some Pros they found. Maybe they had to figure out how to hunt, but what? They're such newbs they might've hunted something into extinction so had to adapt to hunt something else into extinction, on and on like when humans entered an area and hunted mega fauna to extinction. But what were they hunting? Other Ros hulls?"
 
+*21 December 2026, later still, in my own words. Three opening sentences addressed to Claude are omitted, and two sentences are held until I confirm one word in them; both places are marked:* "… What does the switch from red to green leave out that we crave, we need? True, we'd swallow Pros like snacks and pick up some fun ones, especially if they are useful, and definitely if they are necessary. So the Cambrian, I think happened when we got so hungry we ate a hull. It was a move of desperation, but we found some interesting things in it. Adaptions we didn't have. Was this the start of the gene transfer? Software so similar that we could just switch out snippets here and there. Stealing another's adaption would be the easy way. Scaling up would be harder. But we know where to look: the creatures we collect, the Pros. They've been down there for a while, creating all different kinds of new innovations to survive the death of the Great Tumor, the Dread and now the Fronds. There would be a species that would start to dominate the sunlight feedings. More species would be less timid in the absence of the Dread. Competition becomes tough. We might run into something that does a number on our gut. We need to make sure they're dead first. Do we have something for that that's appearing? … This part of the Evans paper leaves the Ros conjecture untouched because their reasoning is that it happened to all organisms at once."
+
+*He then quoted the passage of [Evans et al. 2022](https://doi.org/10.1073/pnas.2207475119) in which the authors report that every feeding mode and way of life lost kinds at similar rates, and that animals able to plough the sediment came too late to be the cause. He continued:* "This is the tried and true beast of a parasite being spread by the fleeing and disappearing once mighty Dread. The parasite was hungry and everything looked good, and it had no predators, and it was tough enough to bring the Dread to its knees. The world got a new invasive species it couldn't handle. After the Eating, they had to resort to eating each other."
+
 ### What has been published that bears on it
 
 *This summary is Claude's, from the papers cited.*
@@ -271,6 +275,19 @@ Needing bromine and iodine has an ordinary explanation. Both are dissolved in se
 - **Whether animals caused it is disputed.** One study of the youngest communities gives "the first quantitative support for the biotic replacement model", in which new animals that reworked the sea floor displaced the older forms ([Darroch et al. 2015](https://doi.org/10.1098/rspb.2015.1003)). Tracks of animals that ploughed through the sediment are known from the last of these rocks, an activity that "may have had a negative impact" on the absorbing and filtering forms and on the bacterial layer ([Buatois et al. 2018](https://doi.org/10.1038/s41598-018-22859-9)). The larger survey above finds the opposite, "counter to expectations of the biotic replacement model", and points to a fall in oxygen.
 - **What came after the collapse.** The first shell, the first holes bored through a shell, both noted above, and the first reefs built by animals, about 548 million years ago, whose features "support the view that metazoan reef-building was promoted by the rise of substrate competitors and predators" ([Penny et al. 2014](https://doi.org/10.1126/science.1253393)).
 
+*Added 21 December 2026, later, on the author's questions in his statement of that evening. This summary is Claude's.*
+
+- **What red algae supply that green algae do not.** Four things, each of which animal bodies use.
+  - *Cholesterol.* Cholesterol was found in red algae in 1957 ([Tsuda et al. 1957](https://doi.org/10.1126/science.126.3279.927), title only), and cholesterol and its close relatives were the sterols isolated from two red algae in a later study ([Nasir et al. 2011](https://doi.org/10.4103/0973-1296.80663)). Animals are recognised in the rocks by the same molecule: *Dickinsonia* "solely produced cholesteroids, a hallmark of animals" ([Bobrovskiy et al. 2018](https://doi.org/10.1126/science.aat7228)). Green algae make other sterols, which I state from general knowledge. An animal that eats green algae has to convert them, and by 558 million years ago "sterol metabolism within the gut" of two animals "was already comparable to extant invertebrates" ([Bobrovskiy et al. 2022](https://doi.org/10.1016/j.cub.2022.10.051)).
+  - *Fats with twenty carbons.* In a survey of 21 seaweeds, green algae were "characterized by a high content of C18:2 and C18:3", while red algae "were high in C20:4 and C20:5" ([Tsai & Sun Pan 2012](https://doi.org/10.1021/jf302241d)). The second pair are arachidonic acid and EPA, from which animals make signalling molecules, which I state from general knowledge.
+  - *Taurine.* Across 26 species, taurine and its relatives were "predominantly distributed in red species" ([Terriente-Palacios & Castellari 2022](https://doi.org/10.1016/j.foodchem.2021.130770)). Animals use taurine in bile, which I state from general knowledge.
+  - *Iodine and bromine.* Section 5.
+  - Vitamin B12 is a separate case. It is made by bacteria and passed to algae, and one red alga contains "as much cobalamin as liver" ([Croft et al. 2005](https://doi.org/10.1038/nature04056)), but green algae obtain it the same way.
+- **Taking over a feature by eating its owner.** This happens today, as stolen parts. Some sea slugs are known for their "ability to incorporate cnidarian nematocysts and use them for defense" ([Ekimova et al. 2022](https://doi.org/10.1186/s12983-022-00474-9)): they eat an animal with stinging cells and keep the cells working in their own bodies. Another sea slug keeps the light-harvesting bodies of the alga it eats "for several months in cells of the digestive tract", yet a search of its egg DNA did "fail to provide evidence for alga-derived HGT into the germ line" ([Bhattacharya et al. 2013](https://doi.org/10.1093/molbev/mst084)). In both cases the part is taken anew by each generation and nothing is inherited. I know of no verified case of an animal acquiring a gene from an animal it ate.
+- **Whether this was the start of gene transfer.** It was not the start. Gene transfer by eating has been proposed for the earliest cells with nuclei, whose own genes would be replaced over time "by genes from the bacteria taken by them as food" ([Doolittle 1998](https://doi.org/10.1016/s0168-9525(98)01494-2)). That proposal agrees with the author on the source: the genes come from the bacteria swallowed.
+- **Killing what is swallowed.** Nothing in the rocks of 550 to 539 million years ago shows it. The acid stomach is "a hallmark of gnathostome evolution", that is, of jawed vertebrates ([Castro et al. 2014](https://doi.org/10.1098/rspb.2013.2669)), and so is later than the Cambrian. The reasoning in the statement has been tested in living animals: a review proposed that eaters of carrion and of "organisms that are close phylogenetic relatives" need the strongest filter, and found that "scavengers and carnivores have significantly higher stomach acidities compared to herbivores" ([Beasley et al. 2015](https://doi.org/10.1371/journal.pone.0134116)). Older than any stomach, the freshwater polyp *Hydra* makes its own bacteria-killing molecules, and "species-specific antimicrobial peptides shape species-specific bacterial associations" ([Franzenburg et al. 2013](https://doi.org/10.1073/pnas.1304960110)).
+- **Who was lost 550 million years ago, from the study's full text and data.** The survivors were "dominated by large, upright frondose organisms". The study considered loss of the bacterial layer as a cause and found against it: mat feeders "were not preferentially impacted", and the layer was still present afterwards ([Evans et al. 2022](https://doi.org/10.1073/pnas.2207475119)). Claude recounted the study's public table†: 14 of 70 kinds survived; of those living on the sea floor, 4 of 50; of those raised above it, 10 of 18; of the mobile kinds, 1 of 20, and that one is *Kimberella*. Height above the floor and a large surface for the body's volume both predict survival, and they cannot be separated, because every raised kind that was scored has a large surface. The script and results are in [analysis/survival-test](analysis/survival-test/).
+
 ### The order of events
 
 *This table is Claude's. Dates marked ‡ are from general knowledge and are not sourced here.*
@@ -299,6 +316,14 @@ The first half of the author's picture has support: a mollusc-like grazer with a
 On the prediction that the fish "will appear designed to protect" the crew: it cannot fail as worded, since any feature of a fish can be read that way afterwards. It becomes a test if it names a feature in advance that protects the inherited bacteria at a cost to the fish itself.
 
 *Added 21 December 2026, on the prediction that the ancestor of animals fed on red algae.* The dates do not exclude it. The living evidence leans the other way: the closest relatives of animals and the earliest-branching animals feed on bacteria and dissolved matter, and no animal is known to digest red algal wall sugars with enzymes of its own. On the author's account the digesting would be done by the inherited bacteria, so the second point is what he would expect, and test 2 is where the two readings part.
+
+*Added 21 December 2026, later, on the statement of that evening.*
+
+- **The author's reading of the extinction study is fair as far as it goes.** The study argues against replacement by sediment-ploughing animals on two grounds: every way of feeding lost kinds alike, and the ploughing came later. A consumer that ate whatever it met would also produce losses in every way of feeding, so that argument does not reach his account.
+- **The pattern of who died does reach it.** What died was what lived on the sea floor and what moved; what lived stood above the floor. If the consumer was one of the mobile animals with a gut, then the consumers are among the dead. His account needs either a consumer that left no fossils or a reason the consumers died after their prey, and the study found the food of the grazers still present.
+- **The record shows an extinction. It does not yet show a famine.** The author proposed a famine before the Cambrian on 21 December 2026, before Claude reported this extinction to him, and that order is recorded here at his request for dated priority. "Famine" for the event of 550 million years ago was Claude's word in conversation, and the one study that tested loss of food found against it and pointed to low oxygen.
+- **The list of what red algae supply shows shared chemistry, not dependence.** Most animals make their own cholesterol and taurine, which I state from general knowledge. The list would count for the prediction that the ancestor of animals fed on red algae only if the oldest animal remains carried red algal molecules, which is test 1 above. The oldest gut contents known carry green algal ones.
+- **Stolen parts are not inherited.** The living examples of taking a feature by eating its owner pass nothing to the offspring, so they do not show a route from eating a body to a heritable change. The route with published support is the older one, from swallowed bacteria.
 
 ### Leonhard's response
 
@@ -512,7 +537,9 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Alegado RA et al. (2012). *eLife* 1: e00013. [10.7554/eLife.00013](https://doi.org/10.7554/eLife.00013)
 - Alker AT et al. (2020). *Environmental Microbiology* 22(11): 4689–4701. [10.1111/1462-2920.15211](https://doi.org/10.1111/1462-2920.15211)
 - Barbeyron T, Gerard A, Potin P, Henrissat B, Kloareg B (1998). *Molecular Biology and Evolution* 15(5): 528–537. [10.1093/oxfordjournals.molbev.a025952](https://doi.org/10.1093/oxfordjournals.molbev.a025952)
+- Beasley DE et al. (2015). *PLoS ONE*. [10.1371/journal.pone.0134116](https://doi.org/10.1371/journal.pone.0134116)
 - Bengtson S, Zhao Y (1992). *Science* 257(5068): 367–369. [10.1126/science.257.5068.367](https://doi.org/10.1126/science.257.5068.367)
+- Bhattacharya D et al. (2013). *Molecular Biology and Evolution*. [10.1093/molbev/mst084](https://doi.org/10.1093/molbev/mst084)
 - Bobrovskiy I et al. (2018). *Science* 361(6408): 1246–1249. [10.1126/science.aat7228](https://doi.org/10.1126/science.aat7228)
 - Bobrovskiy I, Nagovitsyn A, Hope JM, Luzhnaya E, Brocks JJ (2022). *Current Biology* 32: 5382–5389. [10.1016/j.cub.2022.10.051](https://doi.org/10.1016/j.cub.2022.10.051)
 - Bordenstein SR, Bordenstein SR (2011). *PLoS ONE* 6(12): e29106. [10.1371/journal.pone.0029106](https://doi.org/10.1371/journal.pone.0029106)
@@ -522,18 +549,23 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Buatois LA et al. (2018). *Scientific Reports*. [10.1038/s41598-018-22859-9](https://doi.org/10.1038/s41598-018-22859-9)
 - Cannon JT et al. (2016). *Nature* 530(7588): 89–93. [10.1038/nature16520](https://doi.org/10.1038/nature16520)
 - Case RJ et al. (2011). *Environmental Microbiology* 13(2): 529–537. [10.1111/j.1462-2920.2010.02356.x](https://doi.org/10.1111/j.1462-2920.2010.02356.x)
+- Castro LFC et al. (2014). *Proceedings of the Royal Society B*. [10.1098/rspb.2013.2669](https://doi.org/10.1098/rspb.2013.2669)
 - Chang ES et al. (2015). *PNAS* 112(48): 14912–14917. [10.1073/pnas.1511468112](https://doi.org/10.1073/pnas.1511468112)
 - Conway Morris S, Caron JB (2014). *Nature* 512: 419–422. [10.1038/nature13414](https://doi.org/10.1038/nature13414)
+- Croft MT et al. (2005). *Nature*. [10.1038/nature04056](https://doi.org/10.1038/nature04056)
 - Culbertson EM, Levin TC (2023). *PLoS Biology*. [10.1371/journal.pbio.3002436](https://doi.org/10.1371/journal.pbio.3002436)
 - Darroch SAF et al. (2015). *Proceedings of the Royal Society B*. [10.1098/rspb.2015.1003](https://doi.org/10.1098/rspb.2015.1003)
 - Demko AM et al. (2017). *Ecology* 98(9): 2312–2321. [10.1002/ecy.1918](https://doi.org/10.1002/ecy.1918)
 - Ding W et al. (2019). *Biofouling* 35(2): 230–243. [10.1080/08927014.2019.1593384](https://doi.org/10.1080/08927014.2019.1593384)
+- Doolittle WF (1998). *Trends in Genetics*. [10.1016/s0168-9525(98)01494-2](https://doi.org/10.1016/s0168-9525(98)01494-2)
 - dos Reis M et al. (2015). *Current Biology* 25: 2939–2950. [10.1016/j.cub.2015.09.066](https://doi.org/10.1016/j.cub.2015.09.066)
 - Dunn FS et al. (2022). *Nature Ecology & Evolution* 6: 1095–1104. [10.1038/s41559-022-01807-x](https://doi.org/10.1038/s41559-022-01807-x)
+- Ekimova IA et al. (2022). *Frontiers in Zoology*. [10.1186/s12983-022-00474-9](https://doi.org/10.1186/s12983-022-00474-9)
 - Ericson CF et al. (2019). *eLife* 8: e46845. [10.7554/eLife.46845](https://doi.org/10.7554/eLife.46845)
 - Evans SD et al. (2022). *PNAS*. [10.1073/pnas.2207475119](https://doi.org/10.1073/pnas.2207475119)
 - Evans SD, Hughes IV, Gehling JG, Droser ML (2020). *PNAS* 117(14): 7845–7850. [10.1073/pnas.2001045117](https://doi.org/10.1073/pnas.2001045117)
 - Ficko-Blean E et al. (2017). *Nature Communications* 8: 1685. [10.1038/s41467-017-01832-6](https://doi.org/10.1038/s41467-017-01832-6)
+- Franzenburg S et al. (2013). *PNAS*. [10.1073/pnas.1304960110](https://doi.org/10.1073/pnas.1304960110)
 - Gloeckner V, Lindquist N, Schmitt S, Hentschel U (2013). *Microbial Ecology* 65(2): 462–474. [10.1007/s00248-012-0142-7](https://doi.org/10.1007/s00248-012-0142-7)
 - Goldstone JV (2008). *Cell Biology and Toxicology* 24(6): 483–502. [10.1007/s10565-008-9107-5](https://doi.org/10.1007/s10565-008-9107-5)
 - Gonzalez FJ, Nebert DW (1990). *Trends in Genetics* 6(6): 182–186. [10.1016/0168-9525(90)90174-5](https://doi.org/10.1016/0168-9525(90)90174-5)
@@ -567,6 +599,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Muscente AD et al. (2019). *Nature Communications*. [10.1038/s41467-019-08837-3](https://doi.org/10.1038/s41467-019-08837-3)
 - Mussini G, Butterfield NJ (2025). *Proceedings of the Royal Society B* 292(2040): 20242806. [10.1098/rspb.2024.2806](https://doi.org/10.1098/rspb.2024.2806)
 - Nagasaka M et al. (2023). *Chemistry & Biodiversity* 20: e202300791. [10.1002/cbdv.202300791](https://doi.org/10.1002/cbdv.202300791)
+- Nasir M et al. (2011). *Pharmacognosy Magazine*. [10.4103/0973-1296.80663](https://doi.org/10.4103/0973-1296.80663)
 - Ngangbam AK et al. (2019). *Marine Drugs* 17(5): 264. [10.3390/md17050264](https://doi.org/10.3390/md17050264)
 - Nilsson DE, Pelger S (1994). *Proceedings of the Royal Society B* 256(1345): 53–58. [10.1098/rspb.1994.0048](https://doi.org/10.1098/rspb.1994.0048)
 - Ogasawara M (2000). *Development Genes and Evolution* 210(5): 231–242. [10.1007/s004270050309](https://doi.org/10.1007/s004270050309)
@@ -587,7 +620,10 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Steenwyk JL et al. (2019). *mBio*. [10.1128/mBio.00925-19](https://doi.org/10.1128/mBio.00925-19)
 - Teas J, Pino S, Critchley A, Braverman LE (2004). *Thyroid* 14(10): 836–841. [10.1089/thy.2004.14.836](https://doi.org/10.1089/thy.2004.14.836)
 - Tebben J et al. (2011). *PLoS ONE* 6(4): e19082. [10.1371/journal.pone.0019082](https://doi.org/10.1371/journal.pone.0019082)
+- Terriente-Palacios C, Castellari M (2022). *Food Chemistry*. [10.1016/j.foodchem.2021.130770](https://doi.org/10.1016/j.foodchem.2021.130770)
 - Tingley JP et al. (2026). *Nature Communications* 17: 4237. [10.1038/s41467-026-70776-7](https://doi.org/10.1038/s41467-026-70776-7)
+- Tsai CJ, Sun Pan B (2012). *Journal of Agricultural and Food Chemistry*. [10.1021/jf302241d](https://doi.org/10.1021/jf302241d)
+- Tsuda K, Akagi S, Kishida Y (1957). *Science*. [10.1126/science.126.3279.927](https://doi.org/10.1126/science.126.3279.927)
 - Vasileiadou A, Karapanagiotis I, Zotou A (2016). *Journal of Chromatography A* 1448: 67–72. [10.1016/j.chroma.2016.04.046](https://doi.org/10.1016/j.chroma.2016.04.046)
 - Vasquez Kuntz KL et al. (2022). *Science Advances* 8(35): eabn0707. [10.1126/sciadv.abn0707](https://doi.org/10.1126/sciadv.abn0707)
 - Vorster AP, Krishnan HC, Cirelli C, Lyons LC (2014). *Sleep* 37: 1453–1463. [10.5665/sleep.3992](https://doi.org/10.5665/sleep.3992)
