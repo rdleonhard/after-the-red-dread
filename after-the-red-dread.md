@@ -1,6 +1,6 @@
 # After the Red Dread
 
-## A conjecture that the period of red algal dominance ended when a virus destroyed the algae's inherited bacteria, and that the gut, the immune response and the first grazing and swimming animals arose in the hundred million years that followed
+## A conjecture that the period of red algal dominance ended when the ancestor of animals parasitised the red algae, and that the gut, the immune response and the first grazing and swimming animals arose in the hundred million years that followed
 
 21 December 2026 · Robert Donald Leonhard, J.D., LL.M.
 
@@ -28,7 +28,7 @@ I set out the history of complex life as a sequence of seven stages. This paper 
 | 4 | Prokaryotes expand and adapt on the new food source | [The Great Flourishing](https://github.com/rdleonhard/great-flourishing) |
 | 5 | Two lineages break off the first one | [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees) |
 | 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes (the Cryogenian glaciations), and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
-| **7** | **A virus destroys the red algae's inherited bacteria; the gut, the immune response and the first grazing and swimming animals follow** | **This paper** |
+| **7** | **The ancestor of animals parasitises the red algae and ends their dominance; the gut, the immune response and the first grazing and swimming animals follow** | **This paper** |
 
 ---
 
@@ -56,7 +56,7 @@ The Red Dread adds a period in which red algae, with their own inherited bacteri
 
 *21 December 2026, late, in my own words. A passage on another subject is omitted where marked:* "Non-Ros jellies are Pho. Did the Dread crew die of a virus? I think we speculated that if it did, it was targeted, but I'm not entirely sure it did. I was positing reasons the Dread ended, but the one I like the most is that the Ros parasitized it, no longer allowing it to dominate, and needing to go on the defensive, retreating to cold areas, where we'd find (1) its remaining parasites adapted to the cold; and (2) non-adaptive Ros parasites jumping ship and finding other places to feed for its high-chemical diet. … I'm not entirely sure the crew is replaced, but I'd imagine replacement would be a high priority to where you might want to see a dead one cloned, maybe via the lymphatic system or something. This might be an innovation we'd see during a time of antibiotics, phages, penicillin and the like. Some sort of mushroom-induced bacterial death would be ideal going into the Cambrian because it would require such an adaption, that could then be scaled upward to design the hull."
 
-*Note by Claude:* with this statement the author's preferred account of how the period ended is parasitism by the Ros, and the virus is one possibility he is no longer sure of. The title of this paper and the table of stages still name the virus; they have not been changed, pending his decision.
+*Note by Claude:* with this statement the author's preferred account of how the period ended is parasitism by the Ros. At his direction the same day, the title of this paper and the table of stages were changed from the virus account to this one. He added: "I don't know if the Red Crew actually died, that was also a speculation on how the Dread ended." The virus account is kept in this section as a possibility, with its tests.
 
 ### What has been published that bears on it
 
@@ -226,6 +226,8 @@ Needing bromine and iodine has an ordinary explanation. Both are dissolved in se
 
 **The prediction, restated in standard terms:** the last common ancestor of animals fed on red algae, and the main animal lineages diverged after red algae lost their dominance.
 
+*21 December 2026, late, in my own words:* "I need to discover where the next major innovation happened prior to the Cambrian (I have ~96 million years, right?). What boosted the variations? We think a famine, requiring sudden adaption. Maybe a species lost in the middle of nowhere needed rapid adaptions to find a new source of bromate, maybe they had to create something internally, piece together some Pros they found. Maybe they had to figure out how to hunt, but what? They're such newbs they might've hunted something into extinction so had to adapt to hunt something else into extinction, on and on like when humans entered an area and hunted mega fauna to extinction. But what were they hunting? Other Ros hulls?"
+
 ### What has been published that bears on it
 
 *This summary is Claude's, from the papers cited.*
@@ -260,6 +262,14 @@ Needing bromine and iodine has an ordinary explanation. Both are dissolved in se
 - **A jellyfish relative with tentacles.** A fossil 557 to 562 million years old "shows two bifurcating polyps" with "densely packed tentacles", and is "the oldest crown-group cnidarian" ([Dunn et al. 2022](https://doi.org/10.1038/s41559-022-01807-x)).
 - **A grazer with a gut.** *Kimberella*, above.
 - **The first shell, already under attack.** *Cloudina* is "the earliest known animal to produce a mineralized exoskeleton", and some of its tubes have round holes whose sizes suggest "the attacking organism was a predator", which would be "the oldest case of predation in the fossil record" ([Bengtson & Zhao 1992](https://doi.org/10.1126/science.257.5068.367)).
+
+*Added 21 December 2026, on the author's questions of what was eaten and what failed. This summary is Claude's.* The interval is 96 million years, from the end of the last glaciation about 635 million years ago to the start of the Cambrian about 539 million years ago.
+
+- **What the first animals with guts ate.** Molecules preserved in the gut of the mollusc-like *Kimberella* and of a tube-dwelling animal, 558 million years old, show that they "shared a diet of green algae and bacteria" ([Bobrovskiy et al. 2022](https://doi.org/10.1016/j.cub.2022.10.051)). No red algae are reported in it. The food was the layer of bacteria and green algae that covered the sea floor.
+- **What the large fronds ate.** The frond-shaped organisms of the same seas had no mouth and lived below the reach of light; modelling supports feeding by absorbing dissolved carbon through a very large surface ([Laflamme et al. 2009](https://doi.org/10.1073/pnas.0904836106)).
+- **A collapse 550 million years ago.** The fossil communities fall into three sets by age, and about 80% of the kinds in the middle set, 560 to 550 million years ago, "are absent from" the last, a loss "comparable to" the later mass extinctions ([Evans et al. 2022](https://doi.org/10.1073/pnas.2207475119)). A second study finds two such turnovers, which "paved the way for the Cambrian radiation of animals" ([Muscente et al. 2019](https://doi.org/10.1038/s41467-019-08837-3)).
+- **Whether animals caused it is disputed.** One study of the youngest communities gives "the first quantitative support for the biotic replacement model", in which new animals that reworked the sea floor displaced the older forms ([Darroch et al. 2015](https://doi.org/10.1098/rspb.2015.1003)). Tracks of animals that ploughed through the sediment are known from the last of these rocks, an activity that "may have had a negative impact" on the absorbing and filtering forms and on the bacterial layer ([Buatois et al. 2018](https://doi.org/10.1038/s41598-018-22859-9)). The larger survey above finds the opposite, "counter to expectations of the biotic replacement model", and points to a fall in oxygen.
+- **What came after the collapse.** The first shell, the first holes bored through a shell, both noted above, and the first reefs built by animals, about 548 million years ago, whose features "support the view that metazoan reef-building was promoted by the rise of substrate competitors and predators" ([Penny et al. 2014](https://doi.org/10.1126/science.1253393)).
 
 ### The order of events
 
@@ -509,16 +519,19 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Breeling JL, Onderdonk AB, Cisneros RL, Kasper DL (1988). *Infection and Immunity* 56(7): 1754–1759. [10.1128/iai.56.7.1754-1759.1988](https://doi.org/10.1128/iai.56.7.1754-1759.1988)
 - Brocks JJ et al. (2017). *Nature* 548: 578–581. [10.1038/nature23457](https://doi.org/10.1038/nature23457)
 - Brown SP, Le Chat L, De Paepe M, Taddei F (2006). *Current Biology* 16(20): 2048–2052. [10.1016/j.cub.2006.08.089](https://doi.org/10.1016/j.cub.2006.08.089)
+- Buatois LA et al. (2018). *Scientific Reports*. [10.1038/s41598-018-22859-9](https://doi.org/10.1038/s41598-018-22859-9)
 - Cannon JT et al. (2016). *Nature* 530(7588): 89–93. [10.1038/nature16520](https://doi.org/10.1038/nature16520)
 - Case RJ et al. (2011). *Environmental Microbiology* 13(2): 529–537. [10.1111/j.1462-2920.2010.02356.x](https://doi.org/10.1111/j.1462-2920.2010.02356.x)
 - Chang ES et al. (2015). *PNAS* 112(48): 14912–14917. [10.1073/pnas.1511468112](https://doi.org/10.1073/pnas.1511468112)
 - Conway Morris S, Caron JB (2014). *Nature* 512: 419–422. [10.1038/nature13414](https://doi.org/10.1038/nature13414)
 - Culbertson EM, Levin TC (2023). *PLoS Biology*. [10.1371/journal.pbio.3002436](https://doi.org/10.1371/journal.pbio.3002436)
+- Darroch SAF et al. (2015). *Proceedings of the Royal Society B*. [10.1098/rspb.2015.1003](https://doi.org/10.1098/rspb.2015.1003)
 - Demko AM et al. (2017). *Ecology* 98(9): 2312–2321. [10.1002/ecy.1918](https://doi.org/10.1002/ecy.1918)
 - Ding W et al. (2019). *Biofouling* 35(2): 230–243. [10.1080/08927014.2019.1593384](https://doi.org/10.1080/08927014.2019.1593384)
 - dos Reis M et al. (2015). *Current Biology* 25: 2939–2950. [10.1016/j.cub.2015.09.066](https://doi.org/10.1016/j.cub.2015.09.066)
 - Dunn FS et al. (2022). *Nature Ecology & Evolution* 6: 1095–1104. [10.1038/s41559-022-01807-x](https://doi.org/10.1038/s41559-022-01807-x)
 - Ericson CF et al. (2019). *eLife* 8: e46845. [10.7554/eLife.46845](https://doi.org/10.7554/eLife.46845)
+- Evans SD et al. (2022). *PNAS*. [10.1073/pnas.2207475119](https://doi.org/10.1073/pnas.2207475119)
 - Evans SD, Hughes IV, Gehling JG, Droser ML (2020). *PNAS* 117(14): 7845–7850. [10.1073/pnas.2001045117](https://doi.org/10.1073/pnas.2001045117)
 - Ficko-Blean E et al. (2017). *Nature Communications* 8: 1685. [10.1038/s41467-017-01832-6](https://doi.org/10.1038/s41467-017-01832-6)
 - Gloeckner V, Lindquist N, Schmitt S, Hentschel U (2013). *Microbial Ecology* 65(2): 462–474. [10.1007/s00248-012-0142-7](https://doi.org/10.1007/s00248-012-0142-7)
@@ -537,6 +550,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Kamio M, Nguyen L, Yaldiz S, Derby CD (2010). *Chemistry & Biodiversity* 7: 1183–1197. [10.1002/cbdv.201000006](https://doi.org/10.1002/cbdv.201000006)
 - Kohl KD et al. (2014). *Ecology Letters* 17(10): 1238–1246. [10.1111/ele.12329](https://doi.org/10.1111/ele.12329)
 - Küpper FC et al. (2008). *PNAS* 105(19): 6954–6958. [10.1073/pnas.0709959105](https://doi.org/10.1073/pnas.0709959105)
+- Laflamme M, Xiao S, Kowalewski M (2009). *PNAS*. [10.1073/pnas.0904836106](https://doi.org/10.1073/pnas.0904836106)
 - Landan G et al. (1990). *Molecular Biology and Evolution*. [10.1093/oxfordjournals.molbev.a040615](https://doi.org/10.1093/oxfordjournals.molbev.a040615)
 - Lang AS, Zhaxybayeva O, Beatty JT (2012). *Nature Reviews Microbiology* 10: 472–482. [10.1038/nrmicro2802](https://doi.org/10.1038/nrmicro2802)
 - Levy O et al. (2007). *Science* 318(5849): 467–470. [10.1126/science.1145432](https://doi.org/10.1126/science.1145432)
@@ -550,11 +564,13 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - McCall AS et al. (2014). *Cell* 157: 1380–1392. [10.1016/j.cell.2014.05.009](https://doi.org/10.1016/j.cell.2014.05.009)
 - Medina M et al. (2011). *Marine Genomics* 4: 51–59. [10.1016/j.margen.2010.12.006](https://doi.org/10.1016/j.margen.2010.12.006)
 - Mikhailov KV et al. (2016). *Current Biology* 26(13): 1768–1774. [10.1016/j.cub.2016.05.007](https://doi.org/10.1016/j.cub.2016.05.007)
+- Muscente AD et al. (2019). *Nature Communications*. [10.1038/s41467-019-08837-3](https://doi.org/10.1038/s41467-019-08837-3)
 - Mussini G, Butterfield NJ (2025). *Proceedings of the Royal Society B* 292(2040): 20242806. [10.1098/rspb.2024.2806](https://doi.org/10.1098/rspb.2024.2806)
 - Nagasaka M et al. (2023). *Chemistry & Biodiversity* 20: e202300791. [10.1002/cbdv.202300791](https://doi.org/10.1002/cbdv.202300791)
 - Ngangbam AK et al. (2019). *Marine Drugs* 17(5): 264. [10.3390/md17050264](https://doi.org/10.3390/md17050264)
 - Nilsson DE, Pelger S (1994). *Proceedings of the Royal Society B* 256(1345): 53–58. [10.1098/rspb.1994.0048](https://doi.org/10.1098/rspb.1994.0048)
 - Ogasawara M (2000). *Development Genes and Evolution* 210(5): 231–242. [10.1007/s004270050309](https://doi.org/10.1007/s004270050309)
+- Penny AM et al. (2014). *Science*. [10.1126/science.1253393](https://doi.org/10.1126/science.1253393)
 - Picciani N et al. (2018). *Current Biology* 28(15): 2413–2419. [10.1016/j.cub.2018.05.055](https://doi.org/10.1016/j.cub.2018.05.055)
 - Porter SM (2016). *Proceedings of the Royal Society B* 283(1831): 20160221. [10.1098/rspb.2016.0221](https://doi.org/10.1098/rspb.2016.0221)
 - Presnell JS et al. (2016). *Current Biology* 26(20): 2814–2820. [10.1016/j.cub.2016.08.019](https://doi.org/10.1016/j.cub.2016.08.019)

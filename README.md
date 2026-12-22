@@ -1,6 +1,6 @@
 # After the Red Dread
 
-**A conjecture that the period of red algal dominance ended when a virus destroyed the algae's inherited bacteria, and that the gut, the immune response and the first grazing and swimming animals arose in the hundred million years that followed. Untested, and an open call to test it.**
+**A conjecture that the period of red algal dominance ended when the ancestor of animals parasitised the red algae, and that the gut, the immune response and the first grazing and swimming animals arose in the hundred million years that followed. Untested, and an open call to test it.**
 
 Robert Donald Leonhard, J.D., LL.M.
 
@@ -28,13 +28,15 @@ Leonhard sets out the history of complex life as a sequence of seven stages. Thi
 | 4 | Prokaryotes expand and adapt on the new food source | [The Great Flourishing](https://github.com/rdleonhard/great-flourishing) |
 | 5 | Two lineages break off the first one | [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees) |
 | 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes (the Cryogenian glaciations), and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
-| **7** | **A virus destroys the red algae's inherited bacteria; the gut, the immune response and the first grazing and swimming animals follow** | **After the Red Dread (here)** |
+| **7** | **The ancestor of animals parasitises the red algae and ends their dominance; the gut, the immune response and the first grazing and swimming animals follow** | **After the Red Dread (here)** |
 
 ## The conjecture in plain words
 
 Leonhard's [Red Dread](https://github.com/rdleonhard/red-dread) conjecture says red algae, with bacteria of their own passed down the generations, were once a danger to every animal. This one says how that ended and what came next.
 
-**A virus killed the red algae's inherited bacteria.** Without them the algae lost their defences and were eaten by other microbes.
+**The ancestor of animals parasitised the red algae.** It attached to them and fed on them. The algae lost their dominance and retreated to cold water. *(The author's preferred account since 21 December 2026.)*
+
+**An earlier account is kept as a possibility:** that a virus killed the red algae's inherited bacteria and left the algae undefended. The author says he does not know whether those bacteria died.
 
 **The hundred million years that followed were an age of viruses.** Lineages died, and the first immune responses appeared.
 
@@ -55,7 +57,7 @@ Claude's reading. It is not a finding.
 | What the claim says | What has been published | How it lands |
 |---|---|---|
 | The algae's defence depended on its bacteria | In a green alga, a bacterium inside the cells makes the defence chemicals | **Agrees in principle.** Not shown for red algae |
-| A virus killed the inherited bacteria | In a wasp, heat wakes a virus that cuts its inherited bacteria by up to 74% | **Agrees that it can happen.** No virus need be new or aimed |
+| Earlier account: a virus killed the inherited bacteria | In a wasp, heat wakes a virus that cuts its inherited bacteria by up to 74% | **Agrees that it can happen.** No virus need be new or aimed |
 | The undefended alga was eaten by other microbes | A living red alga is invaded and bleached by a bacterium when its chemical defence drops | **Agrees**, for one living species |
 | Bacteria wield tamed viruses on animals | A marine bacterium fires virus-tail injectors that make worm larvae transform | **Agrees.** The tool is far older than the period |
 | The ancestor of animals attached to red algae | Larvae of sponges, corals, molluscs, urchins and a tubeworm attach on coralline red algae, in several cases on a signal from a bacterium living on the alga | **Agrees for living animals.** Those algae arose after the period, and attaching is not feeding |
@@ -99,7 +101,7 @@ The conjecture and every claim in it are the author's. Claude (Anthropic) wrote 
 
 ## Cite
 
-Leonhard, R. D. (2026). *After the Red Dread: a conjecture that the period of red algal dominance ended when a virus destroyed the algae's inherited bacteria, and that the gut, the immune response and the first grazing and swimming animals followed.* Working draft, 21 December 2026. https://github.com/rdleonhard/after-the-red-dread
+Leonhard, R. D. (2026). *After the Red Dread: a conjecture that the period of red algal dominance ended when the ancestor of animals parasitised the red algae, and that the gut, the immune response and the first grazing and swimming animals followed.* Working draft, 21 December 2026. https://github.com/rdleonhard/after-the-red-dread
 
 ## Author
 
