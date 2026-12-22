@@ -171,6 +171,14 @@ So the enzymes have no measured date, and on these figures carrageenan itself ma
 
 *Where the enzyme came from.* On the published account, yes. One kind of carrageenan enzyme arose by duplication from an enzyme for laminarin-type sugars (Barbeyron et al. 1998), so a copy of an older feeding enzyme was turned to the wall sugars of red algae. Sugars of that older type are made by many eukaryotes, which I state from general knowledge; if so, the ancestor was already feeding on eukaryotes, and this enzyme family is a candidate for test 2 of [The Great Flourishing](https://github.com/rdleonhard/great-flourishing). The origin of the unrelated family is not known to me.
 
+*Added 21 December 2026, at the author's request to look up what ate red algae before* Kimberella. *This summary is Claude's.*
+
+- **No fossil shows anything eating a red alga before 558 million years ago.** I found none. What follows is what is known to have been present and able to.
+- **Single-celled predators.** The rocks show "protists preying on other protists beginning in the Tonian Period (1000-720 Ma)" ([Cohen & Riedman 2018](https://doi.org/10.1042/ETLS20170145)); the holes of 780 to 740 million years ago are described in section 7. Living amoebae of the same habit feed on algae "after localized perforation of the cell wall" ([Suthaus & Hess 2025](https://doi.org/10.1002/ece3.71089)). The victims in the old rocks are not identified as red algae.
+- **Red algae themselves.** Among living red algae "parasitism has independently arisen over 100 times", and each parasite shares "a recent common ancestor with an extant free-living red algal species" ([Blouin & Lane 2012](https://doi.org/10.1002/bies.201100139)). The commonest parasite of a red alga is another red alga.
+- **Water moulds and a virus.** On farmed *Pyropia* the "three most common and serious diseases" are two caused by water moulds and one "caused by the PyroV1 virus" ([Im et al. 2019](https://doi.org/10.1111/jpy.12857)). This bears on section 2 as well: red algae do have a virus disease today.
+- **Where an eater could be looked for†.** Red algae with tissues are preserved "in anatomical detail" in rocks "ca. 600 million years old" at Weng'an in South China ([Xiao et al. 2004](https://doi.org/10.3732/ajb.91.2.214)). That is 40 million years before *Kimberella* and inside the author's window. If something fed on red algae then, holes, scraped surfaces or attached bodies could show in these fossils. The abstract reports none, and I have not read the full paper for this. *Proposed by Claude.*
+
 ### Claude's pushback
 
 Of the four candidates the author names in section 2, the gut is the one with published support. Where seaweeds harm animals today, grazing is what holds them back, and the genes for digesting red algae sit in gut bacteria and came from bacteria outside. That is a case of resident bacteria turning the hazard into food, which is the kind of innovation the author's premise calls for. It is a recent case in humans and says nothing about when such a thing first happened. The skeleton is the weakest of the four: the harm described in The Red Dread, section 3, is done by compounds on contact with soft tissue, which bone does not cover, and the first fish, about 520 million years ago on the usual dating, come more than 100 million years after the glaciations that The Red Dread, section 6, says ended red algal dominance. I state the date of the first fish from general knowledge. If fish ended the period, it lasted well past the ice, and there are then two endings that need to be told apart: the end of the algae's dominance, and the end of the animals' exposure.
@@ -235,6 +243,8 @@ Needing bromine and iodine has an ordinary explanation. Both are dissolved in se
 *The two sentences held from that statement, which followed "Do we have something for that that's appearing?":* "On the pushback: I'm actually pretty surprised in how accurate my prediction appears. I didn't know there'd be a famine, I just predicted it after the Ros fell." *By "fell" I mean, as I put it in my next message, "when the Ros fell from the Red Alga". Note by Claude: the record shows an extinction, and whether it was a famine is taken up in the pushback.*
 
 *21 December 2026, last of the evening, in my own words:* "No, I meant when the Ros fell from the Red Alga. Also, that one mobile one is interesting as a candidate for a primitive Ros. When did it show up and where? Taurine is interesting since some animals learned to make it themselves. My eater is likely a slug, but I did suggest a shell might be useful on the bottom of the alga to avoid stingers and the like. One of the easiest innovations is blowing your waste in your competitor's face. Another is building a shield. I don't know if there were shells during the Dread. My eater might be in the fossil record even as a slug, as it'd be rather robust. Maybe we haven't found it yet. Nothing would have evolved defenses against it, so I'd suspect the only weapon used against it was the stinger. Did Fronds have them? To survive these hungry pests, one would need to hide. According to my conjecture, a creature with such a robust and diverse crew would be able to adapt faster than anything else. That's likely why biomatter got converted into Ros, which then started eating each other. Total domination caused by taking on the Dread, when the other jellies would just sleep and wait. Is there something that wouldn't be affected by Oxygen lowering that also disappeared, especially on the surface? Regardless, the animals hit the surface at some point, when was that? Did that lower the oxygen too? We have a feeding frenzy on our hands."
+
+*21 December 2026, a further statement that night, in my own words. An opening request to Claude is omitted:* "Green algae and bacteria is what I'd expect from a starving Ros. It's fine that it appears later. So you wanna hear something weird? We don't know if Ros ever died. Imagine if it didn't leave a record because it didn't make that innovation yet? I don't think that's the case, but can you imagine an immortal invasive species swallowing the world? But, yeah, I'd suspect that things that would flourish due to low oxygen were also eaten into extinction. I wonder if Ros can 'survive' on Green seaweed and Pros, but really doesn't like to. Did it develop a stress hormone during this time? Why does resveratrol extend the life of nematode worms? Why would it decrease fecundity in early life? What is the signaling going on? The old crew is basically saying 'we're staying here a little longer to feed, and slow down there young one.' Right? Or maybe I'm in the wrong time period. If so, let's go back to the frenzy. I like the idea of the sea slug stealing stuff and using it. This is actually cheaper than writing it into your hull."
 
 ### What has been published that bears on it
 
@@ -302,6 +312,16 @@ Needing bromine and iodine has an ordinary explanation. Both are dissolved in se
 - **When animals entered open water.** At the start of the Cambrian. Arrow worms "were probably widespread and diverse in the earliest Cambrian", which the authors read as "the early introduction of prey-predator relationships into the pelagic realm" ([Vannier et al. 2007](https://doi.org/10.1098/rspb.2006.3761)); a swimming arthropod that hunted by sight is known from about 520 million years ago ([Vannier et al. 2009](https://doi.org/10.1098/rspb.2009.0361)). A review states the order plainly: the rise of animals with a front and a back was "an essentially benthic event that only later impacted the planktonic environment" ([Budd & Jensen 2017](https://doi.org/10.1111/brv.12239)).
 - **Whether animals lowered the oxygen.** A model study concludes that "the advent of shallow burrowing in the early Cambrian contributed to a global low-oxygen state, which prevailed for ~100 million years" ([van de Velde et al. 2018](https://doi.org/10.1038/s41467-018-04973-4)). So animals have been argued to lower oxygen, by burrowing, and in the Cambrian.
 
+*Added 21 December 2026, on the author's questions about ageing, hard times and the signal between them. This summary is Claude's.*
+
+- **An animal that does not age.** Four years of records "provide no evidence for aging in hydra" ([Martínez 1998](https://doi.org/10.1016/s0531-5565(97)00113-7)). One driver of its endless renewal is a gene regulator called FoxO, which points to "an evolutionarily conserved role of FoxO in controlling longevity from Hydra to humans" ([Boehm et al. 2012](https://doi.org/10.1073/pnas.1209714109)).
+- **Resveratrol in nematodes: reported, and disputed.** The first report found that it extends the life of worms and flies "without reducing fecundity" ([Wood et al. 2004](https://doi.org/10.1038/nature02789)). A later study found more resistance to stress and "a small but significant decrease in fecundity early in life without affecting overall fecundity" ([Gruber et al. 2007](https://doi.org/10.1196/annals.1395.059)). A third found "no significant effects on lifespan in seven independent trials" in flies, and results in worms that "were variable" ([Bass et al. 2007](https://doi.org/10.1016/j.mad.2007.07.007)).
+- **The published reading of the signal: a warning carried in food.** Animals "are able to sense chemical cues synthesized by plants and other autotrophs in response to stress", and these give "advance warning about deteriorating environmental conditions" ([Howitz & Sinclair 2008](https://doi.org/10.1016/j.cell.2008.04.019)). On this reading the sender is the stressed organism that is eaten, and the eater answers by putting off breeding and lasting longer.
+- **Where bacteria are shown to be in the loop.** Another drug that lengthens the worm's life, metformin, "increases lifespan by altering microbial folate and methionine metabolism" ([Cabreiro et al. 2013](https://doi.org/10.1016/j.cell.2013.02.035)): it acts on the bacteria the worm lives on, and the worm responds to the change in them. I found no such result for resveratrol.
+- **The worm's own switch between breeding and waiting.** Steroid hormones govern its "dauer diapause, reproductive development, fat metabolism, and life span" in "response to environmental and dietary cues" ([Motola et al. 2006](https://doi.org/10.1016/j.cell.2006.01.037)). These hormones are made from cholesterol, which the worm cannot make and has to eat; that last point is stated from general knowledge. Killing the cells that would become eggs and sperm lengthens the worm's life, which shows "an inherent relationship between the reproductive state of this animal and its lifespan" ([Hsin & Kenyon 1999](https://doi.org/10.1038/20694)).
+- **How old this signalling is.** FoxO does this work in *Hydra* and in humans, so by inference it is older than the split between the stinging animals and the animals with a front and a back, and so older than the Cambrian. Steroid receptors "diversified from a primordial gene before the origin of bilaterally symmetric animals", and the evidence came from a sea hare ([Thornton et al. 2003](https://doi.org/10.1126/science.1086185)). The same paper notes that receptors for adrenal steroids, the stress hormones of vertebrates, were absent from the invertebrate genomes then sequenced. The familiar stress hormone is therefore later, and the older signal of hard times is this one.
+- **Whether a sea hare can live without red algae.** That sea hares are raised on red algae and that their larvae settle on them is stated from general knowledge. I did not find a study through PubMed.
+
 ### The order of events
 
 *This table is Claude's. Dates marked ‡ are from general knowledge and are not sourced here.*
@@ -345,6 +365,13 @@ On the prediction that the fish "will appear designed to protect" the crew: it c
 - **The depth count helps neither account much.** If oxygen failed from below, the shoreline should have been a refuge, and it was not. But if oxygen fell in the air itself, no depth was safe, so low oxygen is not excluded. What the count does show is that the mobile animals died where they lived.
 - **On present dates the feeding frenzy comes after the extinction.** Animals entering open water, animals ploughing the sediment, and the modelled fall in oxygen from burrowing are all placed in the Cambrian or just before it, later than 550 million years ago. For the frenzy to be the cause of that extinction it has to be earlier than its first traces.
 - **That a larger inherited crew adapts faster is the conjecture's premise.** It is used here as an explanation, and it has not been tested.
+
+*Added 21 December 2026, on the further statement of that night.*
+
+- **The crew as sender is the author's addition.** The published reading puts the signal in the food. The two can be separated†: give resveratrol to worms raised without living bacteria. If the effect on lifespan and early breeding disappears, bacteria carry it; if it stays, they do not. This is how the metformin result was obtained. *Proposed by Claude.*
+- **The resveratrol effect is disputed,** so it is a weak place to build. The switch between breeding and waiting in the worm, and FoxO in *Hydra*, are better established.
+- **The signalling cannot be dated to the feeding frenzy.** It is shared by animals whose lines parted before the Cambrian, which makes it older than the frenzy or as old. The author's doubt about the time period is reasonable.
+- **An animal that does not age still dies and still fossilises.** *Kimberella* fossils are bodies that were buried. A missing record is not explained by a missing old age, as the author himself suspects.
 
 ### Leonhard's response
 
@@ -548,6 +575,7 @@ I use these terms in my own notes. I record them here with the date, 21 December
 - That blue light reaches deepest in clear sea water, that the receptor setting the daily clock in mammals responds best to blue, and that jellyfish polyps can lie dormant as cysts (section 7).
 - That the liver converts much thyroid hormone to its active form (section 7).
 - That green algae make sterols other than cholesterol, that animals make signalling molecules from twenty-carbon fats and use taurine in bile, that most animals make their own cholesterol and taurine, that *Kimberella* is reconstructed with a tough covering that was not mineral, and that wave-stirred surface water exchanges oxygen with the air (section 6).
+- That the nematode worm cannot make cholesterol, and that sea hares are raised on red algae and their larvae settle on them (section 6).
 
 ## How this was made
 
@@ -559,23 +587,28 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Alegado RA et al. (2012). *eLife* 1: e00013. [10.7554/eLife.00013](https://doi.org/10.7554/eLife.00013)
 - Alker AT et al. (2020). *Environmental Microbiology* 22(11): 4689–4701. [10.1111/1462-2920.15211](https://doi.org/10.1111/1462-2920.15211)
 - Barbeyron T, Gerard A, Potin P, Henrissat B, Kloareg B (1998). *Molecular Biology and Evolution* 15(5): 528–537. [10.1093/oxfordjournals.molbev.a025952](https://doi.org/10.1093/oxfordjournals.molbev.a025952)
+- Bass TM et al. (2007). *Mechanisms of Ageing and Development*. [10.1016/j.mad.2007.07.007](https://doi.org/10.1016/j.mad.2007.07.007)
 - Beasley DE et al. (2015). *PLoS ONE*. [10.1371/journal.pone.0134116](https://doi.org/10.1371/journal.pone.0134116)
 - Bengtson S, Zhao Y (1992). *Science* 257(5068): 367–369. [10.1126/science.257.5068.367](https://doi.org/10.1126/science.257.5068.367)
 - Bhattacharya D et al. (2013). *Molecular Biology and Evolution*. [10.1093/molbev/mst084](https://doi.org/10.1093/molbev/mst084)
+- Blouin NA, Lane CE (2012). *BioEssays*. [10.1002/bies.201100139](https://doi.org/10.1002/bies.201100139)
 - Bobrovskiy I et al. (2018). *Science* 361(6408): 1246–1249. [10.1126/science.aat7228](https://doi.org/10.1126/science.aat7228)
 - Bobrovskiy I, Nagovitsyn A, Hope JM, Luzhnaya E, Brocks JJ (2022). *Current Biology* 32: 5382–5389. [10.1016/j.cub.2022.10.051](https://doi.org/10.1016/j.cub.2022.10.051)
+- Boehm AM et al. (2012). *PNAS*. [10.1073/pnas.1209714109](https://doi.org/10.1073/pnas.1209714109)
 - Bordenstein SR, Bordenstein SR (2011). *PLoS ONE* 6(12): e29106. [10.1371/journal.pone.0029106](https://doi.org/10.1371/journal.pone.0029106)
 - Breeling JL, Onderdonk AB, Cisneros RL, Kasper DL (1988). *Infection and Immunity* 56(7): 1754–1759. [10.1128/iai.56.7.1754-1759.1988](https://doi.org/10.1128/iai.56.7.1754-1759.1988)
 - Brocks JJ et al. (2017). *Nature* 548: 578–581. [10.1038/nature23457](https://doi.org/10.1038/nature23457)
 - Brown SP, Le Chat L, De Paepe M, Taddei F (2006). *Current Biology* 16(20): 2048–2052. [10.1016/j.cub.2006.08.089](https://doi.org/10.1016/j.cub.2006.08.089)
 - Buatois LA et al. (2018). *Scientific Reports*. [10.1038/s41598-018-22859-9](https://doi.org/10.1038/s41598-018-22859-9)
 - Budd GE, Jensen S (2017). *Biological Reviews*. [10.1111/brv.12239](https://doi.org/10.1111/brv.12239)
+- Cabreiro F et al. (2013). *Cell*. [10.1016/j.cell.2013.02.035](https://doi.org/10.1016/j.cell.2013.02.035)
 - Cannon JT et al. (2016). *Nature* 530(7588): 89–93. [10.1038/nature16520](https://doi.org/10.1038/nature16520)
 - Case RJ et al. (2011). *Environmental Microbiology* 13(2): 529–537. [10.1111/j.1462-2920.2010.02356.x](https://doi.org/10.1111/j.1462-2920.2010.02356.x)
 - Castro LFC et al. (2014). *Proceedings of the Royal Society B*. [10.1098/rspb.2013.2669](https://doi.org/10.1098/rspb.2013.2669)
 - Chang ES et al. (2015). *PNAS* 112(48): 14912–14917. [10.1073/pnas.1511468112](https://doi.org/10.1073/pnas.1511468112)
 - Cohen PA et al. (2017). *Science Advances*. [10.1126/sciadv.1700095](https://doi.org/10.1126/sciadv.1700095)
 - Cohen PA, Knoll AH, Kodner RB (2009). *PNAS*. [10.1073/pnas.0902322106](https://doi.org/10.1073/pnas.0902322106)
+- Cohen PA, Riedman LA (2018). *Emerging Topics in Life Sciences*. [10.1042/ETLS20170145](https://doi.org/10.1042/ETLS20170145)
 - Conway Morris S, Caron JB (2014). *Nature* 512: 419–422. [10.1038/nature13414](https://doi.org/10.1038/nature13414)
 - Croft MT et al. (2005). *Nature*. [10.1038/nature04056](https://doi.org/10.1038/nature04056)
 - Culbertson EM, Levin TC (2023). *PLoS Biology*. [10.1371/journal.pbio.3002436](https://doi.org/10.1371/journal.pbio.3002436)
@@ -595,14 +628,18 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Gloeckner V, Lindquist N, Schmitt S, Hentschel U (2013). *Microbial Ecology* 65(2): 462–474. [10.1007/s00248-012-0142-7](https://doi.org/10.1007/s00248-012-0142-7)
 - Goldstone JV (2008). *Cell Biology and Toxicology* 24(6): 483–502. [10.1007/s10565-008-9107-5](https://doi.org/10.1007/s10565-008-9107-5)
 - Gonzalez FJ, Nebert DW (1990). *Trends in Genetics* 6(6): 182–186. [10.1016/0168-9525(90)90174-5](https://doi.org/10.1016/0168-9525(90)90174-5)
+- Gruber J, Tang SY, Halliwell B (2007). *Annals of the New York Academy of Sciences*. [10.1196/annals.1395.059](https://doi.org/10.1196/annals.1395.059)
 - Guibet M, Colin S, Barbeyron T, Genicot S, Kloareg B (2007). *Biochemical Journal* 404: 105–114. [10.1042/BJ20061359](https://doi.org/10.1042/BJ20061359)
 - Hall BG, Barlow M (2004). *Drug Resistance Updates*. [10.1016/j.drup.2004.02.003](https://doi.org/10.1016/j.drup.2004.02.003)
 - Hehemann JH et al. (2010). *Nature* 464: 908–912. [10.1038/nature08937](https://doi.org/10.1038/nature08937)
 - Heiman CM et al. (2023). *Frontiers in Microbiology* 14: 1264877. [10.3389/fmicb.2023.1264877](https://doi.org/10.3389/fmicb.2023.1264877)
 - Heyland A, Moroz LL (2005). *Journal of Experimental Biology* 208: 4355–4361. [10.1242/jeb.01877](https://doi.org/10.1242/jeb.01877)
 - Hoshino Y et al. (2017). *Science Advances* 3(9): e1700887. [10.1126/sciadv.1700887](https://doi.org/10.1126/sciadv.1700887)
+- Howitz KT, Sinclair DA (2008). *Cell*. [10.1016/j.cell.2008.04.019](https://doi.org/10.1016/j.cell.2008.04.019)
+- Hsin H, Kenyon C (1999). *Nature*. [10.1038/20694](https://doi.org/10.1038/20694)
 - Huggett MJ et al. (2006). *Oecologia* 149(4): 604–619. [10.1007/s00442-006-0470-8](https://doi.org/10.1007/s00442-006-0470-8)
 - Iino T et al. (2021). *Antonie van Leeuwenhoek* 114(5): 625–631. [10.1007/s10482-021-01546-2](https://doi.org/10.1007/s10482-021-01546-2)
+- Im SH et al. (2019). *Journal of Phycology*. [10.1111/jpy.12857](https://doi.org/10.1111/jpy.12857)
 - Ito M, Watanabe K, Maruyama T, Mori T et al. (2019). *Scientific Reports* 9: 2129. [10.1038/s41598-018-38356-y](https://doi.org/10.1038/s41598-018-38356-y)
 - Jahn MT et al. (2019). *Cell Host & Microbe* 26: 542–550. [10.1016/j.chom.2019.08.019](https://doi.org/10.1016/j.chom.2019.08.019)
 - Kamio M, Nguyen L, Yaldiz S, Derby CD (2010). *Chemistry & Biodiversity* 7: 1183–1197. [10.1002/cbdv.201000006](https://doi.org/10.1002/cbdv.201000006)
@@ -618,10 +655,12 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Love GD et al. (2009). *Nature* 457(7230): 718–721. [10.1038/nature07673](https://doi.org/10.1038/nature07673)
 - Manefield M et al. (1999). *Microbiology* 145: 283–291. [10.1099/13500872-145-2-283](https://doi.org/10.1099/13500872-145-2-283)
 - Martin MW et al. (2000). *Science* 288: 841–845. [10.1126/science.288.5467.841](https://doi.org/10.1126/science.288.5467.841)
+- Martínez DE (1998). *Experimental Gerontology*. [10.1016/s0531-5565(97)00113-7](https://doi.org/10.1016/s0531-5565(97)00113-7)
 - Matsuura Y et al. (2018). *PNAS*. [10.1073/pnas.1803245115](https://doi.org/10.1073/pnas.1803245115)
 - McCall AS et al. (2014). *Cell* 157: 1380–1392. [10.1016/j.cell.2014.05.009](https://doi.org/10.1016/j.cell.2014.05.009)
 - Medina M et al. (2011). *Marine Genomics* 4: 51–59. [10.1016/j.margen.2010.12.006](https://doi.org/10.1016/j.margen.2010.12.006)
 - Mikhailov KV et al. (2016). *Current Biology* 26(13): 1768–1774. [10.1016/j.cub.2016.05.007](https://doi.org/10.1016/j.cub.2016.05.007)
+- Motola DL et al. (2006). *Cell*. [10.1016/j.cell.2006.01.037](https://doi.org/10.1016/j.cell.2006.01.037)
 - Muscente AD et al. (2019). *Nature Communications*. [10.1038/s41467-019-08837-3](https://doi.org/10.1038/s41467-019-08837-3)
 - Mussini G, Butterfield NJ (2025). *Proceedings of the Royal Society B* 292(2040): 20242806. [10.1098/rspb.2024.2806](https://doi.org/10.1098/rspb.2024.2806)
 - Nagasaka M et al. (2023). *Chemistry & Biodiversity* 20: e202300791. [10.1002/cbdv.202300791](https://doi.org/10.1002/cbdv.202300791)
@@ -644,9 +683,11 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Song H et al. (2023). *Nature Communications* 14: 1564. [10.1038/s41467-023-37172-x](https://doi.org/10.1038/s41467-023-37172-x)
 - Spangenberg DB et al. (1994). *Advances in Space Research* 14(8): 239–247. [10.1016/0273-1177(94)90408-1](https://doi.org/10.1016/0273-1177(94)90408-1)
 - Steenwyk JL et al. (2019). *mBio*. [10.1128/mBio.00925-19](https://doi.org/10.1128/mBio.00925-19)
+- Suthaus A, Hess S (2025). *Ecology and Evolution*. [10.1002/ece3.71089](https://doi.org/10.1002/ece3.71089)
 - Teas J, Pino S, Critchley A, Braverman LE (2004). *Thyroid* 14(10): 836–841. [10.1089/thy.2004.14.836](https://doi.org/10.1089/thy.2004.14.836)
 - Tebben J et al. (2011). *PLoS ONE* 6(4): e19082. [10.1371/journal.pone.0019082](https://doi.org/10.1371/journal.pone.0019082)
 - Terriente-Palacios C, Castellari M (2022). *Food Chemistry*. [10.1016/j.foodchem.2021.130770](https://doi.org/10.1016/j.foodchem.2021.130770)
+- Thornton JW, Need E, Crews D (2003). *Science*. [10.1126/science.1086185](https://doi.org/10.1126/science.1086185)
 - Tingley JP et al. (2026). *Nature Communications* 17: 4237. [10.1038/s41467-026-70776-7](https://doi.org/10.1038/s41467-026-70776-7)
 - Tsai CJ, Sun Pan B (2012). *Journal of Agricultural and Food Chemistry*. [10.1021/jf302241d](https://doi.org/10.1021/jf302241d)
 - Tsuda K, Akagi S, Kishida Y (1957). *Science*. [10.1126/science.126.3279.927](https://doi.org/10.1126/science.126.3279.927)
@@ -659,6 +700,7 @@ The claims are the author's, quoted as he made them on 20 and 21 December 2026. 
 - Weinberger F et al. (2007). *Journal of Experimental Botany* 58(15–16): 4365–4372. [10.1093/jxb/erm303](https://doi.org/10.1093/jxb/erm303)
 - Whalan S, Webster NS, Negri AP (2012). *PLoS ONE* 7(1): e30386. [10.1371/journal.pone.0030386](https://doi.org/10.1371/journal.pone.0030386)
 - Williams EA, Craigie A, Yeates A, Degnan SM (2008). *Biological Bulletin* 215(1): 98–107. [10.2307/25470687](https://doi.org/10.2307/25470687)
+- Wood JG et al. (2004). *Nature*. [10.1038/nature02789](https://doi.org/10.1038/nature02789)
 - Xiao S, Knoll AH, Yuan X, Pueschel CM (2004). *American Journal of Botany* 91(2): 214–227. [10.3732/ajb.91.2.214](https://doi.org/10.3732/ajb.91.2.214)
 - Yang EC, Boo SM, Bhattacharya D, Saunders GW et al. (2016). *Scientific Reports* 6: 21361. [10.1038/srep21361](https://doi.org/10.1038/srep21361)
 - Zan J et al. (2019). *Science* 364(6445): eaaw6732. [10.1126/science.aaw6732](https://doi.org/10.1126/science.aaw6732)
