@@ -16,6 +16,8 @@ Robert Donald Leonhard, J.D., LL.M.
 
 > **About the pushback.** The author asks Claude, Anthropic's AI model, to give rigorous pushback so that he has to defend his conjectures scientifically. The pushback is Claude's. It is not the author's view, and printing it does not mean he accepts it or the standard explanations it relies on.
 
+> **Where the premise stands, 23 December 2026.** Since 3 October the author has asked Claude to find a published result that falsifies the Ghostwriter conjecture. Nothing found so far does, against the claim as he states it, and the test that would settle it has not been run. Every objection raised, including those of Claude's that were wrong or withdrawn, and the step in the argument Claude still does not accept, is in [the record](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/RECORD.md).
+
 ## Where this sits
 
 Leonhard sets out the history of complex life as a sequence of seven stages. This repository is stage 7. "After the Red Dread" is a working title.
