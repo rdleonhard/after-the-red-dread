@@ -1,6 +1,6 @@
 # The Layers of the Dread: narration
 
-The narration of the explainer film [the-layers-of-the-dread.mp4](the-layers-of-the-dread.mp4), as spoken, built 28 December 2026. Lines marked **[Published]** carry the film's "Published" tag and report what researchers have found; every other line is the author's conjecture. The sources for the published lines are in sections 29 and 31 of the [supporting research](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/supporting-research.md) in the parent repository.
+The narration of the explainer film [The Layers of the Dread](https://youtu.be/cvFOd14ynE4), as spoken, built 28 December 2026. Lines marked **[Published]** carry the film's "Published" tag and report what researchers have found; every other line is the author's conjecture. The sources for the published lines are in sections 29 and 31 of the [supporting research](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/supporting-research.md) in the parent repository.
 
 ## Title
 

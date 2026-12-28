@@ -6,7 +6,7 @@ Robert Donald Leonhard, J.D., LL.M.
 
 [![Status: conjecture, untested](https://img.shields.io/badge/status-conjecture%2C%20untested-f47230)](after-the-red-dread.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20it-257de0)](after-the-red-dread.md)
-[![Watch the explainer](https://img.shields.io/badge/video-watch%20the%20explainer-d6336c)](media/the-layers-of-the-dread.mp4)
+[![Watch the explainer](https://img.shields.io/badge/video-watch%20the%20explainer-d6336c)](https://youtu.be/cvFOd14ynE4)
 [![Premise: the Ghostwriter conjecture](https://img.shields.io/badge/premise-Ghostwriter%20conjecture-8a8f98)](https://github.com/rdleonhard/ghostwriter-conjecture)
 [![Stage 3: The Great Tumor](https://img.shields.io/badge/stage%203-The%20Great%20Tumor-8a8f98)](https://github.com/rdleonhard/great-tumor)
 [![Stage 4: The Great Flourishing](https://img.shields.io/badge/stage%204-The%20Great%20Flourishing-8a8f98)](https://github.com/rdleonhard/great-flourishing)
@@ -17,9 +17,9 @@ Robert Donald Leonhard, J.D., LL.M.
 
 ## The explainer video
 
-[![The Layers of the Dread: the Alchemist attached to a red alga](media/the-layers-of-the-dread-poster.jpg)](media/the-layers-of-the-dread.mp4)
+[![The Layers of the Dread explainer video on YouTube](https://img.youtube.com/vi/cvFOd14ynE4/hqdefault.jpg)](https://youtu.be/cvFOd14ynE4)
 
-**[Watch The Layers of the Dread](media/the-layers-of-the-dread.mp4)** (4 minutes; GitHub plays it on the file's page). A short cartoon of the author's account of the climb: the red algae's poisons fall in four layers, lineages tap out at each one, and the lineage that reaches the top is the Alchemist. It was made on 28 December 2026 from his statements of 27 and 28 December, which are printed in sections 29, 31 and 32 of the parent repository's [supporting research](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/supporting-research.md).
+**[Watch The Layers of the Dread on YouTube](https://youtu.be/cvFOd14ynE4)** (4 minutes). A short cartoon of the author's account of the climb: the red algae's poisons fall in four layers, lineages tap out at each one, and the lineage that reaches the top is the Alchemist. It was made on 28 December 2026 from his statements of 27 and 28 December, which are printed in sections 29, 31 and 32 of the parent repository's [supporting research](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/supporting-research.md).
 
 **What the film leaves out.** At the author's direction it tells the account straight, for readers who want the idea first. It names it as his conjecture once, on the title card, and it has no pushback scene. Lines tagged "Published" report what researchers have found; everything else in it is conjecture and is untested. The objections are in [the paper](after-the-red-dread.md) and in the supporting research. The narration is in [media/explainer-script.md](media/explainer-script.md), captions in [media/the-layers-of-the-dread.srt](media/the-layers-of-the-dread.srt), and the files that build the film in [media/explainer](media/explainer/).
 
@@ -108,7 +108,7 @@ Each section has three parts: **Leonhard's view**, then **Claude's pushback**, t
 after-the-red-dread.md   the paper: each claim, the pushback, and the author's response
 README.md                this page
 CITATION.cff             citation metadata
-media/the-layers-of-the-dread.mp4   the explainer film, with its poster frame and captions (.srt)
+media/the-layers-of-the-dread.srt   captions for the explainer film (on YouTube: https://youtu.be/cvFOd14ynE4)
 media/explainer-script.md           the film's narration
 media/explainer/                    the files that build the film
 ```
