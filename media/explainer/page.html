@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#000"><canvas id=c width=1920 height=1080></canvas>
+<script src=lib.js></script><script src=cast.js></script><script src=scenes.js></script><script>
+const cv=document.getElementById('c');setG(cv.getContext('2d',{alpha:false}));
+window.ready=(async()=>{setTL(await(await fetch('timeline.json')).json());await document.fonts.load('700 40px "Avenir Next"');return 'ok'})();
+window.shot=async(t,url,type,q)=>{g.lineCap='round';g.lineJoin='round';draw(t);const b=await new Promise(r=>cv.toBlob(r,type,q));await fetch(url,{method:'POST',body:b});return b.size};
+window.run=async(job,i0,i1,step,fps)=>{let p=[];for(let i=i0;i<i1;i+=step){g.lineCap='round';g.lineJoin='round';draw(i/fps);const b=await new Promise(r=>cv.toBlob(r,'image/jpeg',.97));p.push(fetch(`/f/${job}/${i}`,{method:'POST',body:b}));if(p.length>=3)await p.shift()}await Promise.all(p);return 'done'};
+
+// fast path: the browser's own hardware H.264 encoder, one stream per segment
+window.enc=async(job,i0,i1,fps)=>{const out=[];let err=null;const e=new VideoEncoder({output:c=>{const b=new Uint8Array(c.byteLength);c.copyTo(b);out.push(b)},error:x=>err=x});
+ const cfg={codec:'avc1.64002a',width:1920,height:1080,bitrate:24e6,framerate:fps,hardwareAcceleration:HW,avc:{format:'annexb'},latencyMode:'quality'};
+ if(!(await VideoEncoder.isConfigSupported(cfg)).supported)throw Error('no encoder: '+HW);e.configure(cfg);
+ for(let i=i0;i<i1;i++){g.lineCap='round';g.lineJoin='round';draw(i/fps);const f=new VideoFrame(cv,{timestamp:Math.round((i-i0)*1e6/fps),duration:Math.round(1e6/fps)});e.encode(f,{keyFrame:(i-i0)%(fps*2)===0});f.close();while(e.encodeQueueSize>6)await new Promise(r=>setTimeout(r,1));if(err)throw err}
+ await e.flush();if(err)throw err;await fetch(`/h/${job}`,{method:'POST',body:new Blob(out)});return out.length};window.HW='prefer-hardware';
+</script>

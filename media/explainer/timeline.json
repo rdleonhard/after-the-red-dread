@@ -1,0 +1,700 @@
+{
+ "duration": 233.352,
+ "scenes": [
+  {
+   "name": "title",
+   "t0": 0,
+   "t1": 6.022,
+   "lines": [
+    {
+     "cap": "The Layers of the Dread.",
+     "tag": null,
+     "t0": 1.6,
+     "t1": 2.697,
+     "gaps": []
+    },
+    {
+     "cap": "This is Leonhard's conjecture.",
+     "tag": null,
+     "t0": 3.197,
+     "t1": 4.772,
+     "gaps": []
+    }
+   ]
+  },
+  {
+   "name": "up",
+   "t0": 6.022,
+   "t1": 40.906,
+   "lines": [
+    {
+     "cap": "Start on the sea floor, and look up.",
+     "tag": null,
+     "t0": 6.772,
+     "t1": 8.893,
+     "gaps": [
+      [
+       8.113,
+       8.306
+      ]
+     ]
+    },
+    {
+     "cap": "Red algae hang at the surface. That is where the food is.",
+     "tag": null,
+     "t0": 9.493,
+     "t1": 13.034,
+     "gaps": [
+      [
+       11.225,
+       11.678
+      ]
+     ]
+    },
+    {
+     "cap": "It is also where the poison is.",
+     "tag": null,
+     "t0": 13.534,
+     "t1": 15.282,
+     "gaps": []
+    },
+    {
+     "cap": "Leonhard calls the makers the Apothecary. They are bacteria, living on the algae, and they are very good at chemistry.",
+     "tag": null,
+     "t0": 16.082,
+     "t1": 22.912,
+     "gaps": [
+      [
+       18.087,
+       18.535
+      ],
+      [
+       19.608,
+       19.797
+      ],
+      [
+       20.886,
+       21.085
+      ]
+     ]
+    },
+    {
+     "cap": "The poison falls in layers. Faint at the bottom. Fierce at the top.",
+     "tag": null,
+     "t0": 23.712,
+     "t1": 28.172,
+     "gaps": [
+      [
+       25.195,
+       25.669
+      ],
+      [
+       26.738,
+       27.208
+      ]
+     ]
+    },
+    {
+     "cap": "Most animals do the sensible thing. They go still, sink, and wait.",
+     "tag": null,
+     "t0": 29.072,
+     "t1": 33.862,
+     "gaps": [
+      [
+       31.073,
+       31.53
+      ],
+      [
+       32.361,
+       32.57
+      ],
+      [
+       33.082,
+       33.296
+      ]
+     ]
+    },
+    {
+     "cap": "Leonhard calls them the Pho.",
+     "tag": null,
+     "t0": 34.362,
+     "t1": 35.736,
+     "gaps": []
+    },
+    {
+     "cap": "One animal starts to climb. Leonhard calls it the Neophyte.",
+     "tag": null,
+     "t0": 36.636,
+     "t1": 40.356,
+     "gaps": [
+      [
+       38.314,
+       38.76
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "crew",
+   "t0": 40.906,
+   "t1": 57.04,
+   "lines": [
+    {
+     "cap": "Here is the catch. The first poisons do not hurt the animal.",
+     "tag": null,
+     "t0": 41.656,
+     "t1": 45.391,
+     "gaps": [
+      [
+       42.666,
+       43.123
+      ]
+     ]
+    },
+    {
+     "cap": "They hurt the bacteria it inherits with its egg. Its crew.",
+     "tag": null,
+     "t0": 45.991,
+     "t1": 49.515,
+     "gaps": [
+      [
+       48.313,
+       48.768
+      ]
+     ]
+    },
+    {
+     "cap": "Lose the crew, and the body is an empty boat.",
+     "tag": null,
+     "t0": 50.315,
+     "t1": 52.817,
+     "gaps": [
+      [
+       51.149,
+       51.352
+      ]
+     ]
+    },
+    {
+     "cap": "So every layer is a problem the crew has to solve.",
+     "tag": null,
+     "t0": 53.717,
+     "t1": 56.49,
+     "gaps": []
+    }
+   ]
+  },
+  {
+   "name": "loop",
+   "t0": 57.04,
+   "t1": 75.036,
+   "lines": [
+    {
+     "cap": "The climb works like this. The body soaks up poison, while the crew feeds.",
+     "tag": null,
+     "t0": 57.79,
+     "t1": 62.704,
+     "gaps": [
+      [
+       59.283,
+       59.737
+      ],
+      [
+       61.239,
+       61.446
+      ]
+     ]
+    },
+    {
+     "cap": "When it gets too toxic, the crew boards the egg, and bails.",
+     "tag": null,
+     "t0": 63.304,
+     "t1": 67.1,
+     "gaps": [
+      [
+       64.742,
+       64.952
+      ],
+      [
+       66.045,
+       66.248
+      ]
+     ]
+    },
+    {
+     "cap": "Leonhard calls the egg the escape pod.",
+     "tag": null,
+     "t0": 67.7,
+     "t1": 69.66,
+     "gaps": []
+    },
+    {
+     "cap": "Then it starts again, in a fresh body, one specialist wiser.",
+     "tag": null,
+     "t0": 70.46,
+     "t1": 74.386,
+     "gaps": [
+      [
+       71.661,
+       71.863
+      ],
+      [
+       72.792,
+       72.995
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "far",
+   "t0": 75.036,
+   "t1": 101.735,
+   "lines": [
+    {
+     "cap": "Layer one. Bromoform.",
+     "tag": null,
+     "t0": 75.786,
+     "t1": 77.793,
+     "gaps": [
+      [
+       76.46,
+       76.905
+      ]
+     ]
+    },
+    {
+     "cap": "Small bromine compounds, that drift a long way.",
+     "tag": null,
+     "t0": 78.393,
+     "t1": 81.606,
+     "gaps": [
+      [
+       80.11,
+       80.321
+      ]
+     ]
+    },
+    {
+     "cap": "Researchers have shown they attack the vitamin B12 machinery that microbes depend on.",
+     "tag": "Published",
+     "t0": 82.206,
+     "t1": 87.034,
+     "gaps": []
+    },
+    {
+     "cap": "So the crew finds a recruit.",
+     "tag": null,
+     "t0": 87.834,
+     "t1": 89.532,
+     "gaps": []
+    },
+    {
+     "cap": "Researchers have found bacteria that breathe compounds like these, and use B12 to do it.",
+     "tag": "Published",
+     "t0": 90.032,
+     "t1": 95.295,
+     "gaps": [
+      [
+       93.535,
+       93.737
+      ]
+     ]
+    },
+    {
+     "cap": "Some lineages stop here. They keep the trick, and go and do something else.",
+     "tag": null,
+     "t0": 96.195,
+     "t1": 101.085,
+     "gaps": [
+      [
+       97.802,
+       98.252
+      ],
+      [
+       99.225,
+       99.431
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "near",
+   "t0": 101.735,
+   "t1": 122.719,
+   "lines": [
+    {
+     "cap": "Layer two. Furanones.",
+     "tag": null,
+     "t0": 102.485,
+     "t1": 104.651,
+     "gaps": [
+      [
+       103.198,
+       103.662
+      ]
+     ]
+    },
+    {
+     "cap": "Researchers have shown that red algae make molecules which jam the signals bacteria use to talk to each other.",
+     "tag": "Published",
+     "t0": 105.251,
+     "t1": 111.181,
+     "gaps": []
+    },
+    {
+     "cap": "The crew goes quiet. And a crew that cannot talk, cannot steer.",
+     "tag": null,
+     "t0": 111.881,
+     "t1": 116.242,
+     "gaps": [
+      [
+       113.083,
+       113.526
+      ],
+      [
+       115.09,
+       115.383
+      ]
+     ]
+    },
+    {
+     "cap": "The ones that get through learn to talk over the noise.",
+     "tag": null,
+     "t0": 117.042,
+     "t1": 119.722,
+     "gaps": []
+    },
+    {
+     "cap": "Another lineage taps out.",
+     "tag": null,
+     "t0": 120.522,
+     "t1": 122.069,
+     "gaps": []
+    }
+   ]
+  },
+  {
+   "name": "contact",
+   "t0": 122.719,
+   "t1": 148.314,
+   "lines": [
+    {
+     "cap": "Layer three. Peroxide, and reactive bromine.",
+     "tag": null,
+     "t0": 123.469,
+     "t1": 126.975,
+     "gaps": [
+      [
+       124.25,
+       124.773
+      ],
+      [
+       125.528,
+       125.727
+      ]
+     ]
+    },
+    {
+     "cap": "This one burns any cell it touches. The body, too.",
+     "tag": null,
+     "t0": 127.575,
+     "t1": 131.284,
+     "gaps": [
+      [
+       129.621,
+       130.075
+      ],
+      [
+       130.594,
+       130.844
+      ]
+     ]
+    },
+    {
+     "cap": "Researchers have found that animals carry taurine, which soaks up reactive bromine.",
+     "tag": "Published",
+     "t0": 131.984,
+     "t1": 136.808,
+     "gaps": [
+      [
+       134.723,
+       134.921
+      ]
+     ]
+    },
+    {
+     "cap": "And animals use the very same reaction to stitch their collagen together.",
+     "tag": "Published",
+     "t0": 137.408,
+     "t1": 141.292,
+     "gaps": []
+    },
+    {
+     "cap": "The enemy's weapon becomes scaffolding.",
+     "tag": null,
+     "t0": 141.992,
+     "t1": 144.151,
+     "gaps": []
+    },
+    {
+     "cap": "Another lineage taps out, with a tougher body.",
+     "tag": null,
+     "t0": 144.951,
+     "t1": 147.664,
+     "gaps": [
+      [
+       146.452,
+       146.648
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "bite",
+   "t0": 148.314,
+   "t1": 169.353,
+   "lines": [
+    {
+     "cap": "Layer four. Kainic acid.",
+     "tag": null,
+     "t0": 149.064,
+     "t1": 151.138,
+     "gaps": [
+      [
+       149.81,
+       150.319
+      ]
+     ]
+    },
+    {
+     "cap": "Researchers have shown that red algae make it, and that it overdrives nerve cells.",
+     "tag": "Published",
+     "t0": 151.738,
+     "t1": 156.051,
+     "gaps": [
+      [
+       154.038,
+       154.236
+      ]
+     ]
+    },
+    {
+     "cap": "By now the climber keeps a memory of the route. Stay this far away, for this long. Then go up.",
+     "tag": null,
+     "t0": 156.751,
+     "t1": 162.802,
+     "gaps": [
+      [
+       158.99,
+       159.439
+      ],
+      [
+       160.745,
+       160.972
+      ],
+      [
+       161.753,
+       162.195
+      ]
+     ]
+    },
+    {
+     "cap": "The Apothecary's last weapon is aimed at that memory.",
+     "tag": null,
+     "t0": 163.502,
+     "t1": 166.332,
+     "gaps": []
+    },
+    {
+     "cap": "One more lineage taps out.",
+     "tag": null,
+     "t0": 167.232,
+     "t1": 168.803,
+     "gaps": []
+    }
+   ]
+  },
+  {
+   "name": "summit",
+   "t0": 169.353,
+   "t1": 188.024,
+   "lines": [
+    {
+     "cap": "And one does not.",
+     "tag": null,
+     "t0": 170.103,
+     "t1": 171.149,
+     "gaps": []
+    },
+    {
+     "cap": "It reaches the alga, attaches, and eats it.",
+     "tag": null,
+     "t0": 171.849,
+     "t1": 174.894,
+     "gaps": [
+      [
+       173.051,
+       173.237
+      ],
+      [
+       173.973,
+       174.179
+      ]
+     ]
+    },
+    {
+     "cap": "Leonhard calls it the Alchemist, and its crew the Rosicrewship.",
+     "tag": null,
+     "t0": 175.594,
+     "t1": 179.0,
+     "gaps": [
+      [
+       177.239,
+       177.434
+      ]
+     ]
+    },
+    {
+     "cap": "His point is that the animal did not do this. Its crew did, one specialist at a time.",
+     "tag": null,
+     "t0": 179.8,
+     "t1": 185.219,
+     "gaps": [
+      [
+       182.194,
+       182.645
+      ],
+      [
+       183.395,
+       183.594
+      ]
+     ]
+    },
+    {
+     "cap": "The poison became the meal.",
+     "tag": null,
+     "t0": 185.919,
+     "t1": 187.374,
+     "gaps": []
+    }
+   ]
+  },
+  {
+   "name": "turn",
+   "t0": 188.024,
+   "t1": 208.957,
+   "lines": [
+    {
+     "cap": "The Apothecary keeps throwing. The crew keeps catching.",
+     "tag": null,
+     "t0": 188.774,
+     "t1": 192.124,
+     "gaps": [
+      [
+       190.331,
+       190.786
+      ]
+     ]
+    },
+    {
+     "cap": "At some point, the poisoners run out of ideas.",
+     "tag": null,
+     "t0": 192.824,
+     "t1": 195.639,
+     "gaps": [
+      [
+       193.701,
+       193.896
+      ]
+     ]
+    },
+    {
+     "cap": "What comes out of the war is a crew that can handle chemicals it has never met, and a body rebuilt around them.",
+     "tag": null,
+     "t0": 196.539,
+     "t1": 202.225,
+     "gaps": [
+      [
+       200.475,
+       200.671
+      ]
+     ]
+    },
+    {
+     "cap": "Leonhard calls every lineage descended from the Alchemist the Ros.",
+     "tag": null,
+     "t0": 203.025,
+     "t1": 206.45,
+     "gaps": []
+    },
+    {
+     "cap": "We are one of them.",
+     "tag": null,
+     "t0": 207.15,
+     "t1": 208.107,
+     "gaps": []
+    }
+   ]
+  },
+  {
+   "name": "tree",
+   "t0": 208.957,
+   "t1": 226.552,
+   "lines": [
+    {
+     "cap": "Pull back, and look at the whole mountain.",
+     "tag": null,
+     "t0": 209.707,
+     "t1": 212.032,
+     "gaps": [
+      [
+       210.318,
+       210.531
+      ]
+     ]
+    },
+    {
+     "cap": "Read this way, the animal family tree is a record of who got how far.",
+     "tag": null,
+     "t0": 212.632,
+     "t1": 216.803,
+     "gaps": [
+      [
+       213.51,
+       213.717
+      ]
+     ]
+    },
+    {
+     "cap": "Every layer is a chemical that has been measured.",
+     "tag": null,
+     "t0": 217.803,
+     "t1": 220.255,
+     "gaps": []
+    },
+    {
+     "cap": "Leonhard's claim is the order the answers were assembled in, and who assembled them.",
+     "tag": null,
+     "t0": 220.955,
+     "t1": 225.052,
+     "gaps": [
+      [
+       223.672,
+       223.875
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "end",
+   "t0": 226.552,
+   "t1": 233.352,
+   "lines": []
+  }
+ ]
+}
