@@ -18,6 +18,8 @@ Robert Donald Leonhard, J.D., LL.M.
 
 > **Where the premise stands, 23 December 2026.** Since 3 October the author has asked Claude to find a published result that falsifies the Ghostwriter conjecture. Nothing found so far does, against the claim as he states it, and the test that would settle it has not been run. Every objection raised, including those of Claude's that were wrong or withdrawn, and the step in the argument Claude still does not accept, is in [the record](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/RECORD.md).
 
+> **Revised 28 December 2026.** The author has said more about the Alchemist, the Ros and the Pho since this paper was written, and it is printed in the parent repository. The paper now ends with a list of those statements and where to find them. Nothing else in it has changed.
+
 ## Where this sits
 
 Leonhard sets out the history of complex life as a sequence of seven stages. This repository is stage 7. "After the Red Dread" is a working title.
@@ -31,6 +33,8 @@ Leonhard sets out the history of complex life as a sequence of seven stages. Thi
 | 5 | Two lineages break off the first one | [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees) |
 | 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes (the Cryogenian glaciations), and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
 | **7** | **An early animal lineage parasitises the red algae and ends their dominance; the gut, the immune response and the first grazing and swimming animals follow** | **After the Red Dread (here)** |
+
+The whole sequence is on one page at [rdleonhard.github.io/origin-of-complex-life](https://rdleonhard.github.io/origin-of-complex-life/).
 
 ## The conjecture in plain words
 
@@ -103,7 +107,7 @@ The conjecture and every claim in it are the author's. Claude (Anthropic) wrote 
 
 ## Cite
 
-Leonhard, R. D. (2026). *After the Red Dread: a conjecture that the period of red algal dominance ended when an early animal lineage parasitised the red algae, and that the gut, the immune response and the first grazing and swimming animals followed.* Working draft, 21 December 2026. https://github.com/rdleonhard/after-the-red-dread
+Leonhard, R. D. (2026). *After the Red Dread: a conjecture that the period of red algal dominance ended when an early animal lineage parasitised the red algae, and that the gut, the immune response and the first grazing and swimming animals followed.* Working draft, 21 December 2026, revised 28 December 2026. https://github.com/rdleonhard/after-the-red-dread
 
 ## Author
 

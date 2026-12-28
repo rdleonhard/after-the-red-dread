@@ -6,6 +6,8 @@
 
 > **Working draft, first posted 21 December 2026.** My responses to the pushback are mostly not yet written. Each will be added under its section with its date. An objection I have not yet answered is not one I have conceded.
 
+> **Revised 28 December 2026.** Nothing in the sections below has been changed. Added: a section listing what the author has said since 21 December that bears on this paper and where it is printed, and three terms in the shorthand table (Apothecary, Neophyte, and a note on Rosa Crew). The file was checked line by line against its history after a sister paper was found damaged, and it is intact.
+
 > **Read this first.** This paper is a conjecture. It has not been tested, and I cannot test it. It is neither proven nor disproven. It depends on the [Ghostwriter conjecture](https://github.com/rdleonhard/ghostwriter-conjecture) and on [The Red Dread](https://github.com/rdleonhard/red-dread): if there was no such period, there is nothing here to end.
 
 > **About the pushback.** I ask Claude, Anthropic's AI model, to give rigorous pushback so that I have to defend my conjectures scientifically. The pushback is Claude's. It is not my view, and printing it does not mean I accept it or the standard explanations it relies on.
@@ -44,6 +46,7 @@ I set out the history of complex life as a sequence of seven stages. This paper 
 | **6** | [The animals that came out of it](#6-the-animals-that-came-out-of-it) |
 | **7** | [The Alchemist, and where its descendants went](#7-the-alchemist-and-where-its-descendants-went) |
 | **8** | [What would count against the whole](#8-what-would-count-against-the-whole) |
+| | [Since 21 December: later statements, printed elsewhere](#since-21-december-later-statements-printed-elsewhere) |
 | | [My shorthand](#my-shorthand) |
 | | [Stated from general knowledge, not yet sourced](#stated-from-general-knowledge-not-yet-sourced) |
 | | [References](#references) |
@@ -588,6 +591,19 @@ On the cold: the living pattern runs the way the author says, with red seaweeds 
 
 ---
 
+## Since 21 December: later statements, printed elsewhere
+
+*Added 28 December 2026 by Claude, at the author's direction to bring this repository up to date. These are pointers. The statements are printed in full, in his words and with Claude's pushback, in the supporting research of the parent repository. Papers there were read as abstracts only.*
+
+- **The two strategies, restated. 27 December 2026, in his words:** "the two strategies to survive the Dread: (1) hide and wait for the all clear (Pho); and (2) face it head on and eat it (Ros). The first animal to eat the Dread, I've called the 'Alchemist'. While the Red Alga developed toxins as a manner to defend against predators, the Alchemist responded with turning that chemistry into food." In [section 29](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/supporting-research.md#29-what-the-alchemist-made-the-halogen-reaction-the-cow-and-a-prediction-not-yet-run).
+- **What the Alchemist looked like.** Section 7 above records his question whether it could be *Hydra*. He has since said it is pictured as Hydra-like, "a jelly being with a mouth", and that "Something anchored to the ground that stings wouldn't be a Ros." Same section.
+- **A prediction about the Ros, not yet agreed and not yet run.** A list of chemicals the Ros are said to depend on (cholesterol, bromine, iodine, taurine, B12 and the long-chain fats), and a proposed wording under which a single confirmed loss of one of them in a Ros lineage would count against that item. The wording has not been agreed, so no result is reported. Same section. It bears on section 5 above.
+- **The approach to the Dread.** Poison by distance, light, sleep and memory, in [section 31](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/supporting-research.md#31-the-approach-to-the-dread-poison-by-distance-light-sleep-and-memory).
+- **The Neophyte, and the robust system.** His name for the antecedent of the Alchemist, and his statement that the Ros came out of the Dread able to handle chemicals they had never met, in [section 32](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/supporting-research.md#32-neophyte-and-alchemist-the-hippocampus-as-a-split-the-robust-system-addiction-and-wolbachia). His ruling on where insects fall is recorded there as not yet made.
+- **A change of numbering in the parent.** The Ghostwriter conjecture now has fourteen hypotheses, renumbered on 26 December 2026, in [TESTS.md](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/TESTS.md).
+
+---
+
 ## My shorthand
 
 I use these terms in my own notes. I record them here with the date, 21 December 2026.
@@ -606,6 +622,8 @@ I use these terms in my own notes. I record them here with the date, 21 December
 | The Alchemist | The lineage without fossils that I predict attached to and fed on red algae; the first of the Ros (section 7). Named 21 December 2026. *Hydra*, or a polyp like it, could be the Alchemist, as I said the same night |
 | Rosicruzoa, the Ros | The descendants of the Alchemist. Adopted 21 December 2026. Earlier the same day I called them "Crucians" and then "Rosicrewship"; the name was suggested by Claude at my request |
 | Rosa Crew | The inherited bacteria of the Ros |
+| Apothecary | *Added 28 December 2026.* The name is not settled. On 22 December 2026, in The Red Dread, the author used it for what the Dread's own crew became, the poisoner. A ruling of 24 December, recorded in the plan of his book in Claude's summary and not in his words, gives it to the crew of the lineage that faced the Dread and turned its poisons into food. On 27 December he used it again for the Dread's side: "at a certain point of this battle we reach a singularity where Ros can process whatever the Dread throws at it. The Apothecary becomes dominated by the Alchemist. It can't innovate a new poison that Ros can't process." Until he rules, read each use by its date |
+| Neophyte | The antecedent of the Alchemist: a lineage approaching the Dread that had not yet fed on it. Named 27 December 2026; in section 32 of the parent repository's supporting research |
 | Phobozoa, the Pho | Every lineage of complex life that came through the Red Dread, whether by facing it or avoiding it. Adopted 21 December 2026; the name was suggested by Claude at my request. Jellies that are not Ros are Pho, and so is every animal branch that does not descend from the Alchemist, as I ruled the same day |
 | Survival of the Defenseless | Persistence of an organism because other organisms feed on it and so keep it: the cultivated side of what is called a cultivation mutualism. Added 21 December 2026; set out in section 1 of the parent paper |
 
@@ -630,7 +648,7 @@ I use these terms in my own notes. I record them here with the date, 21 December
 
 ## How this was made
 
-The claims are the author's, quoted as he made them on 20 and 21 December 2026. Claude, Anthropic's AI model, wrote the sections headed "Claude's pushback", the summaries of published work, the candidate list and the table, proposed the tests marked †, and assembled this paper from section 6 of The Red Dread at the author's direction. Every source linked here was checked in PubMed on 20 or 21 December 2026; quotations are from the abstracts.
+The claims are the author's, quoted as he made them on 20 and 21 December 2026. Claude, Anthropic's AI model, wrote the sections headed "Claude's pushback", the summaries of published work, the candidate list and the table, proposed the tests marked †, and assembled this paper from section 6 of The Red Dread at the author's direction. Every source linked here was checked in PubMed on 20 or 21 December 2026; quotations are from the abstracts. The revision of 28 December 2026 added pointers and shorthand only; the statements it quotes are taken from the parent repository as printed there.
 
 ## References
 
