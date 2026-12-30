@@ -17,7 +17,9 @@ Robert Donald Leonhard, J.D., LL.M.
 
 ## The explainer video
 
-[![The Layers of the Dread explainer video on YouTube](https://img.youtube.com/vi/cvFOd14ynE4/hqdefault.jpg)](https://youtu.be/cvFOd14ynE4)
+[![The Layers of the Dread explainer video on YouTube](media/the-layers-of-the-dread-preview.webp)](https://youtu.be/cvFOd14ynE4)
+
+*The preview above plays by itself and is a silent selection of scenes. Click it for the full film with narration and captions.*
 
 **[Watch The Layers of the Dread on YouTube](https://youtu.be/cvFOd14ynE4)** (4 minutes). A short cartoon of the author's account of the climb: the red algae's poisons fall in four layers, lineages tap out at each one, and the lineage that reaches the top is the Alchemist. It was made on 28 December 2026 from his statements of 27 and 28 December, which are printed in sections 29, 31 and 32 of the parent repository's [supporting research](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/supporting-research.md).
 
